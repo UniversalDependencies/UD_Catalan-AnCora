@@ -39687,7 +39687,7 @@
 44	1914-1925	1914-1925	NOUN	_	_	35	appos	35:appos	SpaceAfter=No
 45	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	44	punct	44:punct	Entity=NOCOREF:Spec.date)|SpaceAfter=No
 46	,	,	PUNCT	fc	PunctType=Comm	47	punct	47:punct	Entity=CESSCATAAP1999120285c5)
-47	precedent	precedent	NOUN	ncms000	Gender=Masc|Number=Sing	40	appos	45:appos	_
+47	precedent	precedent	NOUN	ncms000	Gender=Masc|Number=Sing	40	appos	40:appos	_
 48	de	de	ADP	sps00	_	50	case	50:case	_
 49	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	50	det	50:det	Entity=(CESSCATAAP1999120285c4-organization-2-CorefType:ident,gstype:spec
 50	Generalitat	Generalitat	PROPN	np0000o	_	47	nmod	47:nmod	_
