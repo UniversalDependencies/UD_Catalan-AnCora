@@ -217469,9 +217469,8 @@
 2	vicepresident	vicepresident	NOUN	ncms000	Gender=Masc|Number=Sing	19	nsubj	19:nsubj	ArgTem=arg0:agt
 3	nord-americà	nord-americà	ADJ	aq0ms0	Gender=Masc|Number=Sing	2	amod	2:amod	SpaceAfter=No
 4	,	,	PUNCT	fc	PunctType=Comm	7	punct	7:punct	Entity=(CESSCATAAP1999020118c26-person-4-CorefType:pred.definit,gstype:spec
-5-6	Al	_	_	_	_	_	_	_	MWE=Al_Gore|MWEPOS=PROPN
-5	A	a	ADP	np0000p	_	7	case	7:case	MWE=Al_Gore|MWEPOS=PROPN
-6	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	7:det	_
+5	Al	Al	PROPN	np00000	_	7	case	7:case	MWE=Al_Gore|MWEPOS=PROPN|ToDo=CollapsedMWT
+6	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	7:det	ToDo=CollapsedMWTRemove
 7	Gore	Gore	PROPN	_	_	2	appos	2:appos	SpaceAfter=No
 8	,	,	PUNCT	fc	PunctType=Comm	12	punct	12:punct	Entity=CESSCATAAP1999020118c26)CESSCATAAP1999020118c26)
 9	i	i	CCONJ	cc	_	12	cc	12:cc	_
@@ -336237,9 +336236,8 @@
 6	un	un	DET	di0ms0	Gender=Masc|Number=Sing|PronType=Ind	7	det	7:det	Entity=(CESSCATAAP2000111019202c60--2-gstype:gen
 7	llibre	llibre	NOUN	ncms000	Gender=Masc|Number=Sing	5	obj	5:obj	ArgTem=arg1:pat
 8	d'	de	ADP	sps00	_	11	case	11:case	SpaceAfter=No
-9-10	Al	_	_	_	_	_	_	_	MWE=Al_Gore|MWEPOS=PROPN
-9	A	a	ADP	np0000p	_	15	case	15:case	Entity=(CESSCATAAP2000111019202c61-person-3-gstype:spec|MWE=Al_Gore|MWEPOS=PROPN
-10	el	el	DET	_	Gender=Masc|Number=Sing|PronType=Dem	15	nsubj	15:nsubj	_
+9	Al	Al	PROPN	np00000	_	15	case	15:case	Entity=(CESSCATAAP2000111019202c61-person-3-gstype:spec|MWE=Al_Gore|MWEPOS=PROPN|ToDo=CollapsedMWT
+10	el	el	DET	_	Gender=Masc|Number=Sing|PronType=Dem	15	nsubj	15:nsubj	ToDo=CollapsedMWTRemove
 11	Gore	Gore	PROPN	_	_	7	nmod	7:nmod	SpaceAfter=No
 12	,	,	PUNCT	fc	PunctType=Comm	15	punct	15:punct	_
 13	de	de	ADP	sps00	_	14	case	14:case	_

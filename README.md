@@ -48,6 +48,8 @@ Additionally, the following paper must be cited when argumental attributes in "s
 
 # Changelog
 
+* 2027-05-15 v2.20
+  * Fixed spurious multiword tokens (e.g. "Al" in "Al Gore").
 * 2026-05-15 v2.18
   * Distinguished acl:relcl from acl based on the presence of PronType=Rel.
   * Reflexive verbs do not have "-se" in their lemma.
