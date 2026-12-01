@@ -217468,7 +217468,7 @@
 1	El	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	2:det	Entity=(CESSCATAAP1999020118c29-other-2-gstype:spec(CESSCATAAP1999020118c26-person-2-gstype:spec
 2	vicepresident	vicepresident	NOUN	ncms000	Gender=Masc|Number=Sing	18	nsubj	18:nsubj	ArgTem=arg0:agt
 3	nord-americà	nord-americà	ADJ	aq0ms0	Gender=Masc|Number=Sing	2	amod	2:amod	SpaceAfter=No
-4	,	,	PUNCT	fc	PunctType=Comm	6	punct	6:punct	Entity=(CESSCATAAP1999020118c26-person-4-CorefType:pred.definit,gstype:spec
+4	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	Entity=(CESSCATAAP1999020118c26-person-4-CorefType:pred.definit,gstype:spec
 5	Al	Al	PROPN	np00000	_	2	appos	2:appos	MWE=Al_Gore|MWEPOS=PROPN
 6	Gore	Gore	PROPN	_	_	5	flat	5:flat	SpaceAfter=No
 7	,	,	PUNCT	fc	PunctType=Comm	11	punct	11:punct	Entity=CESSCATAAP1999020118c26)CESSCATAAP1999020118c26)
