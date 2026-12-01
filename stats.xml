@@ -114,7 +114,7 @@
     <dep name="appos">7687</dep>
     <dep name="aux">16002</dep>
     <dep name="aux:pass">737</dep>
-    <dep name="case">79626</dep>
+    <dep name="case">79624</dep>
     <dep name="cc">14857</dep>
     <dep name="ccomp">4188</dep>
     <dep name="compound">2620</dep>
@@ -131,7 +131,7 @@
     <dep name="expl:pass">518</dep>
     <dep name="expl:pv">1</dep>
     <dep name="fixed">6987</dep>
-    <dep name="flat">18013</dep>
+    <dep name="flat">18015</dep>
     <dep name="mark">15210</dep>
     <dep name="nmod">42403</dep>
     <dep name="nsubj">27068</dep>
