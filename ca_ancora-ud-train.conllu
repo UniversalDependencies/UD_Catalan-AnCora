@@ -129793,7 +129793,7 @@
 14	Instància	Instància	PROPN	_	_	13	flat	13:flat	_
 15	i	i	CCONJ	_	_	16	cc	16:cc	_
 16	Instrucció	Instrucció	PROPN	_	_	13	conj	13:conj	_
-17	nº1	nº1	PROPN	_	_	16	flat	16:flat	_
+17	nº1	nº1	PROPN	np00000	_	16	flat	16:flat	_
 18	de	de	ADP	sps00	_	19	case	19:case	_
 19	Girona	Girona	PROPN	np0000l	_	11	nmod	11:nmod	Entity=(CESSCATA200005259505c1-place-1-CorefType:ident,gstype:spec)CESSCATA200005259505c18)
 20	que	que	PRON	pr0cn000	PronType=Rel	21	nsubj	21:nsubj	ArgTem=arg0:agt|Entity=(CESSCATA200005259505c2--1-CorefType:ident,gstype:gen)
@@ -131310,7 +131310,7 @@
 38	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	39	det	39:det	Entity=(NOCOREF:Spec.organization-organization-2-gstype:spec
 39	Jutjat	Jutjat	PROPN	np0000o	_	45	nsubj	45:nsubj	ArgTem=arg0:agt|MWE=Jutjat_Social|MWEPOS=PROPN
 40	Social	Social	PROPN	_	_	39	flat	39:flat	_
-41	nº3	3	SYM	_	_	39	appos	39:appos	Entity=(NOCOREF:Spec.number-number-1-gstype:spec)
+41	nº3	3	PROPN	np00000	_	39	appos	39:appos	Entity=(NOCOREF:Spec.number-number-1-gstype:spec)
 42	de	de	ADP	sps00	_	43	case	43:case	_
 43	Girona	Girona	PROPN	np0000l	_	39	nmod	39:nmod	Entity=(CESSCATA200005299662c34-place-1-CorefType:ident,gstype:spec)NOCOREF:Spec.organization)
 44	va	anar	AUX	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	45	aux	45:aux	_
@@ -155148,7 +155148,7 @@
 # orig_file_sentence 034#71
 1	El	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	2:det	Entity=(CESSCATA2001012323829c7-organization-2-gstype:spec
 2	jutjat	jutjat	NOUN	ncms000	Gender=Masc|Number=Sing	7	nsubj	7:nsubj	ArgTem=arg0:agt
-3	nº7	7	SYM	_	_	2	appos	2:appos	Entity=(NOCOREF:Spec.number-number-1-gstype:spec)
+3	nº7	7	PROPN	np00000	_	2	appos	2:appos	Entity=(NOCOREF:Spec.number-number-1-gstype:spec)
 4	de	de	ADP	sps00	_	5	case	5:case	_
 5	Girona	Girona	PROPN	np0000l	_	2	nmod	2:nmod	Entity=(NOCOREF:Spec.location-place-1-gstype:spec)CESSCATA2001012323829c7)
 6	ha	haver	AUX	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux	7:aux	_
@@ -175279,7 +175279,7 @@
 15	Pliseners	Pliseners	PROPN	np0000o	_	12	conj	12:conj	_
 16	i	i	CCONJ	cc	_	17	cc	17:cc	_
 17	Opció	Opció	PROPN	np0000o	_	12	conj	12:conj	MWE=Opció_K95|MWEPOS=PROPN
-18	K95	K95	PROPN	_	_	17	flat	17:flat	Entity=CESSCATA2001111642981c3)|SpaceAfter=No
+18	K95	K95	PROPN	np00000	_	17	flat	17:flat	Entity=CESSCATA2001111642981c3)|SpaceAfter=No
 19	.	.	PUNCT	fp	PunctType=Peri	5	punct	5:punct	_
 
 # sent_id = CESS-CAT-A-20011116-42981-s4
@@ -226489,7 +226489,7 @@
 14	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	15:det	_
 15	Mundial	Mundial	PROPN	np0000a	_	12	nmod	12:nmod	Entity=(CESSCATAAP19990302131c4-other-1-gstype:spec|MWE=Mundial_de_F-1|MWEPOS=PROPN
 16	de	de	ADP	_	_	17	case	17:case	_
-17	F-1	F-1	PROPN	_	_	15	flat	15:flat	_
+17	F-1	F-1	PROPN	np00000	_	15	flat	15:flat	_
 18	que	que	PRON	pr0cn000	PronType=Rel	19	nsubj	19:nsubj	ArgTem=arg1:tem|Entity=(CESSCATAAP19990302131c4-other-1-CorefType:ident,gstype:spec)
 19	comença	començar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	acl:relcl	15:acl:relcl	_
 20	aquest	aquest	DET	dd0ms0	Gender=Masc|Number=Sing|PronType=Dem	21	det	21:det	Entity=(NOCOREF:Spec.date-time-2-gstype:spec
@@ -276094,7 +276094,7 @@
 9	de	de	ADP	spcms	_	11	case	11:case	_
 10	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	11:det	_
 11	Jutjat	Jutjat	PROPN	np0000o	_	8	nmod	8:nmod	Entity=(CESSCATAAP200002253475c12-organization-1-gstype:spec
-12	nº5	5	SYM	_	_	11	appos	11:appos	Entity=(NOCOREF:Spec.number-number-1-gstype:spec)
+12	nº5	5	PROPN	np00000	_	11	appos	11:appos	Entity=(NOCOREF:Spec.number-number-1-gstype:spec)
 13	de	de	ADP	sps00	_	14	case	14:case	_
 14	Figueres	Figueres	PROPN	np0000l	_	11	nmod	11:nmod	Entity=(CESSCATAAP200002253475c13-place-1-gstype:spec)CESSCATAAP200002253475c12)
 15	per	per	ADP	sps00	_	17	case	17:case	_
@@ -276283,7 +276283,7 @@
 # orig_file_sentence 093#74
 1	El	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	2:det	Entity=(CESSCATAAP200002253475c12-organization-2-CorefType:ident,gstype:spec
 2	Jutjat	Jutjat	PROPN	np0000o	_	8	nsubj	8:nsubj	ArgTem=arg0:agt
-3	nº5	5	SYM	_	_	2	appos	2:appos	Entity=(NOCOREF:Spec.number-number-1-gstype:spec)
+3	nº5	5	PROPN	np00000	_	2	appos	2:appos	Entity=(NOCOREF:Spec.number-number-1-gstype:spec)
 4	de	de	ADP	sps00	_	5	case	5:case	_
 5	Figueres	Figueres	PROPN	np0000l	_	2	nmod	2:nmod	Entity=(CESSCATAAP200002253475c13-place-1-CorefType:ident,gstype:spec)CESSCATAAP200002253475c12)
 6	no	no	ADV	rn	Polarity=Neg	8	advmod	8:advmod	_
@@ -297158,7 +297158,7 @@
 23	per	per	ADP	sps00	_	25	case	25:case	_
 24	l'	el	DET	da0cs0	Definite=Def|Number=Sing|PronType=Art	25	det	25:det	Entity=(CESSCATAAP200005168876c16-place-2-CorefType:ident,gstype:spec|SpaceAfter=No
 25	Autopista	Autopista	PROPN	np0000l	_	22	obl	22:obl	ArgTem=arg2:loc|MWE=Autopista_A-7|MWEPOS=PROPN
-26	A-7	A-7	PROPN	_	_	25	flat	25:flat	SpaceAfter=No
+26	A-7	A-7	PROPN	np00000	_	25	flat	25:flat	SpaceAfter=No
 27	,	,	PUNCT	fc	PunctType=Comm	30	punct	30:punct	_
 28-29	al	_	_	_	_	_	_	_	_
 28	a	a	ADP	spcms	_	30	case	30:case	_
@@ -401303,7 +401303,7 @@
 37	,	,	PUNCT	fc	PunctType=Comm	39	punct	39:punct	Entity=(CESSCATAAP2001080247c4-other-3-CorefType:pred.indefinit,gstype:spec
 38	un	un	DET	di0ms0	Gender=Masc|Number=Sing|PronType=Ind	39	det	39:det	_
 39	Volvo	Volvo	PROPN	np0000a	_	36	appos	36:appos	MWE=Volvo_S40|MWEPOS=PROPN
-40	S40	S40	PROPN	_	_	39	flat	39:flat	SpaceAfter=No
+40	S40	S40	PROPN	np00000	_	39	flat	39:flat	SpaceAfter=No
 41	,	,	PUNCT	fc	PunctType=Comm	39	punct	39:punct	Entity=CESSCATAAP2001080247c4)CESSCATAAP2001080247c4)CESSCATAAP2001080247c3)
 42	en	en	ADP	sps00	_	44	case	44:case	_
 43	una	un	DET	di0fs0	Gender=Fem|Number=Sing|PronType=Ind	44	det	44:det	Entity=(NOCOREF:Gen--2-gstype:gen
@@ -456934,7 +456934,7 @@
 5	parcel·la	parcel·la	NOUN	ncfs000	Gender=Fem|Number=Sing	2	obl:arg	2:obl:arg	ArgTem=arg2:atr
 6	de	de	ADP	sps00	_	8	case	8:case	_
 7	255'16	255.16	NUM	dn0000	NumForm=Digit|NumType=Card	8	nummod	8:nummod	Entity=(NOCOREF:Spec.number-number-2-gstype:spec
-8	m2	m2	SYM	_	_	5	nummod	5:nummod	_
+8	m2	m2	PROPN	np00000	_	5	nummod	5:nummod	_
 9	de	de	ADP	sps00	_	10	case	10:case	_
 10	superfície	superfície	NOUN	ncfs000	Gender=Fem|Number=Sing	8	nmod	8:nmod	Entity=NOCOREF:Spec.number)|SpaceAfter=No
 11	,	,	PUNCT	fc	PunctType=Comm	14	punct	14:punct	Entity=(CESSCATAAP2002051755508c5--4
@@ -456957,7 +456957,7 @@
 28	construïda	construït	ADJ	aq0fsp	Gender=Fem|Number=Sing|VerbForm=Part	26	amod	26:amod	_
 29	de	de	ADP	sps00	_	31	case	31:case	_
 30	1282'65	1282.65	NUM	dn0000	NumForm=Digit|NumType=Card	31	nummod	31:nummod	Entity=(NOCOREF:Spec.number-number-2-gstype:spec
-31	m2	m2	SYM	_	_	26	nummod	26:nummod	Entity=NOCOREF:Spec.number)|SpaceAfter=No
+31	m2	m2	PROPN	np00000	_	26	nummod	26:nummod	Entity=NOCOREF:Spec.number)|SpaceAfter=No
 32	,	,	PUNCT	fc	PunctType=Comm	35	punct	35:punct	Entity=NOCOREF:Gen)
 33	i	i	CCONJ	cc	_	35	cc	35:cc	_
 34	una	un	DET	di0fs0	Gender=Fem|Number=Sing|PronType=Ind	35	det	35:det	Entity=(NOCOREF:Gen--2-gstype:gen
@@ -456965,7 +456965,7 @@
 36	útil	útil	ADJ	aq0cs0	Number=Sing	35	amod	35:amod	_
 37	de	de	ADP	sps00	_	39	case	39:case	_
 38	1071'25	1071.25	NUM	dn0000	NumForm=Digit|NumType=Card	39	nummod	39:nummod	Entity=(NOCOREF:Spec.number-number-2-gstype:spec
-39	m2	m2	SYM	_	_	35	nummod	35:nummod	Entity=NOCOREF:Spec.number)NOCOREF:Gen)CESSCATAAP2002051755508c2)CESSCATAAP2002051755508c5)CESSCATAAP2002051755508c1)|SpaceAfter=No
+39	m2	m2	PROPN	np00000	_	35	nummod	35:nummod	Entity=NOCOREF:Spec.number)NOCOREF:Gen)CESSCATAAP2002051755508c2)CESSCATAAP2002051755508c5)CESSCATAAP2002051755508c1)|SpaceAfter=No
 40	.	.	PUNCT	fp	PunctType=Peri	2	punct	2:punct	_
 
 # sent_id = CESS-CAT-AAP-20020517-55508-s3
@@ -468990,7 +468990,7 @@
 27	Intervention	Intervention	PROPN	_	_	26	flat	26:flat	_
 28	in	in	ADP	_	_	29	case	29:case	_
 29	Civic	Civic	PROPN	_	_	26	flat	26:flat	_
-30	Society-http://rhizome.org/911	Society-http://rhizome.org/911	PROPN	_	_	26	flat	26:flat	Entity=NOCOREF:Spec.other)NOCOREF:Spec.person)|SpaceAfter=No
+30	Society-http://rhizome.org/911	Society-http://rhizome.org/911	PROPN	np00000	_	26	flat	26:flat	Entity=NOCOREF:Spec.other)NOCOREF:Spec.person)|SpaceAfter=No
 31	;	;	PUNCT	fx	PunctType=Semi	34	punct	34:punct	_
 32-33	del	_	_	_	_	_	_	_	_
 32	de	de	ADP	spcms	_	34	case	34:case	_

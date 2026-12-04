@@ -69603,7 +69603,7 @@
 67	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	65	punct	65:punct	Entity=NOCOREF:Spec.person)NOCOREF:Spec.other)|SpaceAfter=No
 68	,	,	PUNCT	fc	PunctType=Comm	69	punct	69:punct	_
 69	Caos	Caos	PROPN	np0000a	_	32	flat	32:flat	Entity=(NOCOREF:Spec.other-other-1-gstype:spec(NOCOREF:Spec.other-other-1-gstype:spec|MWE=Caos_n.13|MWEPOS=PROPN
-70	n.13	n.13	PROPN	_	_	69	flat	69:flat	Entity=NOCOREF:Spec.other)
+70	n.13	n.13	PROPN	np00000	_	69	flat	69:flat	Entity=NOCOREF:Spec.other)
 71	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	72	punct	72:punct	Entity=(NOCOREF:Spec.organization-organization-2-gstype:spec|SpaceAfter=No
 72	Falsterbo-Marí	Falsterbo-Marí	PROPN	np0000o	_	69	flat	69:flat	SpaceAfter=No
 73	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	72	punct	72:punct	Entity=NOCOREF:Spec.organization)NOCOREF:Spec.other)|SpaceAfter=No

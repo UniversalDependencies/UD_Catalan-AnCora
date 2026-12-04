@@ -15970,7 +15970,7 @@
 1	"	"	PUNCT	fe	PunctType=Quot	2	punct	2:punct	Entity=(CESSCATA2001031527617c1-other-2-CorefType:ident,gstype:spec|SpaceAfter=No
 2	Més	més	ADV	np0000a	Degree=Cmp	7	nsubj	7:nsubj	ArgTem=arg1:pat|MWE=Més_que_TV3|MWEPOS=PROPN
 3	que	que	SCONJ	_	_	4	case	4:case	_
-4	TV3	TV3	PROPN	_	_	2	flat	2:flat	SpaceAfter=No
+4	TV3	TV3	PROPN	np00000	_	2	flat	2:flat	SpaceAfter=No
 5	"	"	PUNCT	fe	PunctType=Quot	2	punct	2:punct	Entity=CESSCATA2001031527617c1)
 6	es	ell	PRON	p0000000	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	7	obj	7:obj	_
 7	publicà	publicar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
@@ -29572,7 +29572,7 @@
 25	de	de	ADP	sps00	_	26	case	26:case	_
 26	Jofresa	Jofresa	PROPN	np0000p	_	23	nmod	23:nmod	Entity=(CESSCATAAP19990501127c25-person-1-gstype:spec)NOCOREF:Gen)
 27	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	28	punct	28:punct	Entity=(NOCOREF:Spec.date-time-2-gstype:spec|SpaceAfter=No
-28	m.26	m.26	NOUN	_	_	23	appos	23:appos	SpaceAfter=No
+28	m.26	m.26	PROPN	np00000	_	23	appos	23:appos	SpaceAfter=No
 29	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	28	punct	28:punct	Entity=NOCOREF:Spec.date)|SpaceAfter=No
 30	,	,	PUNCT	fc	PunctType=Comm	36	punct	36:punct	_
 31	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	32	det	32:det	Entity=(CESSCATAAP19990501127c1-organization-2-CorefType:ident,gstype:spec
