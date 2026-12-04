@@ -60515,10 +60515,10 @@
 19	seguit	seguit	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	11	advmod	11:advmod	_
 20	de	de	ADP	sps00	_	21	case	21:case	_
 21	Nissan	Nissan	PROPN	np0000o	_	19	obl:arg	19:obl:arg	ArgTem=arg0:agt|Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec(NOCOREF:Spec.organization-organization-1-gstype:spec)
-22	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	23	punct	23:punct	Entity=(NOCOREF:Spec.number-number-2-gstype:spec|SpaceAfter=No
-23	-3	-3	SYM	_	NumForm=Digit	21	appos	21:appos	SpaceAfter=No|ToDo=CheckSplit
-24	%	%	SYM	_	NumForm=Digit	23	dep	23:dep	SpaceAfter=No|ToDo=CheckSplit
-25	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	23	punct	23:punct	Entity=NOCOREF:Spec.number)NOCOREF:Spec.organization)
+22	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	24	punct	24:punct	Entity=(NOCOREF:Spec.number-number-2-gstype:spec|SpaceAfter=No
+23	-3	-3	NUM	dn0000	NumForm=Digit|NumType=Card	24	nummod	24:nummod	SpaceAfter=No
+24	%	%	SYM	zp	_	21	appos	21:appos	SpaceAfter=No
+25	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	24	punct	24:punct	Entity=NOCOREF:Spec.number)NOCOREF:Spec.organization)
 26	i	i	CCONJ	cc	_	28	cc	28:cc	_
 27	d'	de	ADP	sps00	_	28	case	28:case	SpaceAfter=No
 28	Honda	Honda	PROPN	np0000o	_	21	conj	21:conj	Entity=(CESSCATAAP2002020261_gc11-organization-1-gstype:spec|SpaceAfter=No
