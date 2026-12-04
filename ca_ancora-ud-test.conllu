@@ -53303,7 +53303,7 @@
 14-15	del	_	_	_	_	_	_	_	_
 14	de	de	ADP	spcms	_	16	case	16:case	_
 15	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	16	det	16:det	_
-16	13-M	13-m	NOUN	_	_	13	nmod	13:nmod	Entity=(NOCOREF:Spec.date-time-1-gstype:spec)NOCOREF:Gen)|SpaceAfter=No
+16	13-M	13-m	PROPN	np00000	_	13	nmod	13:nmod	Entity=(NOCOREF:Spec.date-time-1-gstype:spec)NOCOREF:Gen)|SpaceAfter=No
 17	.	.	PUNCT	fp	PunctType=Peri	3	punct	3:punct	_
 
 # sent_id = CESS-CAT-AAP-20010801-32-s7
@@ -57973,7 +57973,7 @@
 40	atemptats	atemptat	NOUN	ncmp000	Gender=Masc|Number=Plur	37	obl	37:obl	Entity=(NOCOREF:Gen--1-gstype:gen,HomoDD
 41	de	de	ADP	sps00	_	43	case	43:case	_
 42	l'	el	DET	da0cs0	Definite=Def|Number=Sing|PronType=Art	43	det	43:det	Entity=(NOCOREF:Spec.date-time-2-gstype:spec|SpaceAfter=No
-43	11-S	11-s	NOUN	_	_	40	nmod	40:nmod	Entity=NOCOREF:Spec.date)NOCOREF:Gen)CESSCATAAP2002010258c8)NOCOREF:Gen)|SpaceAfter=No
+43	11-S	11-s	PROPN	np00000	_	40	nmod	40:nmod	Entity=NOCOREF:Spec.date)NOCOREF:Gen)CESSCATAAP2002010258c8)NOCOREF:Gen)|SpaceAfter=No
 44	.	.	PUNCT	fp	PunctType=Peri	4	punct	4:punct	_
 
 # global.Entity = eid-etype-head-other

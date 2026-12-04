@@ -22,10 +22,10 @@
     <tag name="CCONJ">15049</tag><!-- i, o, però, ni, sinó, mentre, y, que, bé, et -->
     <tag name="DET">87276</tag><!-- el, un, aquest, seu, la, tot, altre, mateix, algun, divers -->
     <tag name="INTJ">22</tag><!-- no, vaja, he, compte, déu, ep, hola, home, marbella, mira -->
-    <tag name="NOUN">97598</tag><!-- any, milió, pesseta, dia, obra, persona, president, mes, grup, empresa -->
+    <tag name="NOUN">97587</tag><!-- any, milió, pesseta, dia, obra, persona, president, mes, grup, empresa -->
     <tag name="NUM">10917</tag><!-- dos, tres, un, quatre, cent, 10, 1999, cinc, 2000, sis -->
     <tag name="PRON">23348</tag><!-- ell, que, hi, un, jo, tot, qual, on, què, en -->
-    <tag name="PROPN">46591</tag><!-- Catalunya, barcelona, generalitat, Govern, sant, ajuntament, Girona, Josep, CiU, PP -->
+    <tag name="PROPN">46602</tag><!-- Catalunya, barcelona, generalitat, Govern, sant, ajuntament, Girona, Josep, CiU, PP -->
     <tag name="PUNCT">57270</tag><!-- ,, ., ", ', (, ), -, :, ;, ? -->
     <tag name="SCONJ">10553</tag><!-- que, com, perquè, si, quan, segons, mentre, on, perqu, què -->
     <tag name="SYM">814</tag><!-- %, &, -, -3 -->
@@ -135,11 +135,11 @@
     <dep name="fixed">6987</dep>
     <dep name="flat">18015</dep>
     <dep name="mark">15210</dep>
-    <dep name="nmod">42403</dep>
+    <dep name="nmod">42406</dep>
     <dep name="nsubj">27068</dep>
     <dep name="nsubj:outer">11</dep>
     <dep name="nsubj:pass">597</dep>
-    <dep name="nummod">6270</dep>
+    <dep name="nummod">6267</dep>
     <dep name="obj">27039</dep>
     <dep name="obl">22051</dep>
     <dep name="obl:agent">1167</dep>
