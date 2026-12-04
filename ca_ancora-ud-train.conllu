@@ -200467,7 +200467,7 @@
 15	per	per	ADP	spcms	_	17	case	17:case	_
 16	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	17:det	_
 17	Decret	Decret	PROPN	np0000a	_	12	obl:agent	12:obl:agent	ArgTem=arg0:agt|Entity=(NOCOREF:Spec.other-other-1-gstype:spec|MWE=Decret_332/1986|MWEPOS=PROPN
-18	332/1986	332/1986	PROPN	_	_	17	flat	17:flat	SpaceAfter=No
+18	332/1986	332/1986	NUM	dn0000	NumForm=Digit|NumType=Card	17	flat	17:flat	SpaceAfter=No
 19	,	,	PUNCT	fc	PunctType=Comm	21	punct	21:punct	_
 20	de	de	ADP	sps00	_	21	case	21:case	_
 21	23	23	NUM	dn0000	NumForm=Digit|NumType=Card	17	nmod	17:nmod	Entity=(NOCOREF:Spec.date-time-1-gstype:spec|MWE=23_d'_octubre_de_1986|MWEPOS=NOUN

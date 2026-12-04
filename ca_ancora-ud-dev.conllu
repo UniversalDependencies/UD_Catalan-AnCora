@@ -21372,7 +21372,7 @@
 20	amb	amb	ADP	_	_	18	fixed	18:fixed	_
 21	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	22:det	Entity=(NOCOREF:Spec.other-other-2-gstype:spec
 22	Llei	Llei	PROPN	np0000a	_	10	obl	10:obl	MWE=Llei_2/2000|MWEPOS=PROPN
-23	2/2000	2/2000	PROPN	_	_	22	flat	22:flat	SpaceAfter=No
+23	2/2000	2/2000	NUM	dn0000	NumForm=Digit|NumType=Card	22	flat	22:flat	SpaceAfter=No
 24	,	,	PUNCT	fc	PunctType=Comm	26	punct	26:punct	_
 25	de	de	ADP	sps00	_	26	case	26:case	_
 26	4	4	NUM	dn0000	NumForm=Digit|NumType=Card	22	nmod	22:nmod	Entity=(NOCOREF:Spec.date-time-1-gstype:spec|MWE=4_de_maig|MWEPOS=NOUN

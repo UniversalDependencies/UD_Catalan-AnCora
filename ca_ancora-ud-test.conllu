@@ -26904,7 +26904,7 @@
 32	pel·lícules	pel·lícula	NOUN	nc00000	_	30	obj	30:obj	ArgTem=arg1:pat
 33	'	'	PUNCT	fz	PunctType=Quot	34	punct	34:punct	SpaceAfter=No
 34	8	8	NUM	np0000a	NumForm=Digit|NumType=Card	32	appos	32:appos	MWE=8_1/2_Women|MWEPOS=PROPN
-35	1/2	1/2	PROPN	_	_	34	flat	34:flat	_
+35	1/2	1/2	NUM	dn0000	NumForm=Digit|NumType=Card	34	flat	34:flat	_
 36	Women	Women	PROPN	_	_	35	flat	35:flat	SpaceAfter=No
 37	'	'	PUNCT	fz	PunctType=Quot	34	punct	34:punct	_
 38	i	i	CCONJ	cc	_	40	cc	40:cc	_
