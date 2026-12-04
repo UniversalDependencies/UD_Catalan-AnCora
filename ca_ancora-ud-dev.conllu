@@ -601,7 +601,7 @@
 6	de	de	ADP	spcms	_	8	case	8:case	_
 7	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	8:det	_
 8	creuer	creuer	NOUN	ncms000	Gender=Masc|Number=Sing	5	nmod	5:nmod	Entity=(NOCOREF:Spec.other-other-1-gstype:spec
-9	'	'	PUNCT	fe	PunctType=Quot	10	punct	10:punct	Entity=(NOCOREF:Spec.other-other-2-gstype:spec|SpaceAfter=No
+9	'	'	PUNCT	fz	PunctType=Quot	10	punct	10:punct	Entity=(NOCOREF:Spec.other-other-2-gstype:spec|SpaceAfter=No
 10	Silver	Silver	PROPN	np0000a	_	8	appos	8:appos	MWE=Silver_Shadow|MWEPOS=PROPN
 11	Shadow	Shadow	PROPN	_	_	10	flat	10:flat	_
 12	'	'	PUNCT	fz	PunctType=Quot	10	punct	10:punct	Entity=NOCOREF:Spec.other)
@@ -1747,7 +1747,7 @@
 15	,	,	PUNCT	fc	PunctType=Comm	17	punct	17:punct	Entity=(NOCOREF:Spec.date-time-3-gstype:spec
 16	els	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	17	det	17:det	_
 17	dimarts	dimarts	NOUN	_	_	13	obl	13:obl	ArgTem=argM:tmp|MWE=dimarts_,_a_les_19'30_hores|MWEPOS=NOUN
-18	,	,	PUNCT	_	_	21	punct	21:punct	_
+18	,	,	PUNCT	fc	PunctType=Comm	21	punct	21:punct	_
 19	a	a	ADP	_	_	21	case	21:case	_
 20	les	el	DET	_	Gender=Fem|Number=Plur|PronType=Art	21	det	21:det	_
 21	19'30	19'30	NOUN	_	_	17	compound	17:compound	_
@@ -8981,7 +8981,7 @@
 12	Caldes	Caldes	PROPN	_	_	5	flat	5:flat	_
 13	de	de	ADP	_	_	14	case	14:case	_
 14	Malavella	Malavella	PROPN	_	_	5	flat	5:flat	_
-15	'	'	PUNCT	fe	PunctType=Quot	2	punct	2:punct	_
+15	'	'	PUNCT	fz	PunctType=Quot	2	punct	2:punct	_
 16	de	de	ADP	sps00	_	17	case	17:case	_
 17	Marina	Marina	PROPN	np0000p	_	2	nmod	2:nmod	Entity=(NOCOREF:Spec.person-person-1-gstype:spec|MWE=Marina_Berbel|MWEPOS=PROPN
 18	Berbel	Berbel	PROPN	_	_	17	flat	17:flat	_
@@ -8996,7 +8996,7 @@
 27	'	'	PUNCT	fz	PunctType=Quot	29	punct	29:punct	_
 28	Els	el	DET	np0000a	Gender=Masc|Number=Plur|PronType=Art	29	det	29:det	MWE=Els_mosaics_._Estudi_de_la_fulla_de_la_Devesa|MWEPOS=PROPN
 29	mosaics	mosaics	PROPN	_	_	2	conj	2:conj	_
-30	.	.	PUNCT	_	_	29	punct	29:punct	_
+30	.	.	PUNCT	fp	PunctType=Peri	29	punct	29:punct	_
 31	Estudi	Estudi	PROPN	_	_	28	flat	28:flat	_
 32	de	de	ADP	_	_	34	case	34:case	_
 33	la	la	DET	_	Gender=Fem|Number=Sing|PronType=Art	34	det	34:det	_
@@ -10441,7 +10441,7 @@
 2	endemà	endemà	NOUN	ncms000	Gender=Masc|Number=Sing	17	obl	17:obl	ArgTem=argM:tmp|SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	Entity=(NOCOREF:Spec.date-time-2-gstype:spec
 4	diumenge	diumenge	NOUN	_	_	2	appos	2:appos	MWE=diumenge_,_a_dos_quarts_d'_una|MWEPOS=NOUN
-5	,	,	PUNCT	_	_	7	punct	7:punct	_
+5	,	,	PUNCT	fc	PunctType=Comm	7	punct	7:punct	_
 6	a	a	ADP	_	_	7	case	7:case	_
 7	dos	dos	NUM	_	Gender=Masc|NumForm=Word|NumType=Card	4	compound	4:compound	_
 8	quarts	quarts	NOUN	_	_	4	compound	4:compound	_
@@ -10472,7 +10472,7 @@
 32	haurà	haver	VERB	vmif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	17	conj	17:conj	_
 33	animació	animació	NOUN	ncfs000	Gender=Fem|Number=Sing	32	obj	32:obj	ArgTem=arg1:tem
 34	amb	amb	ADP	sps00	_	36	case	36:case	_
-35	'	'	PUNCT	fe	PunctType=Quot	36	punct	36:punct	SpaceAfter=No
+35	'	'	PUNCT	fz	PunctType=Quot	36	punct	36:punct	SpaceAfter=No
 36	mariachis	mariachi	NOUN	nc00000	_	33	nmod	33:nmod	SpaceAfter=No
 37	'	'	PUNCT	fz	PunctType=Quot	36	punct	36:punct	_
 38	.	.	PUNCT	fp	PunctType=Peri	17	punct	17:punct	_
@@ -16157,11 +16157,11 @@
 20	"	"	PUNCT	fe	PunctType=Quot	21	punct	21:punct	Entity=(NOCOREF:Spec.person-person-2-gstype:spec|SpaceAfter=No
 21	Nil	Nil	PROPN	np0000p	_	18	nmod	18:nmod	Entity=(CESSCATA2001031527617c12-person-1-gstype:spec|MWE=Nil_Fabra_.|MWEPOS=PROPN
 22	Fabra	Fabra	PROPN	_	_	21	flat	21:flat	_
-23	.	.	PUNCT	_	_	21	punct	21:punct	_
+23	.	.	PUNCT	fp	PunctType=Peri	21	punct	21:punct	_
 24	Periodista	periodista	NOUN	nccs000	Number=Sing	21	appos	21:appos	_
 25	i	i	CCONJ	cc	_	26	cc	26:cc	_
 26	escriptor	escriptor	NOUN	ncms000	_	24	conj	24:conj	MWE=escriptor_.|MWEPOS=NOUN
-27	.	.	PUNCT	_	_	24	punct	24:punct	Entity=CESSCATA2001031527617c12)
+27	.	.	PUNCT	fp	PunctType=Peri	24	punct	24:punct	Entity=CESSCATA2001031527617c12)
 28	Blanes	Blanes	PROPN	np0000l	_	21	nmod	21:nmod	Entity=(NOCOREF:Spec.location-place-1-gstype:spec)
 29	1843	1843	NOUN	_	_	28	appos	28:appos	Entity=(NOCOREF:Spec.date-time-1-gstype:spec)
 30	-	-	PUNCT	fg	PunctType=Dash	31	punct	31:punct	_
@@ -16193,14 +16193,14 @@
 5	unes	un	DET	di0fp0	Gender=Fem|Number=Plur|PronType=Ind	6	det	6:det	Entity=(NOCOREF:Gen--2-gstype:gen
 6	ratlles	ratlla	NOUN	ncfp000	Gender=Fem|Number=Plur	4	obj	4:obj	ArgTem=arg1:pat
 7	"	"	PUNCT	fe	PunctType=Quot	9	punct	9:punct	_
-8	:	:	PUNCT	fd	_	9	punct	9:punct	SpaceAfter=No
+8	:	:	PUNCT	fd	PunctType=Colo	9	punct	9:punct	SpaceAfter=No
 9	Fabra	Fabra	PROPN	np0000p	_	6	appos	6:appos	MWE=Fabra_i_Deàs_,_Nil_Maria|MWEPOS=PROPN
 10	i	i	CCONJ	_	_	11	cc	11:cc	_
 11	Deàs	Deàs	PROPN	_	_	9	conj	9:conj	_
-12	,	,	PUNCT	_	_	13	punct	13:punct	_
+12	,	,	PUNCT	fc	PunctType=Comm	13	punct	13:punct	_
 13	Nil	Nil	PROPN	_	_	9	flat	9:flat	_
 14	Maria	Maria	PROPN	_	_	13	flat	13:flat	_
-15	...	...	PUNCT	fs	PunctType=Comm	4	punct	4:punct	Entity=NOCOREF:Gen)
+15	...	...	PUNCT	fs	PunctType=Peri	4	punct	4:punct	Entity=NOCOREF:Gen)
 
 # sent_id = CESS-CAT-A-20010315-27617-s15B
 # text = Col·laborà en diversos diaris de Barcelona, on estrenà algunes peces de teatre.
@@ -16260,7 +16260,7 @@
 1	Deixà	deixar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 2	escrits	escrit	NOUN	ncmp000	Gender=Masc|Number=Plur	1	obj	1:obj	ArgTem=arg1:pat|Entity=(NOCOREF:Gen--1-gstype:gen
 3	polítics	polític	ADJ	aq0mp0	Gender=Masc|Number=Plur	2	amod	2:amod	Entity=NOCOREF:Gen)
-4	...	...	PUNCT	fs	PunctType=Comm	1	punct	1:punct	_
+4	...	...	PUNCT	fs	PunctType=Peri	1	punct	1:punct	_
 5	"	"	PUNCT	fe	PunctType=Quot	1	punct	1:punct	SpaceAfter=No
 6	.	.	PUNCT	fp	PunctType=Peri	1	punct	1:punct	_
 
@@ -16337,7 +16337,7 @@
 36	efa	efa	NOUN	ncfs000	Gender=Fem|Number=Sing	22	conj	22:conj	_
 37	de	de	ADP	sps00	_	38	case	38:case	_
 38	Fabra	Fabra	PROPN	np0000p	_	36	nmod	36:nmod	Entity=(CESSCATA2001031527617c12-person-1-CorefType:ident,gstype:spec|MWE=Fabra_,_Nil_Maria|MWEPOS=PROPN
-39	,	,	PUNCT	_	_	40	punct	40:punct	_
+39	,	,	PUNCT	fc	PunctType=Comm	40	punct	40:punct	_
 40	Nil	Nil	PROPN	_	_	38	flat	38:flat	_
 41	Maria	Maria	PROPN	_	_	40	flat	40:flat	Entity=CESSCATA2001031527617c12)NOCOREF:Gen)|SpaceAfter=No
 42	.	.	PUNCT	fp	PunctType=Peri	3	punct	3:punct	_
@@ -16749,13 +16749,13 @@
 25	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	27	det	27:det	Entity=(NOCOREF:Spec.other-other-3-gstype:spec
 26	cèlebre	cèlebre	ADJ	aq0cs0	Number=Sing	27	amod	27:amod	_
 27	frase	frase	NOUN	ncfs000	Gender=Fem|Number=Sing	23	nmod	23:nmod	_
-28	"	"	PUNCT	_	PunctType=Quot	33	punct	33:punct	Entity=(NOCOREF:Spec.other-other-6-gstype:spec|SpaceAfter=No
+28	"	"	PUNCT	fe	PunctType=Quot	33	punct	33:punct	Entity=(NOCOREF:Spec.other-other-6-gstype:spec|SpaceAfter=No
 29	Mister	mister	NOUN	_	Gender=Masc|Number=Sing	33	dislocated	33:dislocated	_
 30	Livingstone	Livingstone	PROPN	_	_	29	appos	29:appos	SpaceAfter=No
-31	,	,	PUNCT	_	PunctType=Comm	29	punct	29:punct	_
+31	,	,	PUNCT	fc	PunctType=Comm	29	punct	29:punct	_
 32	I	I	PRON	_	Foreign=Yes|Number=Sing|Person=1|PronType=Prs	33	obj	33:obj	Lang=en
 33	suppose	suppose	VERB	_	Foreign=Yes|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	27	parataxis	27:parataxis	Lang=en|SpaceAfter=No
-34	"	"	PUNCT	_	PunctType=Quot	33	punct	33:punct	Entity=NOCOREF:Spec.other)NOCOREF:Spec.other)|SpaceAfter=No
+34	"	"	PUNCT	fe	PunctType=Quot	33	punct	33:punct	Entity=NOCOREF:Spec.other)NOCOREF:Spec.other)|SpaceAfter=No
 35	,	,	PUNCT	fc	PunctType=Comm	36	punct	36:punct	Entity=(CESSCATA2001031527617c37-person-2-CorefType:pred.definit,gstype:spec
 36	Stanley	Stanley	PROPN	np0000p	_	23	appos	23:appos	SpaceAfter=No
 37	,	,	PUNCT	fc	PunctType=Comm	36	punct	36:punct	Entity=CESSCATA2001031527617c37)CESSCATA2001031527617c37)
@@ -19441,7 +19441,7 @@
 21	s'	ell	PRON	p0300000	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	23	obj	23:obj	SpaceAfter=No
 22	hi	hi	PRON	pp3cn000	Case=Loc|Person=3|PronType=Prs	23	obl	23:obl	ArgTem=argM:adv|Entity=(CESSCATA2001031527617c112--1-CorefType:ident)
 23	posa	posar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	acl:relcl	14:acl:relcl	Entity=CESSCATA2001031527617c112)
-24	...	...	PUNCT	fs	PunctType=Comm	14	punct	14:punct	_
+24	...	...	PUNCT	fs	PunctType=Peri	14	punct	14:punct	_
 
 # sent_id = CESS-CAT-A-20010315-27617-s94
 # text = Dues vegades en la mateixa roca.
@@ -22103,7 +22103,7 @@
 29	una	un	DET	di0fs0	Gender=Fem|Number=Sing|PronType=Ind	30	det	30:det	Entity=(CESSCATA2001102341218c6-organization-2-CorefType:ident,gstype:spec
 30	agència	agència	NOUN	ncfs000	Gender=Fem|Number=Sing	25	obj	25:obj	ArgTem=arg1:pat
 31	pròpia	propi	ADJ	aq0fs0	Gender=Fem|Number=Sing	30	amod	30:amod	Entity=CESSCATA2001102341218c6)|SpaceAfter=No
-32	'	'	PUNCT	fe	PunctType=Quot	20	punct	20:punct	_
+32	'	'	PUNCT	fz	PunctType=Quot	20	punct	20:punct	_
 33	.	.	PUNCT	fp	PunctType=Peri	2	punct	2:punct	_
 
 # global.Entity = eid-etype-head-other
@@ -22213,9 +22213,9 @@
 30	Etxebarria	Etxebarria	PROPN	_	_	29	flat	29:flat	Entity=CESSCATA2002012146870c4)
 31	'	'	PUNCT	fz	PunctType=Quot	32	punct	32:punct	Entity=(CESSCATA2002012146870c2-other-2-CorefType:pred.definit,gstype:spec|SpaceAfter=No
 32	Amor	Amor	PROPN	np0000a	_	27	appos	27:appos	MWE=Amor_,_curiosidad_,_Prozac_y_dudas|MWEPOS=PROPN
-33	,	,	PUNCT	_	_	34	punct	34:punct	_
+33	,	,	PUNCT	fc	PunctType=Comm	34	punct	34:punct	_
 34	curiosidad	curiosidad	PROPN	_	_	32	conj	32:conj	_
-35	,	,	PUNCT	_	_	36	punct	36:punct	_
+35	,	,	PUNCT	fc	PunctType=Comm	36	punct	36:punct	_
 36	Prozac	Prozac	PROPN	_	_	32	conj	32:conj	_
 37	y	y	CCONJ	_	_	38	cc	38:cc	_
 38	dudas	dudas	PROPN	_	_	32	conj	32:conj	SpaceAfter=No
@@ -22259,7 +22259,7 @@
 4	estrena	estrenar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 5	aquest	aquest	DET	dd0ms0	Gender=Masc|Number=Sing|PronType=Dem	6	det	6:det	Entity=(CESSCATA2002012146870c24-time-2-gstype:spec
 6	dimecres	dimecres	NOUN	_	_	4	obl	4:obl	ArgTem=argM:tmp|MWE=dimecres_,_dia_23|MWEPOS=NOUN
-7	,	,	PUNCT	_	_	8	punct	8:punct	_
+7	,	,	PUNCT	fc	PunctType=Comm	8	punct	8:punct	_
 8	dia	dia	NOUN	_	_	6	compound	6:compound	_
 9	23	23	NUM	_	NumForm=Digit|NumType=Card	6	compound	6:compound	Entity=CESSCATA2002012146870c24)|SpaceAfter=No
 10	,	,	PUNCT	fc	PunctType=Comm	13	punct	13:punct	_
@@ -22303,7 +22303,7 @@
 # orig_file_sentence 005#98
 1	'	'	PUNCT	fz	PunctType=Quot	2	punct	2:punct	Entity=(CESSCATA2002012146870c3-other-2-CorefType:ident,gstype:spec|SpaceAfter=No
 2	Amor	Amor	PROPN	np0000a	_	10	nsubj	10:nsubj	ArgTem=arg1:tem|MWE=Amor_,_Prozac_i_dubtes|MWEPOS=PROPN
-3	,	,	PUNCT	_	_	4	punct	4:punct	_
+3	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
 4	Prozac	Prozac	PROPN	_	_	2	conj	2:conj	_
 5	i	i	CCONJ	_	_	6	cc	6:cc	_
 6	dubtes	dubtes	PROPN	_	_	2	conj	2:conj	SpaceAfter=No
@@ -22326,9 +22326,9 @@
 23	Etxebarria	Etxebarria	PROPN	_	_	22	flat	22:flat	Entity=CESSCATA2002012146870c4)
 24	'	'	PUNCT	fz	PunctType=Quot	25	punct	25:punct	Entity=(CESSCATA2002012146870c2-other-2-CorefType:pred.definit,gstype:spec|SpaceAfter=No
 25	Amor	Amor	PROPN	np0000a	_	20	appos	20:appos	MWE=Amor_,_curiosidad_,_Prozac_y_dudas|MWEPOS=PROPN
-26	,	,	PUNCT	_	_	27	punct	27:punct	_
+26	,	,	PUNCT	fc	PunctType=Comm	27	punct	27:punct	_
 27	curiosidad	curiosidad	PROPN	_	_	25	conj	25:conj	_
-28	,	,	PUNCT	_	_	29	punct	29:punct	_
+28	,	,	PUNCT	fc	PunctType=Comm	29	punct	29:punct	_
 29	Prozac	Prozac	PROPN	_	_	25	conj	25:conj	_
 30	y	y	CCONJ	_	_	31	cc	31:cc	_
 31	dudas	dudas	PROPN	_	_	25	conj	25:conj	SpaceAfter=No
@@ -23091,7 +23091,7 @@
 # orig_file_sentence 006#20
 1	'	'	PUNCT	fz	PunctType=Quot	2	punct	2:punct	Entity=(CESSCATA2002012146870c3-other-2-CorefType:ident,gstype:spec|SpaceAfter=No
 2	Amor	Amor	PROPN	np0000a	_	11	nsubj	11:nsubj	ArgTem=arg1:tem|MWE=Amor_,_Prozac_i_dubtes|MWEPOS=PROPN
-3	,	,	PUNCT	_	_	4	punct	4:punct	_
+3	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
 4	Prozac	Prozac	PROPN	_	_	2	conj	2:conj	_
 5	i	i	CCONJ	_	_	6	cc	6:cc	_
 6	dubtes	dubtes	PROPN	_	_	2	conj	2:conj	SpaceAfter=No
@@ -23334,7 +23334,7 @@
 22	'	'	PUNCT	fz	PunctType=Quot	23	punct	23:punct	Entity=(NOCOREF:Spec.other-other-2-gstype:spec|SpaceAfter=No
 23	Costa	Costa	PROPN	np0000a	_	21	appos	21:appos	MWE=Costa_Brava_:_Paisatge_i_turisme|MWEPOS=PROPN
 24	Brava	Brava	PROPN	_	_	23	flat	23:flat	_
-25	:	:	PUNCT	_	_	26	punct	26:punct	_
+25	:	:	PUNCT	fd	PunctType=Colo	26	punct	26:punct	_
 26	Paisatge	Paisatge	PROPN	_	_	23	flat	23:flat	_
 27	i	i	CCONJ	_	_	28	cc	28:cc	_
 28	turisme	turisme	PROPN	_	_	26	conj	26:conj	SpaceAfter=No
@@ -23463,7 +23463,7 @@
 7	de	de	ADP	spcms	_	9	case	9:case	_
 8	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	9:det	_
 9	CILMA	CILMA	PROPN	np0000o	_	5	nmod	5:nmod	Entity=(CESSCATA2002012447193c2-organization-1-CorefType:ident,gstype:spec|MWE=CILMA_.|MWEPOS=PROPN
-10	.	.	PUNCT	_	_	9	punct	9:punct	Entity=CESSCATA2002012447193c2)CESSCATA2002012447193c7)CESSCATA2002012447193c7)|SpaceAfter=No
+10	.	.	PUNCT	fp	PunctType=Peri	9	punct	9:punct	Entity=CESSCATA2002012447193c2)CESSCATA2002012447193c7)CESSCATA2002012447193c7)|SpaceAfter=No
 11	,	,	PUNCT	fc	PunctType=Comm	2	punct	2:punct	_
 12	aquest	aquest	DET	dd0ms0	Gender=Masc|Number=Sing|PronType=Dem	13	det	13:det	Entity=(CESSCATA2002012447193c6-other-2-CorefType:ident,gstype:spec
 13	programa	programa	NOUN	ncms000	Gender=Masc|Number=Sing	15	nsubj	15:nsubj	ArgTem=arg1:tem|Entity=CESSCATA2002012447193c6)
@@ -26036,7 +26036,7 @@
 6	de	de	ADP	spcms	_	8	case	8:case	_
 7	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	8:det	_
 8	PSE	PSE	PROPN	np0000o	_	5	nmod	5:nmod	Entity=(CESSCATAAP1998110235c5-organization-1-CorefType:ident,gstype:spec|MWE=PSE_-_EE|MWEPOS=PROPN
-9	-	-	PUNCT	_	_	10	punct	10:punct	_
+9	-	-	PUNCT	fg	PunctType=Dash	10	punct	10:punct	_
 10	EE	EE	PROPN	_	_	8	flat	8:flat	Entity=CESSCATAAP1998110235c5)CESSCATAAP1998110235c4)CESSCATAAP1998110235c3)
 11	es	ell	PRON	p0000000	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	13	obj	13:obj	_
 12	va	anar	AUX	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	aux	13:aux	_
@@ -26278,7 +26278,7 @@
 29	de	de	ADP	spcms	_	31	case	31:case	_
 30	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	31	det	31:det	_
 31	PSE	PSE	PROPN	np0000o	_	28	nmod	28:nmod	Entity=(CESSCATAAP1998110235c5-organization-1-CorefType:ident,gstype:spec|MWE=PSE_-_EE|MWEPOS=PROPN
-32	-	-	PUNCT	_	_	33	punct	33:punct	_
+32	-	-	PUNCT	fg	PunctType=Dash	33	punct	33:punct	_
 33	EE	EE	PROPN	_	_	31	flat	31:flat	Entity=CESSCATAAP1998110235c5)NOCOREF:Spec.other)
 34	davant	davant	ADP	sps00	_	36	case	36:case	_
 35	les	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	36	det	36:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
@@ -29670,7 +29670,7 @@
 45	60-59	60-59	NUM	_	NumForm=Digit|NumType=Card	41	nummod	41:nummod	Entity=(NOCOREF:Spec.number-number-1-gstype:spec)|SpaceAfter=No
 46	,	,	PUNCT	fc	PunctType=Comm	47	punct	47:punct	Entity=(NOCOREF:Spec.date-time-2-gstype:spec
 47	m.36	metre	NOUN	ncmn000	Gender=Masc	45	appos	45:appos	Entity=NOCOREF:Spec.date)|SpaceAfter=No
-48	)	)	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	45	punct	45:punct	Entity=NOCOREF:Gen)NOCOREF:Gen)|SpaceAfter=No
+48	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	45	punct	45:punct	Entity=NOCOREF:Gen)NOCOREF:Gen)|SpaceAfter=No
 49	.	.	PUNCT	fp	PunctType=Peri	9	punct	9:punct	_
 
 # sent_id = CESS-CAT-AAP-19990501-127-s18
@@ -33573,9 +33573,9 @@
 1	"	"	PUNCT	fe	PunctType=Quot	8	punct	8:punct	SpaceAfter=No
 2	A	a	ADP	sps00	_	3	case	3:case	_
 3	Virgínia	Virgínia	PROPN	np0000l	_	8	obl	8:obl	ArgTem=argM:loc|Entity=(NOCOREF:Spec.location-place-1-gstype:spec(CESSCATAAP2000010329c11-place-1-gstype:spec)
-4	(	(	PUNCT	fpt	PunctSide=Ini|PunctType=Brck	5	punct	5:punct	Entity=(CESSCATAAP2000010329c6-place-2-CorefType:ident,gstype:spec|SpaceAfter=No
+4	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	5	punct	5:punct	Entity=(CESSCATAAP2000010329c6-place-2-CorefType:ident,gstype:spec|SpaceAfter=No
 5	EUA	EUA	PROPN	np0000l	_	3	flat	3:flat	SpaceAfter=No
-6	)	)	PUNCT	fpa	PunctSide=Fin|PunctType=Brck	5	punct	5:punct	Entity=CESSCATAAP2000010329c6)NOCOREF:Spec.location)
+6	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	5	punct	5:punct	Entity=CESSCATAAP2000010329c6)NOCOREF:Spec.location)
 7	ens	jo	PRON	pp1cp000	Case=Acc,Dat|Number=Plur|Person=1|PronType=Prs	8	obl:arg	8:obl:arg	ArgTem=arg2:ben|Entity=(CESSCATAAP2000010329c1_PLUS_CESSCATAAP2000010329c4-other-1-CorefType:ident,gstype:spec)
 8	esperen	esperar	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 9	negociacions	negociació	NOUN	ncfp000	Gender=Fem|Number=Plur	8	nsubj	8:nsubj	ArgTem=arg1:tem|Entity=(NOCOREF:Gen--1-gstype:gen
@@ -34245,7 +34245,7 @@
 51	,	,	PUNCT	fc	PunctType=Comm	53	punct	53:punct	_
 52	un	un	DET	di0ms0	Gender=Masc|Number=Sing|PronType=Ind	53	det	53:det	Entity=(NOCOREF:Gen--2-gstype:gen
 53	telèfon-fax	telèfon-fax	NOUN	nc00000	_	50	appos	50:appos	Entity=NOCOREF:Gen)|SpaceAfter=No
-54	.	.	PUNCT	fc	PunctType=Comm	50	punct	50:punct	_
+54	.	.	PUNCT	fp	PunctType=Peri	50	punct	50:punct	_
 55	contestador	contestador	NOUN	ncms000	Gender=Masc|Number=Sing	50	appos	50:appos	Entity=(NOCOREF:Gen--1-gstype:gen)|SpaceAfter=No
 56	,	,	PUNCT	fc	PunctType=Comm	58	punct	58:punct	_
 57	una	un	DET	di0fs0	Gender=Fem|Number=Sing|PronType=Ind	58	det	58:det	Entity=(NOCOREF:Gen--2-gstype:gen
@@ -38207,9 +38207,9 @@
 3	inconstant	inconstant	ADJ	_	_	2	amod	2:amod	_
 4	o	o	CCONJ	cc	_	7	cc	7:cc	_
 5	Les	el	DET	np0000a	Gender=Fem|Number=Plur|PronType=Art	7	det	7:det	MWE=Les_'_tragaderas_'_del_caiman|MWEPOS=PROPN
-6	'	'	PUNCT	_	PunctType=Quot	7	punct	7:punct	SpaceAfter=No
+6	'	'	PUNCT	fz	PunctType=Quot	7	punct	7:punct	SpaceAfter=No
 7	tragaderas	tragadera	NOUN	_	_	2	conj	2:conj	SpaceAfter=No
-8	'	'	PUNCT	_	PunctType=Quot	7	punct	7:punct	_
+8	'	'	PUNCT	fz	PunctType=Quot	7	punct	7:punct	_
 9-10	del	_	_	_	_	_	_	_	_
 9	de	de	ADP	_	_	11	case	11:case	_
 10	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	11:det	_
@@ -38778,7 +38778,7 @@
 46	Quico	Quico	PROPN	np0000o	_	40	nmod	40:nmod	Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec|MWE=Quico_el_Cèlio_,_el_Noi_i_el_Mut_de_Ferreries|MWEPOS=PROPN
 47	el	el	DET	_	Gender=Masc|Number=Sing|PronType=Art	48	det	48:det	_
 48	Cèlio	Cèlio	PROPN	_	_	46	flat	46:flat	_
-49	,	,	PUNCT	_	_	51	punct	51:punct	_
+49	,	,	PUNCT	fc	PunctType=Comm	51	punct	51:punct	_
 50	el	el	DET	_	Gender=Masc|Number=Sing|PronType=Art	51	det	51:det	_
 51	Noi	Noi	PROPN	_	_	48	conj	48:conj	_
 52	i	i	CCONJ	_	_	54	cc	54:cc	_
@@ -40267,7 +40267,7 @@
 21	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	22:det	_
 22	identificació	identificació	NOUN	ncfs000	Gender=Fem|Number=Sing	19	obj	19:obj	ArgTem=arg1:pat
 23	Pujol	Pujol	PROPN	np0000a	_	22	appos	22:appos	Entity=(NOCOREF:Spec.other-other-1-gstype:spec|MWE=Pujol_._Catalanisme|MWEPOS=PROPN
-24	.	.	PUNCT	_	_	23	punct	23:punct	_
+24	.	.	PUNCT	fp	PunctType=Peri	23	punct	23:punct	_
 25	Catalanisme	Catalanisme	PROPN	_	_	23	flat	23:flat	Entity=NOCOREF:Spec.other)|SpaceAfter=No
 26	'	'	PUNCT	fz	PunctType=Quot	22	punct	22:punct	Entity=NOCOREF:Gen)|SpaceAfter=No
 27	,	,	PUNCT	fc	PunctType=Comm	19	punct	19:punct	Entity=CESSCATAAP2001010522726c8)
@@ -43346,7 +43346,7 @@
 7	'	'	PUNCT	fz	PunctType=Quot	8	punct	8:punct	Entity=(NOCOREF:Spec.other-other-2-gstype:spec|SpaceAfter=No
 8	Joan	Joan	PROPN	np0000a	_	6	appos	6:appos	MWE=Joan_Guinjoan_,_el_testimoni_d'_un_músic|MWEPOS=PROPN
 9	Guinjoan	Guinjoan	PROPN	_	_	8	flat	8:flat	_
-10	,	,	PUNCT	_	_	12	punct	12:punct	_
+10	,	,	PUNCT	fc	PunctType=Comm	12	punct	12:punct	_
 11	el	el	DET	_	Gender=Masc|Number=Sing|PronType=Art	12	det	12:det	_
 12	testimoni	testimoni	PROPN	_	_	8	flat	8:flat	_
 13	d'	de	ADP	_	_	15	case	15:case	SpaceAfter=No
@@ -45429,7 +45429,7 @@
 50	fira	fira	NOUN	ncfs000	Gender=Fem|Number=Sing	42	obj	42:obj	ArgTem=arg1:pat
 51	'	'	PUNCT	fz	PunctType=Quot	52	punct	52:punct	Entity=(NOCOREF:Spec.other-other-2-gstype:spec|SpaceAfter=No
 52	Moianès	Moianès	PROPN	np0000a	_	50	appos	50:appos	MWE=Moianès_,_turisme_i_lleure|MWEPOS=PROPN
-53	,	,	PUNCT	_	_	54	punct	54:punct	_
+53	,	,	PUNCT	fc	PunctType=Comm	54	punct	54:punct	_
 54	turisme	turisme	PROPN	_	_	52	conj	52:conj	_
 55	i	i	CCONJ	_	_	56	cc	56:cc	_
 56	lleure	lleure	PROPN	_	_	52	conj	52:conj	SpaceAfter=No
@@ -45495,7 +45495,7 @@
 # orig_file_sentence 011#63
 1	'	'	PUNCT	fz	PunctType=Quot	2	punct	2:punct	Entity=(CESSCATAAP2001052131752c3-other-2-CorefType:ident,gstype:spec|SpaceAfter=No
 2	Moianès	Moianès	PROPN	np0000a	_	8	nsubj	8:nsubj	ArgTem=arg0:agt|MWE=Moianès_,_turisme_i_lleure|MWEPOS=PROPN
-3	,	,	PUNCT	_	_	4	punct	4:punct	_
+3	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
 4	turisme	turisme	PROPN	_	_	2	conj	2:conj	_
 5	i	i	CCONJ	_	_	6	cc	6:cc	_
 6	lleure	lleure	PROPN	_	_	2	conj	2:conj	SpaceAfter=No
@@ -46898,7 +46898,7 @@
 10	Quiere	Quiere	PROPN	np0000a	_	9	appos	9:appos	Entity=(NOCOREF:Spec.other-other-1-gstype:spec|MWE=Quiere_ser_millonario_?|MWEPOS=PROPN
 11	ser	ser	PROPN	_	_	10	flat	10:flat	_
 12	millonario	millonario	PROPN	_	_	10	flat	10:flat	_
-13	?	?	PUNCT	_	_	10	punct	10:punct	Entity=NOCOREF:Spec.other)|SpaceAfter=No
+13	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	10	punct	10:punct	Entity=NOCOREF:Spec.other)|SpaceAfter=No
 14	:	:	PUNCT	fd	PunctType=Colo	18	punct	18:punct	_
 15	totes	tot	DET	di0fp0	Gender=Fem|Number=Plur|PronType=Tot	17	det	17:det	Entity=(NOCOREF:Gen--3-gstype:gen
 16	les	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	17	det	17:det	_
@@ -52584,14 +52584,14 @@
 15	a	a	ADP	_	_	17	case	17:case	_
 16	la	la	DET	_	Gender=Fem|Number=Sing|PronType=Art	17	det	17:det	_
 17	Garona	Garona	PROPN	_	_	14	flat	14:flat	_
-18	:	:	PUNCT	_	_	19	punct	19:punct	_
+18	:	:	PUNCT	fd	PunctType=Colo	19	punct	19:punct	_
 19	convergència	convergència	PROPN	_	_	17	flat	17:flat	_
 20	de	de	ADP	_	_	21	case	21:case	_
 21	tecnologies	tecnologies	PROPN	_	_	17	flat	17:flat	_
 22	de	de	ADP	_	_	24	case	24:case	_
 23	la	la	DET	_	Gender=Fem|Number=Sing|PronType=Art	24	det	24:det	_
 24	informació	informació	PROPN	_	_	17	flat	17:flat	_
-25	,	,	PUNCT	_	_	28	punct	28:punct	_
+25	,	,	PUNCT	fc	PunctType=Comm	28	punct	28:punct	_
 26	de	de	ADP	_	_	28	case	28:case	_
 27	la	la	DET	_	Gender=Fem|Number=Sing|PronType=Art	28	det	28:det	_
 28	comunicació	comunicació	PROPN	_	_	24	conj	24:conj	_
@@ -53915,7 +53915,7 @@
 29	de	de	ADP	sps00	_	30	case	30:case	_
 30	Josep	Josep	PROPN	np0000p	_	28	nmod	28:nmod	Entity=(CESSCATAAP2002011646628c3-person-1-CorefType:ident,gstype:spec|MWE=Josep_Pallach|MWEPOS=PROPN
 31	Pallach	Pallach	PROPN	_	_	30	flat	30:flat	Entity=CESSCATAAP2002011646628c3)NOCOREF:Gen)|SpaceAfter=No
-32	'	'	PUNCT	fe	PunctType=Quot	18	punct	18:punct	_
+32	'	'	PUNCT	fz	PunctType=Quot	18	punct	18:punct	_
 33	i	i	CCONJ	cc	_	41	cc	41:cc	_
 34	que	que	SCONJ	cs	_	41	mark	41:mark	_
 35	'	'	PUNCT	fz	PunctType=Quot	41	punct	41:punct	Entity=(NOCOREF:Gen--4-gstype:gen,HomoDD|SpaceAfter=No
@@ -54390,10 +54390,10 @@
 23	de	de	ADP	sps00	_	25	case	25:case	_
 24	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	25	det	25:det	Entity=(NOCOREF:Spec.organization-organization-2-gstype:spec
 25	Fundació	Fundació	PROPN	np0000o	_	21	nmod	21:nmod	MWE=Fundació_'_la_Caixa_'|MWEPOS=PROPN
-26	'	'	PUNCT	_	PunctType=Quot	28	punct	28:punct	SpaceAfter=No
+26	'	'	PUNCT	fz	PunctType=Quot	28	punct	28:punct	SpaceAfter=No
 27	la	la	DET	_	Gender=Fem|Number=Sing|PronType=Art	28	det	28:det	_
 28	Caixa	Caixa	PROPN	_	_	25	flat	25:flat	SpaceAfter=No
-29	'	'	PUNCT	_	PunctType=Quot	28	punct	28:punct	Entity=NOCOREF:Spec.organization)
+29	'	'	PUNCT	fz	PunctType=Quot	28	punct	28:punct	Entity=NOCOREF:Spec.organization)
 30	de	de	ADP	sps00	_	31	case	31:case	_
 31	Lleida	Lleida	PROPN	np0000l	_	21	nmod	21:nmod	Entity=(CESSCATAAP2002012947505c3-place-1-gstype:spec)NOCOREF:Spec.location)
 32	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	33	punct	33:punct	Entity=(NOCOREF:Spec.location-place-2-gstype:spec|SpaceAfter=No
@@ -55773,7 +55773,7 @@
 3	enfonsada	enfonsat	ADJ	aq0fsp	Gender=Fem|Number=Sing|VerbForm=Part	12	ccomp	12:ccomp	ArgTem=arg2:atr|SpaceAfter=No
 4	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	_
 5	indignada	indignat	ADJ	aq0fsp	Gender=Fem|Number=Sing|VerbForm=Part	3	advmod	3:advmod	_
-6	...	...	PUNCT	fs	PunctType=Comm	3	punct	3:punct	SpaceAfter=No
+6	...	...	PUNCT	fs	PunctType=Peri	3	punct	3:punct	SpaceAfter=No
 7	"	"	PUNCT	fe	PunctType=Quot	3	punct	3:punct	SpaceAfter=No
 8	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
 9	només	només	ADV	rg	_	12	advmod	12:advmod	_
@@ -59077,7 +59077,7 @@
 3	els	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	4	det	4:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 4	rotatius	rotatiu	NOUN	ncmp000	Gender=Masc|Number=Plur	2	nsubj	2:nsubj	ArgTem=arg1:tem
 5	Tele	Tele	PROPN	np0000a	_	4	appos	4:appos	Entity=(CESSCATAAP2002040283c10-other-1-gstype:spec|MWE=Tele_/_Exprés|MWEPOS=PROPN
-6	/	/	PUNCT	_	_	7	punct	7:punct	_
+6	/	/	PUNCT	fh	PunctType=Colo	7	punct	7:punct	_
 7	Exprés	Exprés	PROPN	_	_	5	flat	5:flat	Entity=CESSCATAAP2002040283c10)|SpaceAfter=No
 8	,	,	PUNCT	fc	PunctType=Comm	9	punct	9:punct	_
 9	Catalunya	Catalunya	PROPN	np0000a	_	5	flat	5:flat	Entity=(NOCOREF:Spec.other-other-1-gstype:spec|MWE=Catalunya_Exprés|MWEPOS=PROPN
@@ -59483,7 +59483,7 @@
 3	Diario	Diario	PROPN	_	_	2	flat	2:flat	Entity=CESSCATAAP2002040283c4)
 4	com	com	SCONJ	cs	_	2	case	2:case	_
 5	Tele	Tele	PROPN	np0000a	_	2	conj	2:conj	Entity=(CESSCATAAP2002040283c10-other-1-CorefType:ident,gstype:spec|MWE=Tele_/_Exprés|MWEPOS=PROPN
-6	/	/	PUNCT	_	_	7	punct	7:punct	_
+6	/	/	PUNCT	fh	PunctType=Colo	7	punct	7:punct	_
 7	Exprés	Exprés	PROPN	_	_	5	flat	5:flat	Entity=CESSCATAAP2002040283c10)
 8	van	anar	AUX	vaip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	aux	9:aux	_
 9	donar	donar	VERB	vmn0000	VerbForm=Inf	0	root	0:root	_
@@ -60298,7 +60298,7 @@
 8	i	i	CCONJ	cc	_	9	cc	9:cc	_
 9	Actuacions	Actuacions	PROPN	np0000o	_	6	conj	6:conj	Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec|MWE=Actuacions_Exteriors_,_Cooperació_i_Solidaritat|MWEPOS=PROPN
 10	Exteriors	Exteriors	PROPN	_	_	9	flat	9:flat	_
-11	,	,	PUNCT	_	_	12	punct	12:punct	_
+11	,	,	PUNCT	fc	PunctType=Comm	12	punct	12:punct	_
 12	Cooperació	Cooperació	PROPN	_	_	9	conj	9:conj	_
 13	i	i	CCONJ	_	_	14	cc	14:cc	_
 14	Solidaritat	Solidaritat	PROPN	_	_	9	conj	9:conj	Entity=NOCOREF:Spec.organization)NOCOREF:Spec.organization)
@@ -61885,16 +61885,16 @@
 14	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	15:det	Entity=(NOCOREF:Spec.other-other-2-gstype:spec
 15	títol	títol	NOUN	ncms000	Gender=Masc|Number=Sing	12	nmod	12:nmod	_
 16	Humor	Humor	PROPN	np0000a	_	15	appos	15:appos	Entity=(NOCOREF:Spec.other-other-1-gstype:spec|MWE=Humor_,_pascua_y_justicia_,_¿_un_triángulo_imposible_?|MWEPOS=PROPN
-17	,	,	PUNCT	_	_	18	punct	18:punct	_
+17	,	,	PUNCT	fc	PunctType=Comm	18	punct	18:punct	_
 18	pascua	pascua	PROPN	_	_	16	conj	16:conj	_
 19	y	y	CCONJ	_	_	20	cc	20:cc	_
 20	justicia	justicia	PROPN	_	_	16	conj	16:conj	_
-21	,	,	PUNCT	_	_	24	punct	24:punct	_
-22	¿	¿	PUNCT	_	_	24	punct	24:punct	_
+21	,	,	PUNCT	fc	PunctType=Comm	24	punct	24:punct	_
+22	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	24	punct	24:punct	_
 23	un	un	DET	_	Gender=Masc|Number=Sing|PronType=Art	24	det	24:det	_
 24	triángulo	triángulo	PROPN	_	_	16	flat	16:flat	_
 25	imposible	imposible	PROPN	_	_	24	flat	24:flat	_
-26	?	?	PUNCT	_	_	24	punct	24:punct	Entity=NOCOREF:Spec.other)NOCOREF:Spec.other)CESSCATAAP2002060163_cc22)
+26	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	24	punct	24:punct	Entity=NOCOREF:Spec.other)NOCOREF:Spec.other)CESSCATAAP2002060163_cc22)
 27	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	28	punct	28:punct	Entity=(CESSCATAAP2002060163_cc8-place-2-CorefType:ident,gstype:spec|SpaceAfter=No
 28	CCCB	CCCB	PROPN	np0000l	_	10	dep	10:dep	SpaceAfter=No
 29	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	28	punct	28:punct	Entity=CESSCATAAP2002060163_cc8)|SpaceAfter=No
@@ -62008,7 +62008,7 @@
 34	Tragedias	Tragedias	PROPN	np0000a	_	20	obl	20:obl	ArgTem=argM:loc|Entity=(NOCOREF:Spec.other-other-1-gstype:spec|MWE=Tragedias_para_reír_:_el_sainete_americano_y_el_grotesco|MWEPOS=PROPN
 35	para	para	ADP	_	_	36	case	36:case	_
 36	reír	reír	PROPN	_	_	34	flat	34:flat	_
-37	:	:	PUNCT	_	_	39	punct	39:punct	_
+37	:	:	PUNCT	fd	PunctType=Colo	39	punct	39:punct	_
 38	el	el	DET	_	Gender=Masc|Number=Sing|PronType=Art	39	det	39:det	_
 39	sainete	sainete	PROPN	_	_	34	flat	34:flat	_
 40	americano	americano	PROPN	_	_	39	flat	39:flat	_
@@ -62035,7 +62035,7 @@
 61	Humor	Humor	PROPN	np0000a	_	59	obl	59:obl	ArgTem=argM:loc|Entity=(NOCOREF:Spec.other-other-1-gstype:spec|MWE=Humor_por_centímetros_:_risas_en_TV|MWEPOS=PROPN
 62	por	por	ADP	_	_	63	case	63:case	_
 63	centímetros	centímetros	PROPN	_	_	61	flat	61:flat	_
-64	:	:	PUNCT	_	_	65	punct	65:punct	_
+64	:	:	PUNCT	fd	PunctType=Colo	65	punct	65:punct	_
 65	risas	risas	PROPN	_	_	61	flat	61:flat	_
 66	en	en	ADP	_	_	67	case	67:case	_
 67	TV	TV	PROPN	_	_	61	flat	61:flat	Entity=NOCOREF:Spec.other)
@@ -66181,7 +66181,7 @@
 13	oest	oest	ADJ	aq0cn0	_	12	amod	12:amod	Entity=NOCOREF:Gen)NOCOREF:Gen)
 14	tindrà	tenir	VERB	vmif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	20	parataxis	20:parataxis	_
 15	3	3	NUM	_	NumForm=Digit|NumType=Card	18	nummod	18:nummod	Entity=(NOCOREF:Spec.number-number-4-gstype:spec|MWE=3_'_5|MWEPOS=NUM
-16	'	'	PUNCT	_	PunctType=Quot	17	punct	17:punct	SpaceAfter=No
+16	'	'	PUNCT	fz	PunctType=Quot	17	punct	17:punct	SpaceAfter=No
 17	5	5	NUM	_	NumForm=Digit|NumType=Card	15	compound	15:compound	_
 18	metres	metre	NOUN	ncmp000	Gender=Masc|Number=Plur	14	obj	14:obj	ArgTem=arg2:atr|SpaceAfter=No
 19	,	,	PUNCT	fc	PunctType=Comm	18	punct	18:punct	Entity=NOCOREF:Spec.number)
@@ -66195,7 +66195,7 @@
 26	riu	riu	NOUN	ncms000	Gender=Masc|Number=Sing	25	nmod	25:nmod	Entity=NOCOREF:Gen)NOCOREF:Gen)
 27	medirà	medir	VERB	vmif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	20	parataxis	20:parataxis	_
 28	2	2	NUM	_	NumForm=Digit|NumType=Card	27	obj	27:obj	ArgTem=arg2:ext|Entity=(NOCOREF:Spec.number-number-1-gstype:spec|MWE=2_'_5|MWEPOS=NUM
-29	'	'	PUNCT	_	PunctType=Quot	28	punct	28:punct	SpaceAfter=No
+29	'	'	PUNCT	fz	PunctType=Quot	28	punct	28:punct	SpaceAfter=No
 30	5	5	NUM	_	NumForm=Digit|NumType=Card	28	compound	28:compound	Entity=NOCOREF:Spec.number)|SpaceAfter=No
 31	.	.	PUNCT	fp	PunctType=Peri	20	punct	20:punct	_
 
@@ -66466,7 +66466,7 @@
 3	parlamentària	parlamentària	PROPN	_	_	2	flat	2:flat	_
 4	d'	de	ADP	sps00	_	5	case	5:case	SpaceAfter=No
 5	Indústria	Indústria	PROPN	np0000o	_	2	nmod	2:nmod	Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec|MWE=Indústria_,_Comerç_i_Turisme|MWEPOS=PROPN
-6	,	,	PUNCT	_	_	7	punct	7:punct	_
+6	,	,	PUNCT	fc	PunctType=Comm	7	punct	7:punct	_
 7	Comerç	Comerç	PROPN	_	_	5	conj	5:conj	_
 8	i	i	CCONJ	_	_	9	cc	9:cc	_
 9	Turisme	Turisme	PROPN	_	_	5	conj	5:conj	Entity=NOCOREF:Spec.organization)NOCOREF:Spec.organization)

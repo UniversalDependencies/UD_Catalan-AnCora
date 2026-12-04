@@ -82,16 +82,16 @@
     <feat name="PronType" value="Prs" upos="DET,PRON">14594</feat><!-- es, s', hi, seva, seu, se, li, seus, ho, seves -->
     <feat name="PronType" value="Rel" upos="ADV,DET,PRON">8813</feat><!-- que, on, qual, què, qui, quals, quan, com -->
     <feat name="PronType" value="Tot" upos="DET,PRON">761</feat><!-- tot, totes, tota -->
-    <feat name="PunctSide" value="Fin" upos="PUNCT">1937</feat><!-- ), ?, !, ], ( -->
-    <feat name="PunctSide" value="Ini" upos="PUNCT">1850</feat><!-- (, ¿, ¡, [, ), ] -->
-    <feat name="PunctType" value="Brck" upos="PUNCT">3400</feat><!-- (, ) -->
-    <feat name="PunctType" value="Colo" upos="PUNCT">545</feat><!-- :, / -->
-    <feat name="PunctType" value="Comm" upos="PUNCT">26603</feat><!-- ,, ..., [, ], . -->
-    <feat name="PunctType" value="Dash" upos="PUNCT">925</feat><!-- -, _ -->
-    <feat name="PunctType" value="Excl" upos="PUNCT">30</feat><!-- !, ¡ -->
-    <feat name="PunctType" value="Peri" upos="PUNCT">16452</feat><!-- ., - -->
-    <feat name="PunctType" value="Qest" upos="PUNCT">337</feat><!-- ?, ¿ -->
-    <feat name="PunctType" value="Quot" upos="PUNCT">8222</feat><!-- ", ', - -->
+    <feat name="PunctSide" value="Fin" upos="PUNCT">1961</feat><!-- ), ?, !, ] -->
+    <feat name="PunctSide" value="Ini" upos="PUNCT">1859</feat><!-- (, ¿, ¡, [ -->
+    <feat name="PunctType" value="Brck" upos="PUNCT">3408</feat><!-- (, ) -->
+    <feat name="PunctType" value="Colo" upos="PUNCT">601</feat><!-- :, / -->
+    <feat name="PunctType" value="Comm" upos="PUNCT">26708</feat><!-- ,, [, ] -->
+    <feat name="PunctType" value="Dash" upos="PUNCT">939</feat><!-- -, _ -->
+    <feat name="PunctType" value="Excl" upos="PUNCT">39</feat><!-- !, ¡ -->
+    <feat name="PunctType" value="Peri" upos="PUNCT">16575</feat><!-- ., ... -->
+    <feat name="PunctType" value="Qest" upos="PUNCT">353</feat><!-- ?, ¿ -->
+    <feat name="PunctType" value="Quot" upos="PUNCT">8223</feat><!-- ", ' -->
     <feat name="PunctType" value="Semi" upos="PUNCT">424</feat><!-- ; -->
     <feat name="Reflex" value="Yes" upos="PRON">6617</feat><!-- es, s', se, si, s, 's, -se, se'n -->
     <feat name="Tense" value="Fut" upos="AUX,VERB">3724</feat><!-- serà, haurà, farà, podrà, seran, tindrà, podran, celebrarà, presentarà, faran -->
