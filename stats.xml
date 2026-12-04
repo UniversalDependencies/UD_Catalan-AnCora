@@ -5,10 +5,10 @@
        fused is the number of tokens that are split to two or more syntactic words
        The words and fused elements can be omitted if no token is split to smaller syntactic words. -->
   <size>
-    <total><sentences>16678</sentences><tokens>531390</tokens><words>547260</words><fused>15844</fused></total>
+    <total><sentences>16678</sentences><tokens>531391</tokens><words>547261</words><fused>15844</fused></total>
     <train><sentences>13123</sentences><tokens>417117</tokens><words>429577</words><fused>12439</fused></train>
     <dev><sentences>1709</sentences><tokens>56379</tokens><words>58073</words><fused>1690</fused></dev>
-    <test><sentences>1846</sentences><tokens>57894</tokens><words>59610</words><fused>1715</fused></test>
+    <test><sentences>1846</sentences><tokens>57895</tokens><words>59611</words><fused>1715</fused></test>
   </size>
   <lemmas unique="23208" /><!-- el, de, ,, a, ., que, i, un, ell, haver, en, per, anar, ser, " -->
   <forms unique="32376" /><!-- de, ,, el, la, a, ., que, i, l', els, d', per, en, les, un -->
@@ -28,7 +28,7 @@
     <tag name="PROPN">46602</tag><!-- Catalunya, barcelona, generalitat, Govern, sant, ajuntament, Girona, Josep, CiU, PP -->
     <tag name="PUNCT">57270</tag><!-- ,, ., ", ', (, ), -, :, ;, ? -->
     <tag name="SCONJ">10553</tag><!-- que, com, perquè, si, quan, segons, mentre, on, perqu, què -->
-    <tag name="SYM">814</tag><!-- %, &, -, -3 -->
+    <tag name="SYM">815</tag><!-- %, &, -, -3 -->
     <tag name="VERB">41876</tag><!-- fer, tenir, haver, dir, donar, presentar, arribar, passar, voler, demanar -->
   </tags>
   <!-- Statistics of features and values. The comments show the most frequent word forms. -->
@@ -59,7 +59,7 @@
     <feat name="Number" value="Sing" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">192020</feat><!-- el, la, l', un, va, ha, una, és, aquest, aquesta -->
     <feat name="Number[psor]" value="Plur" upos="DET,PRON">183</feat><!-- nostra, nostre, nostres -->
     <feat name="Number[psor]" value="Sing" upos="DET,PRON">43</feat><!-- meu, meus, meva, teu, teus, teva -->
-    <feat name="NumForm" value="Digit" upos="ADJ,NUM,SYM">7857</feat><!-- %, 10, 1999, 2000, 1998, 15, 30, 20, 5, 2 -->
+    <feat name="NumForm" value="Digit" upos="ADJ,NUM,SYM">7858</feat><!-- %, 10, 1999, 2000, 1998, 15, 30, 20, 5, 2 -->
     <feat name="NumForm" value="Roman" upos="NUM">130</feat><!-- XX, II, XIX, XXI, III, X, XVI, XIII, IV, VII -->
     <feat name="NumForm" value="Word" upos="NUM">3166</feat><!-- dos, tres, dues, quatre, cent, un, cinc, una, sis, vuit -->
     <feat name="NumType" value="Card" upos="NUM">10901</feat><!-- dos, tres, dues, quatre, cent, 10, un, 1999, cinc, una -->
@@ -124,7 +124,7 @@
     <dep name="cop">4697</dep>
     <dep name="csubj">926</dep>
     <dep name="csubj:pass">2</dep>
-    <dep name="dep">89</dep>
+    <dep name="dep">90</dep>
     <dep name="det">86031</dep>
     <dep name="discourse">1</dep>
     <dep name="dislocated">24</dep>

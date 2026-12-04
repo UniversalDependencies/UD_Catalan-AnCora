@@ -60516,19 +60516,20 @@
 20	de	de	ADP	sps00	_	21	case	21:case	_
 21	Nissan	Nissan	PROPN	np0000o	_	19	obl:arg	19:obl:arg	ArgTem=arg0:agt|Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec(NOCOREF:Spec.organization-organization-1-gstype:spec)
 22	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	23	punct	23:punct	Entity=(NOCOREF:Spec.number-number-2-gstype:spec|SpaceAfter=No
-23	-3%	-3	SYM	_	NumForm=Digit	21	appos	21:appos	SpaceAfter=No
-24	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	23	punct	23:punct	Entity=NOCOREF:Spec.number)NOCOREF:Spec.organization)
-25	i	i	CCONJ	cc	_	27	cc	27:cc	_
-26	d'	de	ADP	sps00	_	27	case	27:case	SpaceAfter=No
-27	Honda	Honda	PROPN	np0000o	_	21	conj	21:conj	Entity=(CESSCATAAP2002020261_gc11-organization-1-gstype:spec|SpaceAfter=No
-28	,	,	PUNCT	fc	PunctType=Comm	31	punct	31:punct	_
-29	que	que	PRON	pr0cn000	PronType=Rel	31	nsubj	31:nsubj	ArgTem=arg1:tem|Entity=(CESSCATAAP2002020261_gc11-organization-1-CorefType:ident,gstype:spec)
-30	va	anar	AUX	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	31	aux	31:aux	_
-31	pujar	pujar	VERB	vmn0000	VerbForm=Inf	27	acl:relcl	27:acl:relcl	_
-32	un	un	PRON	di0ms0	Gender=Masc|Number=Sing|PronType=Ind	34	nmod	34:nmod	Entity=(NOCOREF:Spec.number-number-3-gstype:spec
-33	34,7	34,7	NUM	dn0000	NumForm=Digit|NumType=Card	34	nummod	34:nummod	ArgTem=arg2:ext|SpaceAfter=No
-34	%	%	SYM	zp	_	31	obj	31:obj	Entity=NOCOREF:Spec.number)CESSCATAAP2002020261_gc11)|SpaceAfter=No
-35	.	.	PUNCT	fp	PunctType=Peri	3	punct	3:punct	_
+23	-3	-3	SYM	_	NumForm=Digit	21	appos	21:appos	SpaceAfter=No|ToDo=CheckSplit
+24	%	%	SYM	_	NumForm=Digit	23	dep	23:dep	SpaceAfter=No|ToDo=CheckSplit
+25	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	23	punct	23:punct	Entity=NOCOREF:Spec.number)NOCOREF:Spec.organization)
+26	i	i	CCONJ	cc	_	28	cc	28:cc	_
+27	d'	de	ADP	sps00	_	28	case	28:case	SpaceAfter=No
+28	Honda	Honda	PROPN	np0000o	_	21	conj	21:conj	Entity=(CESSCATAAP2002020261_gc11-organization-1-gstype:spec|SpaceAfter=No
+29	,	,	PUNCT	fc	PunctType=Comm	32	punct	32:punct	_
+30	que	que	PRON	pr0cn000	PronType=Rel	32	nsubj	32:nsubj	ArgTem=arg1:tem|Entity=(CESSCATAAP2002020261_gc11-organization-1-CorefType:ident,gstype:spec)
+31	va	anar	AUX	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	32	aux	32:aux	_
+32	pujar	pujar	VERB	vmn0000	VerbForm=Inf	28	acl:relcl	28:acl:relcl	_
+33	un	un	PRON	di0ms0	Gender=Masc|Number=Sing|PronType=Ind	35	nmod	35:nmod	Entity=(NOCOREF:Spec.number-number-3-gstype:spec
+34	34,7	34,7	NUM	dn0000	NumForm=Digit|NumType=Card	35	nummod	35:nummod	ArgTem=arg2:ext|SpaceAfter=No
+35	%	%	SYM	zp	_	32	obj	32:obj	Entity=NOCOREF:Spec.number)CESSCATAAP2002020261_gc11)|SpaceAfter=No
+36	.	.	PUNCT	fp	PunctType=Peri	3	punct	3:punct	_
 
 # sent_id = CESS-CAT-AAP-20020202-61_g-s4
 # text = El nou Mercedes A sortirà al mercat l'any 2004.
