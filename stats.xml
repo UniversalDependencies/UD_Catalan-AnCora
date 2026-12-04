@@ -32,7 +32,7 @@
     <tag name="VERB">41876</tag><!-- fer, tenir, haver, dir, donar, presentar, arribar, passar, voler, demanar -->
   </tags>
   <!-- Statistics of features and values. The comments show the most frequent word forms. -->
-  <feats unique="69">
+  <feats unique="70">
     <feat name="Case" value="Acc" upos="PRON">1262</feat><!-- ho, la, el, l', lo, les, mi, si, els, 'l -->
     <feat name="Case" value="Acc,Dat" upos="PRON">7299</feat><!-- es, s', se, els, ens, los, em, m', 'ls, nos -->
     <feat name="Case" value="Dat" upos="PRON">681</feat><!-- li, es, s', ens, em, els, se, m', 's, et -->
@@ -88,8 +88,9 @@
     <feat name="PunctType" value="Colo" upos="PUNCT">601</feat><!-- :, / -->
     <feat name="PunctType" value="Comm" upos="PUNCT">26708</feat><!-- ,, [, ] -->
     <feat name="PunctType" value="Dash" upos="PUNCT">939</feat><!-- -, _ -->
+    <feat name="PunctType" value="Elip" upos="PUNCT">62</feat><!-- ... -->
     <feat name="PunctType" value="Excl" upos="PUNCT">39</feat><!-- !, ¡ -->
-    <feat name="PunctType" value="Peri" upos="PUNCT">16575</feat><!-- ., ... -->
+    <feat name="PunctType" value="Peri" upos="PUNCT">16513</feat><!-- . -->
     <feat name="PunctType" value="Qest" upos="PUNCT">353</feat><!-- ?, ¿ -->
     <feat name="PunctType" value="Quot" upos="PUNCT">8223</feat><!-- ", ' -->
     <feat name="PunctType" value="Semi" upos="PUNCT">424</feat><!-- ; -->

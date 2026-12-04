@@ -942,7 +942,7 @@
 78	a	a	ADP	sps00	_	80	case	80:case	_
 79	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	80	det	80:det	_
 80	ideologia	ideologia	NOUN	ncfs000	Gender=Fem|Number=Sing	77	nmod	77:nmod	_
-81	...	...	PUNCT	fs	PunctType=Peri	83	punct	83:punct	_
+81	...	...	PUNCT	fs	PunctType=Elip	83	punct	83:punct	_
 82	Amb	amb	ADP	sps00	_	83	case	83:case	_
 83	coneixement	coneixement	NOUN	ncms000	Gender=Masc|Number=Sing	65	obl	65:obl	ArgTem=argM:mnr
 84	de	de	ADP	sps00	_	87	case	87:case	_
@@ -43464,7 +43464,7 @@
 36	de	de	ADP	spcmp	_	38	case	38:case	_
 37	els	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	38	det	38:det	_
 38	demòcrates	demòcrata	NOUN	nccp000	Number=Plur	35	nmod	35:nmod	Entity=(NOCOREF:Gen--1-gstype:gen,HomoDD)NOCOREF:Gen)NOCOREF:Gen)NOCOREF:Gen)
-39	...	...	PUNCT	fs	PunctType=Peri	3	punct	3:punct	_
+39	...	...	PUNCT	fs	PunctType=Elip	3	punct	3:punct	_
 
 # sent_id = CESS-CAT-AAP-20000903-11-s7
 # text = Què ens diran , en aquestes circumstàncies, quan el PNB hagi trencat els últims llaços amb EH?
@@ -68536,7 +68536,7 @@
 22	plans	pla	NOUN	ncmp000	Gender=Masc|Number=Plur	17	conj	17:conj	_
 23	transversals	transversal	ADJ	aq0cp0	Number=Plur	22	amod	22:amod	SpaceAfter=No
 24	,	,	PUNCT	fc	PunctType=Comm	17	punct	17:punct	_
-25	...	...	PUNCT	fs	PunctType=Peri	17	punct	17:punct	SpaceAfter=No
+25	...	...	PUNCT	fs	PunctType=Elip	17	punct	17:punct	SpaceAfter=No
 26	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	17	punct	17:punct	Entity=CESSCATAAP2003040982926c14)|SpaceAfter=No
 27	.	.	PUNCT	fp	PunctType=Peri	3	punct	3:punct	_
 
