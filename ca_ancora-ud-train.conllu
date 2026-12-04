@@ -112394,7 +112394,7 @@
 7	troba	trobar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 8	en	en	ADP	sps00	_	11	case	11:case	_
 9	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	11:det	Entity=(NOCOREF:Spec.number-number-3-gstype:spec
-10	30a	30	ADJ	_	NumForm=Digit|NumType=Ord	11	amod	11:amod	_
+10	30a	30	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumForm=Digit|NumType=Ord	11	amod	11:amod	_
 11	plaça	plaça	NOUN	ncfs000	Gender=Fem|Number=Sing	7	obl:arg	7:obl:arg	ArgTem=arg2:atr|Entity=NOCOREF:Spec.number)|SpaceAfter=No
 12	.	.	PUNCT	fp	PunctType=Peri	7	punct	7:punct	_
 
@@ -148939,7 +148939,7 @@
 # text = La 47a edició de la Fira Multisectorial d'Igualada, que se celebra del 21 al 24 de setembre, aplegarà aquest any 160 expositors, la majoria procedents de la demarcació de Barcelona.
 # orig_file_sentence 033#77
 1	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	2:det	Entity=(CESSCATA2000091815362c1-other-3-gstype:spec,HomoDD
-2	47a	47	ADJ	_	NumForm=Digit|NumType=Ord	3	amod	3:amod	_
+2	47a	47	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumForm=Digit|NumType=Ord	3	amod	3:amod	_
 3	edició	edició	NOUN	ncfs000	Gender=Fem|Number=Sing	23	nsubj	23:nsubj	ArgTem=arg0:agt
 4	de	de	ADP	sps00	_	6	case	6:case	_
 5	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	6:det	Entity=(NOCOREF:Spec.other-other-2-gstype:spec
@@ -158967,7 +158967,7 @@
 13	per	per	ADP	sps00	_	14	mark	14:mark	_
 14	inaugurar	inaugurar	VERB	vmn0000	VerbForm=Inf	12	advcl	12:advcl	ArgTem=argM:fin
 15	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	16	det	16:det	Entity=(NOCOREF:Spec.other-other-3-gstype:spec
-16	129a	129	ADJ	_	NumForm=Digit|NumType=Ord	17	amod	17:amod	_
+16	129a	129	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumForm=Digit|NumType=Ord	17	amod	17:amod	_
 17	Fira	Fira	PROPN	np0000a	_	14	obj	14:obj	ArgTem=arg1:pat|MWE=Fira_de_Sant_Josep|MWEPOS=PROPN
 18	de	de	ADP	_	_	19	case	19:case	_
 19	Sant	Sant	PROPN	_	_	17	flat	17:flat	_
@@ -189640,7 +189640,7 @@
 6	celebrarà	celebrar	VERB	vmif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	0:root	_
 7	la	el	DET	dp3fs0	Gender=Fem|Number=Sing|PronType=Art	10	det	10:det	Entity=(NOCOREF:Spec.other-other-4-gstype:spec(CESSCATA2002122471003c5-other-1-CorefType:ident,gstype:spec|MWE=la_seva|MWEPOS=DET
 8	seva	seu	DET	_	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	10	det	10:det	Entity=CESSCATA2002122471003c5)
-9	152a	152	ADJ	_	NumForm=Digit|NumType=Ord	10	amod	10:amod	_
+9	152a	152	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumForm=Digit|NumType=Ord	10	amod	10:amod	_
 10	edició	edició	NOUN	ncfs000	Gender=Fem|Number=Sing	6	obj	6:obj	ArgTem=arg1:pat|Entity=NOCOREF:Spec.other)
 11-12	del	_	_	_	_	_	_	_	_
 11	de	de	ADP	spcms	_	13	case	13:case	Entity=(NOCOREF:Spec.date-time-3-gstype:spec
@@ -208137,7 +208137,7 @@
 # text = La 72a Cimera franco-alemanya que va començar ahir a la nit a Postdam brindarà a França l'ocasió de reafirmar el seu suport a Alemanya per superar amb èxit el seu torn de presidència europea.
 # orig_file_sentence 051#5
 1	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	3:det	Entity=(CESSCATAAP19981201101c1-other-3-gstype:spec
-2	72a	72	ADJ	_	NumForm=Digit|NumType=Ord	3	amod	3:amod	_
+2	72a	72	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumForm=Digit|NumType=Ord	3	amod	3:amod	_
 3	Cimera	Cimera	PROPN	np0000a	_	14	nsubj	14:nsubj	ArgTem=arg0:agt
 4	franco-alemanya	franco-alemany	ADJ	aq0fs0	Gender=Fem|Number=Sing	3	amod	3:amod	_
 5	que	que	PRON	pr0cn000	PronType=Rel	7	nsubj	7:nsubj	ArgTem=arg1:tem|Entity=(CESSCATAAP19981201101c1-other-1-CorefType:ident,gstype:spec)
@@ -227223,7 +227223,7 @@
 # sent_id = CESS-CAT-AAP-19990302-133-s1
 # text = 18a edició d'una gran trobada musical.
 # orig_file_sentence 060#5
-1	18a	18	ADJ	_	NumForm=Digit|NumType=Ord	2	amod	2:amod	Entity=(CESSCATAAP19990302133c1--2-gstype:gen,Title
+1	18a	18	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumForm=Digit|NumType=Ord	2	amod	2:amod	Entity=(CESSCATAAP19990302133c1--2-gstype:gen,Title
 2	edició	edició	NOUN	ncfs000	Gender=Fem|Number=Sing	0	root	0:root	_
 3	d'	de	ADP	sps00	_	6	case	6:case	SpaceAfter=No
 4	una	un	DET	di0fs0	Gender=Fem|Number=Sing|PronType=Ind	6	det	6:det	Entity=(CESSCATAAP19990302133c2-other-3-gstype:spec,Title
@@ -227300,7 +227300,7 @@
 8	dijous	dijous	NOUN	_	_	7	obl	7:obl	ArgTem=argM:tmp|Entity=(NOCOREF:Spec.date-time-1-gstype:spec)
 9	la	el	DET	dp3fs0	Gender=Fem|Number=Sing|PronType=Art	12	det	12:det	Entity=(CESSCATAAP19990302133c1--4-CorefType:ident,gstype:gen(CESSCATAAP19990302133c2-other-1-CorefType:ident,gstype:spec|MWE=la_seva|MWEPOS=DET
 10	seva	seu	DET	_	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	12	det	12:det	Entity=CESSCATAAP19990302133c2)
-11	18a	18	ADJ	_	NumForm=Digit|NumType=Ord	12	amod	12:amod	_
+11	18a	18	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumForm=Digit|NumType=Ord	12	amod	12:amod	_
 12	edició	edició	NOUN	ncfs000	Gender=Fem|Number=Sing	7	obj	7:obj	ArgTem=arg1:pat|Entity=CESSCATAAP19990302133c1)
 13	amb	amb	ADP	sps00	_	15	case	15:case	_
 14	un	un	DET	di0ms0	Gender=Masc|Number=Sing|PronType=Ind	15	det	15:det	Entity=(CESSCATAAP19990302133c3--2-CorefType:ident,gstype:gen
@@ -320326,7 +320326,7 @@
 15	cerimònia	cerimònia	NOUN	ncfs000	Gender=Fem|Number=Sing	12	obl	12:obl	ArgTem=argM:tmp
 16	de	de	ADP	sps00	_	19	case	19:case	_
 17	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	19:det	Entity=(NOCOREF:Spec.other-other-3-gstype:spec
-18	74a	74	ADJ	_	NumForm=Digit|NumType=Ord	19	amod	19:amod	_
+18	74a	74	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumForm=Digit|NumType=Ord	19	amod	19:amod	_
 19	edició	edició	NOUN	ncfs000	Gender=Fem|Number=Sing	15	nmod	15:nmod	_
 20-21	dels	_	_	_	_	_	_	_	_
 20	de	de	ADP	spcmp	_	22	case	22:case	_
@@ -326730,7 +326730,7 @@
 6	va	anar	AUX	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux	7:aux	_
 7	celebrar	celebrar	VERB	vmn0000	VerbForm=Inf	0	root	0:root	_
 8	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	9:det	Entity=(CESSCATAAP2000101717301c18-other-3-gstype:spec
-9	1a	1	ADJ	_	NumForm=Digit|NumType=Ord	10	amod	10:amod	_
+9	1a	1	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumForm=Digit|NumType=Ord	10	amod	10:amod	_
 10	Conferència	Conferència	PROPN	np0000a	_	7	nsubj	7:nsubj	ArgTem=arg1:pat|MWE=Conferència_Europea_de_les_Ciutats_Sostenibles|MWEPOS=PROPN
 11	Europea	Europea	PROPN	_	_	10	flat	10:flat	_
 12	de	de	ADP	_	_	14	case	14:case	_
@@ -326815,7 +326815,7 @@
 # text = La 2a Conferència Europea de les Ciutats Sostenibles va tenir lloc a Lisboa el 1996 amb l'objectiu d'avaluar l'estat dels processos d'Agendes 21 Locals i passar a iniciar accions per afavorir la sostenibilitat.
 # orig_file_sentence 070#21
 1	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	2:det	Entity=(NOCOREF:Spec.other-other-3-gstype:spec
-2	2a	2	ADJ	_	NumForm=Digit|NumType=Ord	3	amod	3:amod	_
+2	2a	2	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumForm=Digit|NumType=Ord	3	amod	3:amod	_
 3	Conferència	Conferència	PROPN	np0000a	_	10	nsubj	10:nsubj	ArgTem=arg1:tem|MWE=Conferència_Europea_de_les_Ciutats_Sostenibles|MWEPOS=PROPN
 4	Europea	Europea	PROPN	_	_	3	flat	3:flat	_
 5	de	de	ADP	_	_	7	case	7:case	_
@@ -326868,7 +326868,7 @@
 8	marc	marc	NOUN	_	_	3	conj	3:conj	_
 9	de	de	ADP	_	_	12	case	12:case	_
 10	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	11:det	Entity=(NOCOREF:Spec.other-other-3-gstype:spec
-11	3a	3a	ADJ	_	NumForm=Digit|NumType=Ord	12	amod	12:amod	_
+11	3a	3a	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumForm=Digit|NumType=Ord	12	amod	12:amod	_
 12	Conferència	Conferència	PROPN	np0000a	_	8	nmod	8:nmod	MWE=Conferència_Europea_de_les_Ciutats_Sostenibles|MWEPOS=PROPN
 13	Europea	Europea	PROPN	_	_	12	flat	12:flat	_
 14	de	de	ADP	_	_	16	case	16:case	_
@@ -345987,7 +345987,7 @@
 28	per	per	ADP	sps00	_	32	case	32:case	_
 29	a	a	ADP	sps00	_	32	case	32:case	_
 30	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	31	det	31:det	Entity=(CESSCATAAP2000121121336c3-other-3-gstype:spec,HomoDD
-31	7a	7	ADJ	_	NumForm=Digit|NumType=Ord	32	amod	32:amod	_
+31	7a	7	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumForm=Digit|NumType=Ord	32	amod	32:amod	_
 32	edició	edició	NOUN	ncfs000	Gender=Fem|Number=Sing	13	obl	13:obl	ArgTem=argM:adv
 33	de	de	ADP	sps00	_	35	case	35:case	_
 34	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	35	det	35:det	Entity=(CESSCATAAP2000121121336c5-other-2-gstype:spec
@@ -346073,7 +346073,7 @@
 # text = La 7a Marató d'EMUTE a favor de Càritas se celebrarà aquest dimecres des de la sala d'actes de la Casa de Cultura de Deltebre, sota el lema 'Escolta la ràdio , escolta el teu cor'.
 # orig_file_sentence 077#6
 1	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	2:det	Entity=(CESSCATAAP2000121121336c3-other-3-CorefType:ident,gstype:spec
-2	7a	7	ADJ	_	NumForm=Digit|NumType=Ord	3	amod	3:amod	_
+2	7a	7	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumForm=Digit|NumType=Ord	3	amod	3:amod	_
 3	Marató	Marató	PROPN	np0000a	_	11	nsubj	11:nsubj	ArgTem=arg1:pat
 4	d'	de	ADP	sps00	_	5	case	5:case	SpaceAfter=No
 5	EMUTE	EMUTE	PROPN	np0000o	_	3	nmod	3:nmod	Entity=(CESSCATAAP2000121121336c2-organization-1-CorefType:ident,gstype:spec)
@@ -349510,7 +349510,7 @@
 1	Aquesta	aquest	PRON	pd0fs000	Gender=Fem|Number=Sing|PronType=Dem	5	nsubj	5:nsubj	ArgTem=arg1:tem|Entity=(CESSCATAAP2000122122138c2-other-1-CorefType:ident,gstype:spec)
 2	serà	ser	AUX	vsif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	5	cop	5:cop	_
 3	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	4:det	Entity=(CESSCATAAP2000122122138c2-other-3-CorefType:pred.definit,gstype:spec
-4	51a	51	ADJ	_	NumForm=Digit|NumType=Ord	5	amod	5:amod	_
+4	51a	51	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumForm=Digit|NumType=Ord	5	amod	5:amod	_
 5	edició	edició	NOUN	ncfs000	Gender=Fem|Number=Sing	0	root	0:root	ArgTem=arg2:atr
 6	de	de	ADP	sps00	_	8	case	8:case	_
 7	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	8:det	Entity=(CESSCATAAP2000122122138c5-other-2-CorefType:ident,gstype:spec
@@ -408743,7 +408743,7 @@
 # text = La 51a Festa de les Lletres Catalanes se celebrarà a Vic, probablement el 14 de desembre, segons el president d'Òmnium Cultural, l'entitat organitzadora.
 # orig_file_sentence 097#78
 1	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	3:det	Entity=(CESSCATAAP2001092539218c17-other-3-gstype:spec
-2	51a	51	ADJ	_	NumForm=Digit|NumType=Ord	3	amod	3:amod	_
+2	51a	51	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumForm=Digit|NumType=Ord	3	amod	3:amod	_
 3	Festa	Festa	PROPN	np0000a	_	9	nsubj	9:nsubj	ArgTem=arg1:pat|MWE=Festa_de_les_Lletres_Catalanes|MWEPOS=PROPN
 4	de	de	ADP	_	_	6	case	6:case	_
 5	les	el	DET	_	Gender=Fem|Number=Plur|PronType=Art	6	det	6:det	_
@@ -459456,7 +459456,7 @@
 4	inaugurar	inaugurar	VERB	vmn0000	VerbForm=Inf	0	root	0:root	_
 5	ahir	ahir	ADV	rg	_	4	advmod	4:advmod	ArgTem=argM:tmp
 6	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	8:det	Entity=(CESSCATAAP2002060163_ac1-other-3-gstype:spec
-7	61a	61	ADJ	_	NumForm=Digit|NumType=Ord	8	amod	8:amod	_
+7	61a	61	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumForm=Digit|NumType=Ord	8	amod	8:amod	_
 8	edició	edició	NOUN	ncfs000	Gender=Fem|Number=Sing	4	obj	4:obj	ArgTem=arg1:pat
 9	de	de	ADP	sps00	_	11	case	11:case	_
 10	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	11:det	Entity=(CESSCATAAP2002060163_ac4-other-2-gstype:spec
@@ -464128,7 +464128,7 @@
 27	vinent	vinent	ADJ	aq0cs0	Number=Sing	24	amod	24:amod	Entity=NOCOREF:Spec.date)
 28	a	a	ADP	sps00	_	31	case	31:case	_
 29	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	31	det	31:det	Entity=(NOCOREF:Spec.other-other-3-gstype:spec
-30	5a	5	ADJ	_	NumForm=Digit|NumType=Ord	31	amod	31:amod	_
+30	5a	5	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumForm=Digit|NumType=Ord	31	amod	31:amod	_
 31	Fira	Fira	PROPN	np0000a	_	22	obl	22:obl	ArgTem=argM:loc|MWE=Fira_del_Disc_de_Reus|MWEPOS=PROPN
 32-33	del	_	_	_	_	_	_	_	_
 32	de	de	ADP	_	_	34	case	34:case	_

@@ -31401,7 +31401,7 @@
 3	figurava	figurar	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	0:root	_
 4	en	en	ADP	sps00	_	7	case	7:case	_
 5	l'	el	DET	da0cs0	Definite=Def|Number=Sing|PronType=Art	7	det	7:det	Entity=(NOCOREF:Gen--3-gstype:gen,HomoDD|SpaceAfter=No
-6	11a	11	ADJ	_	NumForm=Digit|NumType=Ord	7	amod	7:amod	_
+6	11a	11	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumForm=Digit|NumType=Ord	7	amod	7:amod	_
 7	posició	posició	NOUN	ncfs000	Gender=Fem|Number=Sing	3	obl:arg	3:obl:arg	ArgTem=arg2:loc|Entity=NOCOREF:Gen)
 8	en	en	ADP	sps00	_	10	case	10:case	_
 9	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	10:det	Entity=(CESSCATAAP1999100294_fc2-other-2-CorefType:ident,gstype:spec
@@ -38660,7 +38660,7 @@
 20	pessetes	pesseta	NOUN	zm	Gender=Fem|Number=Plur	16	nmod	16:nmod	Currency=Yes|Entity=CESSCATAAP2000121421681c10)
 21	durant	durant	ADP	sps00	_	24	case	24:case	_
 22	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	23	det	23:det	Entity=(CESSCATAAP2000121421681c5-other-3-gstype:spec,HomoDD
-23	7a	7	ADJ	_	NumForm=Digit|NumType=Ord	24	amod	24:amod	_
+23	7a	7	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumForm=Digit|NumType=Ord	24	amod	24:amod	_
 24	edició	edició	NOUN	ncfs000	Gender=Fem|Number=Sing	14	obl	14:obl	ArgTem=argM:tmp
 25	de	de	ADP	sps00	_	27	case	27:case	_
 26	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	27	det	27:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
@@ -38734,7 +38734,7 @@
 2	programació	programació	NOUN	ncfs000	Gender=Fem|Number=Sing	14	nsubj	14:nsubj	ArgTem=arg2:loc
 3	de	de	ADP	sps00	_	6	case	6:case	_
 4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	5:det	Entity=(CESSCATAAP2000121421681c5-other-3-CorefType:ident,gstype:spec
-5	7a	7	ADJ	_	NumForm=Digit|NumType=Ord	6	amod	6:amod	_
+5	7a	7	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumForm=Digit|NumType=Ord	6	amod	6:amod	_
 6	Marató	Marató	PROPN	np0000a	_	2	nmod	2:nmod	_
 7	d'	de	ADP	sps00	_	8	case	8:case	SpaceAfter=No
 8	EMUTE	EMUTE	PROPN	np0000o	_	6	nmod	6:nmod	Entity=(CESSCATAAP2000121421681c1-organization-1-CorefType:ident,gstype:spec)

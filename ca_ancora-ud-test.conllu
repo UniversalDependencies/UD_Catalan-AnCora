@@ -38496,7 +38496,7 @@
 3	oficial	oficial	ADJ	aq0cs0	Number=Sing	2	amod	2:amod	_
 4	de	de	ADP	sps00	_	7	case	7:case	_
 5	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	7:det	Entity=(CESSCATAAP19990902112c1-other-3-CorefType:ident,gstype:spec,HomoDD
-6	19a	19	ADJ	_	NumForm=Digit|NumType=Ord	7	amod	7:amod	_
+6	19a	19	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumForm=Digit|NumType=Ord	7	amod	7:amod	_
 7	edició	edició	NOUN	ncfs000	Gender=Fem|Number=Sing	2	nmod	2:nmod	_
 8	de	de	ADP	sps00	_	10	case	10:case	_
 9	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	10:det	Entity=(CESSCATAAP19990902112c6-other-2-CorefType:ident,gstype:spec
