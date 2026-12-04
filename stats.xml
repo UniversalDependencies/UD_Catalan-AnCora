@@ -22,8 +22,8 @@
     <tag name="CCONJ">15049</tag><!-- i, o, però, ni, sinó, mentre, y, que, bé, et -->
     <tag name="DET">87276</tag><!-- el, un, aquest, seu, la, tot, altre, mateix, algun, divers -->
     <tag name="INTJ">22</tag><!-- no, vaja, he, compte, déu, ep, hola, home, marbella, mira -->
-    <tag name="NOUN">98551</tag><!-- any, milió, pesseta, dia, obra, persona, president, mes, grup, empresa -->
-    <tag name="NUM">9962</tag><!-- dos, tres, un, quatre, cent, 10, cinc, sis, 15, 30 -->
+    <tag name="NOUN">97599</tag><!-- any, milió, pesseta, dia, obra, persona, president, mes, grup, empresa -->
+    <tag name="NUM">10914</tag><!-- dos, tres, un, quatre, cent, 10, 1999, cinc, 2000, sis -->
     <tag name="PRON">23348</tag><!-- ell, que, hi, un, jo, tot, qual, on, què, en -->
     <tag name="PROPN">46586</tag><!-- Catalunya, barcelona, generalitat, Govern, sant, ajuntament, Girona, Josep, CiU, PP -->
     <tag name="PUNCT">57270</tag><!-- ,, ., ", ', (, ), -, :, ;, ? -->
@@ -59,10 +59,10 @@
     <feat name="Number" value="Sing" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">191999</feat><!-- el, la, l', un, va, ha, una, és, aquest, aquesta -->
     <feat name="Number[psor]" value="Plur" upos="DET,PRON">183</feat><!-- nostra, nostre, nostres -->
     <feat name="Number[psor]" value="Sing" upos="DET,PRON">43</feat><!-- meu, meus, meva, teu, teus, teva -->
-    <feat name="NumForm" value="Digit" upos="ADJ,NUM,SYM">6902</feat><!-- %, 10, 15, 30, 5, 20, 2, 12, 4, 50 -->
+    <feat name="NumForm" value="Digit" upos="ADJ,NUM,SYM">7854</feat><!-- %, 10, 1999, 2000, 1998, 15, 30, 20, 5, 2 -->
     <feat name="NumForm" value="Roman" upos="NUM">130</feat><!-- XX, II, XIX, XXI, III, X, XVI, XIII, IV, VII -->
     <feat name="NumForm" value="Word" upos="NUM">3166</feat><!-- dos, tres, dues, quatre, cent, un, cinc, una, sis, vuit -->
-    <feat name="NumType" value="Card" upos="NUM">9946</feat><!-- dos, tres, dues, quatre, cent, un, 10, cinc, una, sis -->
+    <feat name="NumType" value="Card" upos="NUM">10898</feat><!-- dos, tres, dues, quatre, cent, 10, un, 1999, cinc, una -->
     <feat name="NumType" value="Frac" upos="NUM">14</feat><!-- cada, 1,1, 10, 15, 161, 17,8/100.000, 26,5/100.000, 3,9, 37,45, 57,9/100.000 -->
     <feat name="NumType" value="Ord" upos="ADJ">1615</feat><!-- primer, primera, últims, segona, últim, segon, primers, tercer, última, darrers -->
     <feat name="Person" value="1" upos="AUX,DET,PRON,VERB">2160</feat><!-- ens, hem, nosaltres, em, jo, he, nostra, tenim, nostre, estem -->
