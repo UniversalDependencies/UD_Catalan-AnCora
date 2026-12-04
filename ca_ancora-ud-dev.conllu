@@ -59077,7 +59077,7 @@
 3	els	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	4	det	4:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 4	rotatius	rotatiu	NOUN	ncmp000	Gender=Masc|Number=Plur	2	nsubj	2:nsubj	ArgTem=arg1:tem
 5	Tele	Tele	PROPN	np0000a	_	4	appos	4:appos	Entity=(CESSCATAAP2002040283c10-other-1-gstype:spec|MWE=Tele_/_Exprés|MWEPOS=PROPN
-6	/	/	PUNCT	fh	PunctType=Colo	7	punct	7:punct	_
+6	/	/	PUNCT	fh	PunctType=Slsh	7	punct	7:punct	_
 7	Exprés	Exprés	PROPN	_	_	5	flat	5:flat	Entity=CESSCATAAP2002040283c10)|SpaceAfter=No
 8	,	,	PUNCT	fc	PunctType=Comm	9	punct	9:punct	_
 9	Catalunya	Catalunya	PROPN	np0000a	_	5	flat	5:flat	Entity=(NOCOREF:Spec.other-other-1-gstype:spec|MWE=Catalunya_Exprés|MWEPOS=PROPN
@@ -59483,7 +59483,7 @@
 3	Diario	Diario	PROPN	_	_	2	flat	2:flat	Entity=CESSCATAAP2002040283c4)
 4	com	com	SCONJ	cs	_	2	case	2:case	_
 5	Tele	Tele	PROPN	np0000a	_	2	conj	2:conj	Entity=(CESSCATAAP2002040283c10-other-1-CorefType:ident,gstype:spec|MWE=Tele_/_Exprés|MWEPOS=PROPN
-6	/	/	PUNCT	fh	PunctType=Colo	7	punct	7:punct	_
+6	/	/	PUNCT	fh	PunctType=Slsh	7	punct	7:punct	_
 7	Exprés	Exprés	PROPN	_	_	5	flat	5:flat	Entity=CESSCATAAP2002040283c10)
 8	van	anar	AUX	vaip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	aux	9:aux	_
 9	donar	donar	VERB	vmn0000	VerbForm=Inf	0	root	0:root	_

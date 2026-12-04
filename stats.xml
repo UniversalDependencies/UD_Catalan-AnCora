@@ -32,7 +32,7 @@
     <tag name="VERB">41876</tag><!-- fer, tenir, haver, dir, donar, presentar, arribar, passar, voler, demanar -->
   </tags>
   <!-- Statistics of features and values. The comments show the most frequent word forms. -->
-  <feats unique="70">
+  <feats unique="71">
     <feat name="Case" value="Acc" upos="PRON">1262</feat><!-- ho, la, el, l', lo, les, mi, si, els, 'l -->
     <feat name="Case" value="Acc,Dat" upos="PRON">7299</feat><!-- es, s', se, els, ens, los, em, m', 'ls, nos -->
     <feat name="Case" value="Dat" upos="PRON">681</feat><!-- li, es, s', ens, em, els, se, m', 's, et -->
@@ -85,7 +85,7 @@
     <feat name="PunctSide" value="Fin" upos="PUNCT">1961</feat><!-- ), ?, !, ] -->
     <feat name="PunctSide" value="Ini" upos="PUNCT">1859</feat><!-- (, ¿, ¡, [ -->
     <feat name="PunctType" value="Brck" upos="PUNCT">3408</feat><!-- (, ) -->
-    <feat name="PunctType" value="Colo" upos="PUNCT">601</feat><!-- :, / -->
+    <feat name="PunctType" value="Colo" upos="PUNCT">556</feat><!-- : -->
     <feat name="PunctType" value="Comm" upos="PUNCT">26708</feat><!-- ,, [, ] -->
     <feat name="PunctType" value="Dash" upos="PUNCT">939</feat><!-- -, _ -->
     <feat name="PunctType" value="Elip" upos="PUNCT">62</feat><!-- ... -->
@@ -94,6 +94,7 @@
     <feat name="PunctType" value="Qest" upos="PUNCT">353</feat><!-- ?, ¿ -->
     <feat name="PunctType" value="Quot" upos="PUNCT">8223</feat><!-- ", ' -->
     <feat name="PunctType" value="Semi" upos="PUNCT">424</feat><!-- ; -->
+    <feat name="PunctType" value="Slsh" upos="PUNCT">45</feat><!-- / -->
     <feat name="Reflex" value="Yes" upos="PRON">6617</feat><!-- es, s', se, si, s, 's, -se, se'n -->
     <feat name="Tense" value="Fut" upos="AUX,VERB">3724</feat><!-- serà, haurà, farà, podrà, seran, tindrà, podran, celebrarà, presentarà, faran -->
     <feat name="Tense" value="Imp" upos="AUX,VERB">3138</feat><!-- havia, era, havien, estava, tenia, eren, podia, feia, hagués, fos -->

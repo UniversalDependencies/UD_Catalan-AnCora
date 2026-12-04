@@ -40776,7 +40776,7 @@
 32	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	33	det	33:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 33	relació	relació	NOUN	ncfs000	Gender=Fem|Number=Sing	29	obj	29:obj	ArgTem=arg1:pat
 34	rendibilitat	rendibilitat	NOUN	ncfs000	Gender=Fem|Number=Sing	33	appos	33:appos	_
-35	/	/	PUNCT	fh	PunctType=Colo	36	punct	36:punct	_
+35	/	/	PUNCT	fh	PunctType=Slsh	36	punct	36:punct	_
 36	risc	risc	NOUN	ncms000	Gender=Masc|Number=Sing	34	conj	34:conj	Entity=NOCOREF:Gen)CESSCATAAP200002293672c6)CESSCATAAP200002293672c7)|SpaceAfter=No
 37	,	,	PUNCT	fc	PunctType=Comm	42	punct	42:punct	_
 38	en	en	ADP	sps00	_	42	case	42:case	_
@@ -53953,7 +53953,7 @@
 2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	3:det	_
 3	dilema	dilema	NOUN	ncms000	Gender=Masc|Number=Sing	9	obl	9:obl	ArgTem=arg3:ein|Entity=(NOCOREF:Gen--1-gstype:gen,HomoDD
 4	Ètica	Ètica	PROPN	np0000a	_	3	appos	3:appos	Entity=(NOCOREF:Spec.other-other-1-gstype:spec|MWE=Ètica_/_Religió|MWEPOS=PROPN
-5	/	/	PUNCT	fh	PunctType=Colo	6	punct	6:punct	_
+5	/	/	PUNCT	fh	PunctType=Slsh	6	punct	6:punct	_
 6	Religió	Religió	PROPN	_	_	4	flat	4:flat	Entity=NOCOREF:Spec.other)NOCOREF:Gen)
 7	es	ell	PRON	p0000000	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	9	expl:pass	9:expl:pass	_
 8	va	anar	AUX	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux	9:aux	_
