@@ -5,13 +5,13 @@
        fused is the number of tokens that are split to two or more syntactic words
        The words and fused elements can be omitted if no token is split to smaller syntactic words. -->
   <size>
-    <total><sentences>16678</sentences><tokens>531391</tokens><words>547261</words><fused>15844</fused></total>
-    <train><sentences>13123</sentences><tokens>417117</tokens><words>429577</words><fused>12439</fused></train>
+    <total><sentences>16678</sentences><tokens>531404</tokens><words>547274</words><fused>15844</fused></total>
+    <train><sentences>13123</sentences><tokens>417128</tokens><words>429588</words><fused>12439</fused></train>
     <dev><sentences>1709</sentences><tokens>56379</tokens><words>58073</words><fused>1690</fused></dev>
-    <test><sentences>1846</sentences><tokens>57895</tokens><words>59611</words><fused>1715</fused></test>
+    <test><sentences>1846</sentences><tokens>57897</tokens><words>59613</words><fused>1715</fused></test>
   </size>
   <lemmas unique="23208" /><!-- el, de, ,, a, ., que, i, un, ell, haver, en, per, anar, ser, " -->
-  <forms unique="32376" /><!-- de, ,, el, la, a, ., que, i, l', els, d', per, en, les, un -->
+  <forms unique="32369" /><!-- de, ,, el, la, a, ., que, i, l', els, d', per, en, les, un -->
   <fusions unique="789" /><!-- del, al, dels, als, pel, pels, fer-ho, haver-se, convertir-se, fer-se, dirigir-se, desplaçar-se, donar-li, fer-li, posar-se -->
   <!-- Statistics of universal POS tags. The comments show the most frequent lemmas. -->
   <tags unique="15">
@@ -23,16 +23,17 @@
     <tag name="DET">87276</tag><!-- el, un, aquest, seu, la, tot, altre, mateix, algun, divers -->
     <tag name="INTJ">22</tag><!-- no, vaja, he, compte, déu, ep, hola, home, marbella, mira -->
     <tag name="NOUN">97587</tag><!-- any, milió, pesseta, dia, obra, persona, president, mes, grup, empresa -->
-    <tag name="NUM">10917</tag><!-- dos, tres, un, quatre, cent, 10, 1999, cinc, 2000, sis -->
+    <tag name="NUM">10931</tag><!-- dos, tres, un, quatre, cent, 10, 1999, cinc, 2000, sis -->
     <tag name="PRON">23348</tag><!-- ell, que, hi, un, jo, tot, qual, on, què, en -->
     <tag name="PROPN">46602</tag><!-- Catalunya, barcelona, generalitat, Govern, sant, ajuntament, Girona, Josep, CiU, PP -->
     <tag name="PUNCT">57270</tag><!-- ,, ., ", ', (, ), -, :, ;, ? -->
     <tag name="SCONJ">10553</tag><!-- que, com, perquè, si, quan, segons, mentre, on, perqu, què -->
-    <tag name="SYM">815</tag><!-- %, &, -, -3 -->
+    <tag name="SYM">814</tag><!-- %, &, - -->
     <tag name="VERB">41876</tag><!-- fer, tenir, haver, dir, donar, presentar, arribar, passar, voler, demanar -->
   </tags>
   <!-- Statistics of features and values. The comments show the most frequent word forms. -->
-  <feats unique="71">
+  <feats unique="72">
+    <feat name="Abbr" value="Yes" upos="NOUN">13</feat><!-- h, h. -->
     <feat name="Case" value="Acc" upos="PRON">1262</feat><!-- ho, la, el, l', lo, les, mi, si, els, 'l -->
     <feat name="Case" value="Acc,Dat" upos="PRON">7299</feat><!-- es, s', se, els, ens, los, em, m', 'ls, nos -->
     <feat name="Case" value="Dat" upos="PRON">681</feat><!-- li, es, s', ens, em, els, se, m', 's, et -->
@@ -47,7 +48,7 @@
     <feat name="ExtPos" value="CCONJ" upos="ADP,ADV,CCONJ,NOUN,SCONJ">363</feat><!-- així, sinó, a, no, és, o, mentre, de, juntament, ja -->
     <feat name="ExtPos" value="SCONJ" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,PRON,SCONJ">1049</feat><!-- ja, tot, encara, per, com, malgrat, si, tal, un, a -->
     <feat name="Foreign" value="Yes" upos="ADJ,ADP,ADV,AUX,CCONJ,DET,NOUN,PRON,SCONJ,VERB">31</feat><!-- a, de, Ceguera, Como, I, Por, Quién, amor, amore, cadáver -->
-    <feat name="Gender" value="Fem" upos="ADJ,DET,NOUN,NUM,PRON,PROPN,VERB">86367</feat><!-- la, les, una, aquesta, seva, pessetes, persones, seves, dues, aquestes -->
+    <feat name="Gender" value="Fem" upos="ADJ,DET,NOUN,NUM,PRON,PROPN,VERB">86380</feat><!-- la, les, una, aquesta, seva, pessetes, persones, seves, dues, aquestes -->
     <feat name="Gender" value="Fem,Masc" upos="PRON">176</feat><!-- l' -->
     <feat name="Gender" value="Masc" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">108015</feat><!-- el, els, un, aquest, seu, anys, tot, estat, milions, dos -->
     <feat name="Gender" value="Neut" upos="PRON">333</feat><!-- ho, -ho -->
@@ -55,14 +56,14 @@
     <feat name="Mood" value="Imp" upos="AUX,VERB">75</feat><!-- deixi, sigui, seguim, siguin, superi, aclareixi, estigui, estrena, gestioni, miri -->
     <feat name="Mood" value="Ind" upos="AUX,VERB">34885</feat><!-- va, ha, és, van, han, són, està, té, fa, havia -->
     <feat name="Mood" value="Sub" upos="AUX,VERB">2623</feat><!-- hagi, sigui, pugui, puguin, hagués, hagin, tingui, siguin, fos, estigui -->
-    <feat name="Number" value="Plur" upos="ADJ,AUX,DET,NOUN,NUM,PRON,VERB">69884</feat><!-- els, les, van, han, anys, milions, pessetes, dos, són, altres -->
+    <feat name="Number" value="Plur" upos="ADJ,AUX,DET,NOUN,NUM,PRON,VERB">69897</feat><!-- els, les, van, han, anys, milions, pessetes, dos, són, altres -->
     <feat name="Number" value="Sing" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">192020</feat><!-- el, la, l', un, va, ha, una, és, aquest, aquesta -->
     <feat name="Number[psor]" value="Plur" upos="DET,PRON">183</feat><!-- nostra, nostre, nostres -->
     <feat name="Number[psor]" value="Sing" upos="DET,PRON">43</feat><!-- meu, meus, meva, teu, teus, teva -->
-    <feat name="NumForm" value="Digit" upos="ADJ,NUM,SYM">7858</feat><!-- %, 10, 1999, 2000, 1998, 15, 30, 20, 5, 2 -->
+    <feat name="NumForm" value="Digit" upos="ADJ,NUM,SYM">7870</feat><!-- %, 10, 1999, 2000, 1998, 15, 30, 20, 5, 2 -->
     <feat name="NumForm" value="Roman" upos="NUM">130</feat><!-- XX, II, XIX, XXI, III, X, XVI, XIII, IV, VII -->
     <feat name="NumForm" value="Word" upos="NUM">3166</feat><!-- dos, tres, dues, quatre, cent, un, cinc, una, sis, vuit -->
-    <feat name="NumType" value="Card" upos="NUM">10901</feat><!-- dos, tres, dues, quatre, cent, 10, un, 1999, cinc, una -->
+    <feat name="NumType" value="Card" upos="NUM">10915</feat><!-- dos, tres, dues, quatre, cent, 10, un, 1999, cinc, una -->
     <feat name="NumType" value="Frac" upos="NUM">14</feat><!-- cada, 1,1, 10, 15, 161, 17,8/100.000, 26,5/100.000, 3,9, 37,45, 57,9/100.000 -->
     <feat name="NumType" value="Ord" upos="ADJ">1615</feat><!-- primer, primera, últims, segona, últim, segon, primers, tercer, última, darrers -->
     <feat name="Person" value="1" upos="AUX,DET,PRON,VERB">2160</feat><!-- ens, hem, nosaltres, em, jo, he, nostra, tenim, nostre, estem -->
@@ -124,7 +125,7 @@
     <dep name="cop">4697</dep>
     <dep name="csubj">926</dep>
     <dep name="csubj:pass">2</dep>
-    <dep name="dep">90</dep>
+    <dep name="dep">102</dep>
     <dep name="det">86031</dep>
     <dep name="discourse">1</dep>
     <dep name="dislocated">24</dep>
@@ -139,7 +140,7 @@
     <dep name="nsubj">27068</dep>
     <dep name="nsubj:outer">11</dep>
     <dep name="nsubj:pass">597</dep>
-    <dep name="nummod">6267</dep>
+    <dep name="nummod">6268</dep>
     <dep name="obj">27039</dep>
     <dep name="obl">22051</dep>
     <dep name="obl:agent">1167</dep>
