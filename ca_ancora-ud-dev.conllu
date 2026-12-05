@@ -52530,7 +52530,7 @@
 21	Pirineus	Pirineus	PROPN	_	_	20	flat	20:flat	_
 22	TV	TV	PROPN	_	_	20	flat	20:flat	SpaceAfter=No
 23	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	20	punct	20:punct	Entity=CESSCATAAP2001120344098c2)CESSCATAAP2001120344098c2)
-24	des	des	ADP	spcms	ExtPos=ADP	27	case	27:case	Entity=(NOCOREF:Gen--1-gstype:gen|MWE=des_del|MWEPOS=ADP
+24	des	des	ADP	spcms	ExtPos=ADP	27	case	27:case	Entity=(NOCOREF:Gen--4-gstype:gen|MWE=des_del|MWEPOS=ADP
 25-26	del	_	_	_	_	_	_	_	_
 25	de	de	ADP	sps00	_	24	fixed	24:fixed	_
 26	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	27	det	27:det	_

@@ -268001,7 +268001,7 @@
 4	que	que	PRON	pr0cn000	PronType=Rel	6	nsubj	6:nsubj	ArgTem=arg1:tem|Entity=(CESSCATAAP2000010359_fc17-place-1-CorefType:ident,gstype:spec)
 5	estarà	estar	AUX	vmif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	6	cop	6:cop	_
 6	obert	obert	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	2	acl:relcl	2:acl:relcl	ArgTem=arg2:atr
-7	des	des	ADP	sps00	ExtPos=ADP	10	case	10:case	Entity=(NOCOREF:Spec.date-time-1-gstype:spec|MWE=des_de|MWEPOS=ADP
+7	des	des	ADP	sps00	ExtPos=ADP	10	case	10:case	Entity=(NOCOREF:Spec.date-time-4-gstype:spec|MWE=des_de|MWEPOS=ADP
 8	de	de	ADP	sps00	_	7	fixed	7:fixed	_
 9	les	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	10	det	10:det	Entity=(NOCOREF:Spec.date-time-2-gstype:spec
 10	deu	deu	NUM	_	NumForm=Word|NumType=Card	6	obl	6:obl	ArgTem=argM:tmp|MWE=deu_del_matí|MWEPOS=NOUN
@@ -296526,7 +296526,7 @@
 32	,	,	PUNCT	fc	PunctType=Comm	29	punct	29:punct	Entity=NOCOREF:Gen)
 33	fins	fins	ADP	sps00	_	36	case	36:case	MWE=fins_a|MWEPOS=ADV
 34	a	a	ADP	sps00	_	36	case	36:case	_
-35	les	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	36	det	36:det	Entity=(CESSCATAAP2000050247c13--1-gstype:gen,HomoDD
+35	les	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	36	det	36:det	Entity=(CESSCATAAP2000050247c13--2-gstype:gen,HomoDD
 36	crisis	crisi	NOUN	_	_	18	nmod	18:nmod	_
 37	d'	de	ADP	sps00	_	38	case	38:case	SpaceAfter=No
 38	angoixa	angoixa	NOUN	ncfs000	Gender=Fem|Number=Sing	36	nmod	36:nmod	SpaceAfter=No
@@ -484323,7 +484323,7 @@
 5	per	per	ADP	sps00	_	6	case	6:case	_
 6	agressions	agressió	NOUN	ncfp000	Gender=Fem|Number=Plur	4	nmod	4:nmod	Entity=(CESSCATAAP2003012373475c15--1-gstype:gen
 7	sexuals	sexual	ADJ	aq0cp0	Number=Plur	6	amod	6:amod	Entity=CESSCATAAP2003012373475c15)CESSCATAAP2003012373475c17)CESSCATAAP2003012373475c14)
-8	des	des	ADP	sps00	ExtPos=ADP	11	case	11:case	Entity=(NOCOREF:Spec.date-time-1-gstype:spec|MWE=des_de|MWEPOS=ADP
+8	des	des	ADP	sps00	ExtPos=ADP	11	case	11:case	Entity=(NOCOREF:Spec.date-time-4-gstype:spec|MWE=des_de|MWEPOS=ADP
 9	de	de	ADP	sps00	_	8	fixed	8:fixed	_
 10	l'	el	DET	da0cs0	Definite=Def|Number=Sing|PronType=Art	11	det	11:det	Entity=(CESSCATAAP2003012373475c18-time-2-gstype:spec|SpaceAfter=No
 11	any	any	NOUN	_	_	17	obl	17:obl	ArgTem=argM:tmp|MWE=any_1998|MWEPOS=NOUN
