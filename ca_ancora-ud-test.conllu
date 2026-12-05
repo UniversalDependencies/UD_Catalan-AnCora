@@ -50097,8 +50097,8 @@
 1	És	és	NOUN	cc	ExtPos=SCONJ	7	mark	7:mark	MWE=És_a_dir|MWEPOS=CCONJ
 2	a	a	ADP	_	_	1	fixed	1:fixed	_
 3	dir	dir	NOUN	_	_	1	fixed	1:fixed	SpaceAfter=No
-4	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	_
-5	com	com	SCONJ	cs	_	1	fixed	1:fixed	_
+4	,	,	PUNCT	fc	PunctType=Comm	7	punct	7:punct	_
+5	com	com	SCONJ	cs	_	7	case	7:case	_
 6	aquell	aquell	DET	dd0ms0	Gender=Masc|Number=Sing|PronType=Dem	7	det	7:det	Entity=(NOCOREF:Gen--2-gstype:gen
 7	cop	cop	NOUN	ncms000	Gender=Masc|Number=Sing	0	root	0:root	_
 8	de	de	ADP	sps00	_	9	case	9:case	_
