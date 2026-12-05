@@ -2941,7 +2941,7 @@
 17	girarà	girar	VERB	vmif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	13	acl:relcl	13:acl:relcl	_
 18-19	al	_	_	_	_	_	_	_	MWE=al_voltant_dels|MWEPOS=ADP
 18	a	a	ADP	spcmp	ExtPos=ADP	24	case	24:case	MWE=al_voltant_dels|MWEPOS=ADP
-19	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	24	det	24:det	_
+19	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	fixed	18:fixed	_
 20	voltant	voltant	NOUN	_	_	18	fixed	18:fixed	_
 21-22	dels	_	_	_	_	_	_	_	_
 21	de	de	ADP	_	_	18	fixed	18:fixed	_
@@ -5943,7 +5943,7 @@
 11	se	ell	PRON	p0300000	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	10	obj	10:obj	_
 12-13	al	_	_	_	_	_	_	_	MWE=al_capdavant|MWEPOS=ADV
 12	a	a	ADP	rg	ExtPos=ADP	10	case	10:case	ArgTem=arg2:ext|MWE=al_capdavant|MWEPOS=ADV
-13	el	el	DET	_	Gender=Masc|Number=Sing|PronType=Dem	10	nsubj	10:nsubj	_
+13	el	el	DET	_	Gender=Masc|Number=Sing|PronType=Dem	12	fixed	12:fixed	_
 14	capdavant	capdavant	NOUN	_	_	12	fixed	12:fixed	_
 15-16	del	_	_	_	_	_	_	_	_
 15	de	de	ADP	spcms	_	17	case	17:case	_
@@ -6588,7 +6588,7 @@
 6	estén	estendre	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 7-8	al	_	_	_	_	_	_	_	MWE=al_llarg_de|MWEPOS=ADP
 7	a	a	ADP	sps00	ExtPos=ADP	12	case	12:case	MWE=al_llarg_de|MWEPOS=ADP
-8	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	12:det	_
+8	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	fixed	7:fixed	_
 9	llarg	llarg	NOUN	_	_	7	fixed	7:fixed	_
 10	de	de	ADP	_	_	7	fixed	7:fixed	_
 11	1,3	1.3	NUM	dn0000	NumForm=Digit|NumType=Card	12	nummod	12:nummod	Entity=(NOCOREF:Spec.number-number-2-gstype:spec
@@ -14899,7 +14899,7 @@
 # orig_file_sentence 003#97
 1-2	Al	_	_	_	_	_	_	_	MWE=Al_voltant|MWEPOS=ADV
 1	A	a	ADP	rg	ExtPos=ADP	8	case	8:case	ArgTem=argM:loc|MWE=Al_voltant|MWEPOS=ADV
-2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	8:det	_
+2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	1	fixed	1:fixed	_
 3	voltant	voltant	NOUN	_	_	1	fixed	1:fixed	_
 4	d'	de	ADP	sps00	_	6	case	6:case	SpaceAfter=No
 5	aquesta	aquest	DET	dd0fs0	Gender=Fem|Number=Sing|PronType=Dem	6	det	6:det	Entity=(CESSCATA2001012624222c14--2-CorefType:ident,gstype:gen
@@ -18679,7 +18679,7 @@
 5	;	;	PUNCT	fx	PunctType=Semi	16	punct	16:punct	_
 6-7	al	_	_	_	_	_	_	_	MWE=al_cap_de|MWEPOS=ADP
 6	a	a	ADP	sps00	ExtPos=ADP	11	case	11:case	MWE=al_cap_de|MWEPOS=ADP
-7	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	11:det	_
+7	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	fixed	6:fixed	_
 8	cap	cap	NOUN	_	_	6	fixed	6:fixed	_
 9	de	de	ADP	_	_	6	fixed	6:fixed	_
 10	tres	tres	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	11	nummod	11:nummod	Entity=(CESSCATA2001031527617c94--2-CorefType:ident
@@ -23317,7 +23317,7 @@
 7	realitzades	realitzat	ADJ	aq0fpp	Gender=Fem|Number=Plur|VerbForm=Part	6	amod	6:amod	_
 8-9	al	_	_	_	_	_	_	_	MWE=al_llarg_de|MWEPOS=ADP
 8	a	a	ADP	sps00	ExtPos=ADP	13	case	13:case	MWE=al_llarg_de|MWEPOS=ADP
-9	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	13:det	_
+9	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	fixed	8:fixed	_
 10	llarg	llarg	NOUN	_	_	8	fixed	8:fixed	_
 11	de	de	ADP	_	_	8	fixed	8:fixed	_
 12	l'	el	DET	da0cs0	Definite=Def|Number=Sing|PronType=Art	13	det	13:det	Entity=(CESSCATA2002012447193c5--2-CorefType:ident,gstype:gen,HomoDD|SpaceAfter=No
@@ -27678,7 +27678,7 @@
 22	,	,	PUNCT	fc	PunctType=Comm	28	punct	28:punct	_
 23-24	al	_	_	_	_	_	_	_	MWE=al_cap_de|MWEPOS=ADP
 23	a	a	ADP	spcms	ExtPos=ADP	28	case	28:case	MWE=al_cap_de|MWEPOS=ADP
-24	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	28:det	_
+24	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	23	fixed	23:fixed	_
 25	cap	cap	NOUN	_	_	23	fixed	23:fixed	_
 26	de	de	ADP	_	_	23	fixed	23:fixed	_
 27	24	24	NUM	dn0000	NumForm=Digit|NumType=Card	28	nummod	28:nummod	_
@@ -29602,7 +29602,7 @@
 53	situava	situar	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	38	conj	38:conj	_
 54-55	al	_	_	_	_	_	_	_	MWE=al_capdavant|MWEPOS=ADV
 54	a	a	ADP	rg	ExtPos=ADP	53	case	53:case	ArgTem=arg2:ext|MWE=al_capdavant|MWEPOS=ADV
-55	el	el	DET	_	Gender=Masc|Number=Sing|PronType=Dem	53	nsubj	53:nsubj	_
+55	el	el	DET	_	Gender=Masc|Number=Sing|PronType=Dem	54	fixed	54:fixed	_
 56	capdavant	capdavant	NOUN	_	_	54	fixed	54:fixed	_
 57	en	en	ADP	sps00	_	59	case	59:case	_
 58	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	59	det	59:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
@@ -30950,7 +30950,7 @@
 2	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 3-4	al	_	_	_	_	_	_	_	MWE=al_cap_i_a_la_fi|MWEPOS=ADV
 3	a	a	ADP	rg	ExtPos=ADP	12	case	12:case	MWE=al_cap_i_a_la_fi|MWEPOS=ADV
-4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	12:det	_
+4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	fixed	3:fixed	_
 5	cap	cap	NOUN	_	_	3	fixed	3:fixed	_
 6	i	i	CCONJ	_	_	3	fixed	3:fixed	_
 7	a	a	ADP	_	_	3	fixed	3:fixed	_
@@ -31297,7 +31297,7 @@
 22	;	;	PUNCT	fx	PunctType=Semi	29	punct	29:punct	_
 23-24	al	_	_	_	_	_	_	_	MWE=al_capdavall|MWEPOS=ADV
 23	a	a	ADP	rg	ExtPos=ADP	29	case	29:case	MWE=al_capdavall|MWEPOS=ADV
-24	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	29	det	29:det	_
+24	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	23	fixed	23:fixed	_
 25	capdavall	capdavall	NOUN	_	_	23	fixed	23:fixed	SpaceAfter=No
 26	,	,	PUNCT	fc	PunctType=Comm	25	punct	25:punct	_
 27	tot	tot	PRON	pi0ms000	Gender=Masc|Number=Sing|PronType=Ind	29	nsubj	29:nsubj	ArgTem=arg1:tem|Entity=(CESSCATAAP19991001142c15--1-gstype:gen)
@@ -31494,7 +31494,7 @@
 7	ara	ara	ADV	rg	_	6	advmod	6:advmod	ArgTem=argM:tmp
 8-9	al	_	_	_	_	_	_	_	MWE=al_llarg_de|MWEPOS=ADP
 8	a	a	ADP	sps00	ExtPos=ADP	13	case	13:case	MWE=al_llarg_de|MWEPOS=ADP
-9	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	13:det	_
+9	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	fixed	8:fixed	_
 10	llarg	llarg	NOUN	_	_	8	fixed	8:fixed	_
 11	de	de	ADP	_	_	8	fixed	8:fixed	_
 12	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	13:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
@@ -32579,7 +32579,7 @@
 # orig_file_sentence 007#67
 1-2	Al	_	_	_	_	_	_	_	MWE=Al_contrari|MWEPOS=ADV
 1	A	a	ADP	rg	ExtPos=ADP	5	case	5:case	MWE=Al_contrari|MWEPOS=ADV
-2	el	el	DET	_	Gender=Masc|Number=Sing|PronType=Dem	5	nsubj	5:nsubj	_
+2	el	el	DET	_	Gender=Masc|Number=Sing|PronType=Dem	1	fixed	1:fixed	_
 3	contrari	contrari	NOUN	_	_	1	fixed	1:fixed	SpaceAfter=No
 4	:	:	PUNCT	fd	PunctType=Colo	3	punct	3:punct	_
 4.1	_	_	PRON	p	_	_	_	5:nsubj	ArgTem=arg0:agt|Entity=(CESSCATAAP20000102106c3-person-1-CorefType:ident,gstype:spec)
@@ -32772,7 +32772,7 @@
 # orig_file_sentence 007#74
 1-2	Al	_	_	_	_	_	_	_	MWE=Al_marge_del|MWEPOS=ADP
 1	A	a	ADP	spcms	ExtPos=ADP	6	case	6:case	MWE=Al_marge_del|MWEPOS=ADP
-2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	6:det	_
+2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	1	fixed	1:fixed	_
 3	marge	marge	NOUN	_	_	1	fixed	1:fixed	_
 4-5	del	_	_	_	_	_	_	_	_
 4	de	de	ADP	_	_	1	fixed	1:fixed	_
@@ -37131,7 +37131,7 @@
 22	realitzades	realitzat	ADJ	aq0fpp	Gender=Fem|Number=Plur|VerbForm=Part	16	amod	16:amod	_
 23-24	al	_	_	_	_	_	_	_	MWE=al_llarg_de|MWEPOS=ADP
 23	a	a	ADP	sps00	ExtPos=ADP	28	case	28:case	MWE=al_llarg_de|MWEPOS=ADP
-24	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	28:det	_
+24	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	23	fixed	23:fixed	_
 25	llarg	llarg	NOUN	_	_	23	fixed	23:fixed	_
 26	de	de	ADP	_	_	23	fixed	23:fixed	_
 27	18	18	NUM	dn0000	NumForm=Digit|NumType=Card	28	nummod	28:nummod	_
@@ -43607,7 +43607,7 @@
 10	Espanyola	Espanyola	PROPN	_	_	9	flat	9:flat	Entity=NOCOREF:Spec.other)
 11-12	al	_	_	_	_	_	_	_	MWE=al_llarg_dels|MWEPOS=ADP
 11	a	a	ADP	spcmp	ExtPos=ADP	16	case	16:case	MWE=al_llarg_dels|MWEPOS=ADP
-12	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	16	det	16:det	_
+12	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	fixed	11:fixed	_
 13	llarg	llarg	NOUN	_	_	11	fixed	11:fixed	_
 14-15	dels	_	_	_	_	_	_	_	_
 14	de	de	ADP	_	_	11	fixed	11:fixed	_
@@ -50353,7 +50353,7 @@
 36	trobar	trobar	VERB	vmn0000	VerbForm=Inf	27	acl:relcl	27:acl:relcl	_
 37-38	al	_	_	_	_	_	_	_	MWE=al_llarg_del|MWEPOS=ADP
 37	a	a	ADP	spcms	ExtPos=ADP	43	case	43:case	MWE=al_llarg_del|MWEPOS=ADP
-38	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	43	det	43:det	_
+38	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	37	fixed	37:fixed	_
 39	llarg	llarg	NOUN	_	_	37	fixed	37:fixed	_
 40-41	del	_	_	_	_	_	_	_	_
 40	de	de	ADP	_	_	37	fixed	37:fixed	_
@@ -53464,7 +53464,7 @@
 21	terme	terme	NOUN	_	Number=Sing	19	compound	19:compound	_
 22-23	al	_	_	_	_	_	_	_	MWE=al_voltant_de|MWEPOS=ADP
 22	a	a	ADP	spcms	ExtPos=ADP	27	case	27:case	MWE=al_voltant_de|MWEPOS=ADP
-23	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	27	det	27:det	_
+23	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	fixed	22:fixed	_
 24	voltant	voltant	NOUN	_	_	22	fixed	22:fixed	_
 25	de	de	ADP	_	_	22	fixed	22:fixed	_
 26	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	27	det	27:det	Entity=(NOCOREF:Spec.other-other-2-gstype:spec
@@ -56779,7 +56779,7 @@
 30	i	i	CCONJ	cc	_	36	cc	36:cc	_
 31-32	al	_	_	_	_	_	_	_	MWE=al_mateix_temps|MWEPOS=ADV
 31	a	a	ADP	rg	ExtPos=ADP	36	case	36:case	ArgTem=arg2:loc|MWE=al_mateix_temps|MWEPOS=ADV
-32	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	36	det	36:det	_
+32	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	31	fixed	31:fixed	_
 33	mateix	mateix	NOUN	_	_	31	fixed	31:fixed	_
 34	temps	temps	NOUN	_	_	31	fixed	31:fixed	_
 35	es	ell	PRON	p0000000	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	36	obj	36:obj	_
@@ -58698,7 +58698,7 @@
 11	nomenament	nomenament	NOUN	ncms000	Gender=Masc|Number=Sing	5	obl	5:obl	ArgTem=argM:cau
 12-13	al	_	_	_	_	_	_	_	MWE=al_capdavant|MWEPOS=ADV
 12	a	a	ADP	rg	ExtPos=ADP	11	case	11:case	MWE=al_capdavant|MWEPOS=ADV
-13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	11:det	_
+13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	fixed	12:fixed	_
 14	capdavant	capdavant	NOUN	_	_	12	fixed	12:fixed	_
 15-16	dels	_	_	_	_	_	_	_	_
 15	de	de	ADP	spcmp	_	17	case	17:case	_
@@ -63194,7 +63194,7 @@
 11	obert	obrir	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	7	acl:relcl	7:acl:relcl	_
 12-13	al	_	_	_	_	_	_	_	MWE=al_voltant_de|MWEPOS=ADP
 12	a	a	ADP	sps00	ExtPos=ADP	17	case	17:case	MWE=al_voltant_de|MWEPOS=ADP
-13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	17:det	_
+13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	fixed	12:fixed	_
 14	voltant	voltant	NOUN	_	_	12	fixed	12:fixed	_
 15	de	de	ADP	_	_	12	fixed	12:fixed	_
 16	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	17:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
@@ -66686,7 +66686,7 @@
 # orig_file_sentence 016#45
 1-2	Al	_	_	_	_	_	_	_	MWE=Al_mateix_temps|MWEPOS=ADV
 1	A	a	ADP	rg	ExtPos=ADP	17	case	17:case	ArgTem=argM:tmp|MWE=Al_mateix_temps|MWEPOS=ADV
-2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	17:det	_
+2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	1	fixed	1:fixed	_
 3	mateix	mateix	NOUN	_	_	1	fixed	1:fixed	_
 4	temps	temps	NOUN	_	_	1	fixed	1:fixed	SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
@@ -67266,7 +67266,7 @@
 20	canvi	canvi	NOUN	ncms000	Gender=Masc|Number=Sing	27	nsubj	27:nsubj	ArgTem=arg1:tem
 21-22	al	_	_	_	_	_	_	_	MWE=al_capdavant_de|MWEPOS=ADP
 21	a	a	ADP	sps00	ExtPos=ADP	26	case	26:case	MWE=al_capdavant_de|MWEPOS=ADP
-22	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	det	26:det	_
+22	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	fixed	21:fixed	_
 23	capdavant	capdavant	NOUN	_	_	21	fixed	21:fixed	_
 24	de	de	ADP	_	_	21	fixed	21:fixed	_
 25	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	26	det	26:det	Entity=(CESSCATAAP2003031279197c3-organization-2-CorefType:ident,gstype:spec
