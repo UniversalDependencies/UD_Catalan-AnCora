@@ -15276,12 +15276,12 @@
 # sent_id = CESS-CAT-A-19990902-115-s4
 # text = Fins al punt que, segons Mari Carmen Izquierdo, subdirectora d'esports de la tele pública estatal, fins i tot "els francesos, que van ser els pioners, busquen ara aquestes novetats per copiar-les".
 # orig_file_sentence 005#29
-1	Fins	fins	ADV	cs	ExtPos=ADV	34	advmod	34:advmod	MWE=Fins_al_punt_que|MWEPOS=SCONJ
+1	Fins	fins	ADP	sps00	_	4	case	4:case	MWE=Fins_al_punt_que|MWEPOS=SCONJ
 2-3	al	_	_	_	_	_	_	_	_
-2	a	a	ADP	_	_	1	case	1:case	_
-3	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	1	det	1:det	_
-4	punt	punt	NOUN	_	_	1	fixed	1:fixed	_
-5	que	que	SCONJ	_	_	1	fixed	1:fixed	SpaceAfter=No
+2	a	a	ADP	sps00	_	4	case	4:case	_
+3	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	4:det	_
+4	punt	punt	NOUN	ncms000	Gender=Masc|Number=Sing	34	obl	34:obl	_
+5	que	que	SCONJ	cs	_	34	mark	34:mark	SpaceAfter=No
 6	,	,	PUNCT	fc	PunctType=Comm	8	punct	8:punct	_
 7	segons	segons	ADP	sps00	_	8	case	8:case	_
 8	Mari	Mari	PROPN	np0000p	_	34	obl	34:obl	Entity=(CESSCATA19990902115c7-person-1-gstype:spec|MWE=Mari_Carmen_Izquierdo|MWEPOS=PROPN
@@ -58885,10 +58885,10 @@
 10	suficients	suficient	ADJ	aq0cp0	Number=Plur	2	ccomp	2:ccomp	ArgTem=arg2:atr|SpaceAfter=No
 11	,	,	PUNCT	fc	PunctType=Comm	20	punct	20:punct	_
 12-13	al	_	_	_	_	_	_	_	MWE=al_marge_que|MWEPOS=SCONJ
-12	a	a	ADP	cs	ExtPos=ADP	20	case	20:case	MWE=al_marge_que|MWEPOS=SCONJ
-13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	20:det	_
-14	marge	marge	NOUN	_	_	12	fixed	12:fixed	_
-15	que	que	SCONJ	_	_	12	fixed	12:fixed	_
+12	a	a	ADP	sps00	ExtPos=ADP	20	case	20:case	MWE=al_marge_que|MWEPOS=SCONJ
+13	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	fixed	12:fixed	_
+14	marge	marge	NOUN	ncms000	Gender=Masc|Number=Sing	12	fixed	12:fixed	_
+15	que	que	SCONJ	cs	_	12	fixed	12:fixed	_
 16	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	17:det	Entity=(CESSCATAAP2002012847394c21-organization-2-CorefType:ident,gstype:spec
 17	Constitucional	Constitucional	PROPN	np0000o	_	20	nsubj	20:nsubj	ArgTem=arg1:tem|Entity=CESSCATAAP2002012847394c21)
 18	és	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	cop	20:cop	_
