@@ -67375,7 +67375,7 @@
 24	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	det	26:det	_
 25	fort	fort	ADJ	aq0ms0	Gender=Masc|Number=Sing	26	amod	26:amod	_
 26	creixement	creixement	NOUN	ncms000	Gender=Masc|Number=Sing	21	nmod	21:nmod	SpaceAfter=No
-27	,	,	PUNCT	fc	PunctType=Comm	42	punct	42:punct	_
+27	,	,	PUNCT	fc	PunctType=Comm	30	punct	30:punct	_
 28	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	30	det	30:det	_
 29	forta	fort	ADJ	aq0fs0	Gender=Fem|Number=Sing	30	amod	30:amod	_
 30	creació	creació	NOUN	ncfs000	Gender=Fem|Number=Sing	42	dislocated	42:dislocated	_
@@ -234716,7 +234716,7 @@
 43	d'	de	ADP	sps00	_	45	case	45:case	SpaceAfter=No
 44	aquestes	aquest	DET	dd0fp0	Gender=Fem|Number=Plur|PronType=Dem	45	det	45:det	Entity=(CESSCATAAP199904017c4--2-CorefType:ident,gstype:gen
 45	zones	zona	NOUN	ncfp000	Gender=Fem|Number=Plur	42	nmod	42:nmod	Entity=CESSCATAAP199904017c4)NOCOREF:Gen)|SpaceAfter=No
-46	,	,	PUNCT	fc	PunctType=Comm	54	punct	54:punct	_
+46	,	,	PUNCT	fc	PunctType=Comm	50	punct	50:punct	_
 47	fins	fins	ADP	sps00	_	50	case	50:case	MWE=fins_al_punt_que|MWEPOS=SCONJ
 48-49	al	_	_	_	_	_	_	_	_
 48	a	a	ADP	sps00	_	50	case	50:case	_

@@ -51732,7 +51732,7 @@
 18	altra	altre	PRON	pi0fs000	Gender=Fem|Number=Sing|PronType=Ind	10	obl:arg	10:obl:arg	ArgTem=arg4:efi
 19	de	de	ADP	sps00	_	20	case	20:case	_
 20	personal	personal	ADJ	aq0fs0	Gender=Fem|Number=Sing	18	amod	18:amod	Entity=CESSCATAAP2001111943111c20)|SpaceAfter=No
-21	,	,	PUNCT	fc	PunctType=Comm	31	punct	31:punct	_
+21	,	,	PUNCT	fc	PunctType=Comm	25	punct	25:punct	_
 22	fins	fins	ADP	sps00	_	25	case	25:case	MWE=fins_al_punt_que|MWEPOS=SCONJ
 23-24	al	_	_	_	_	_	_	_	_
 23	a	a	ADP	sps00	_	25	case	25:case	_
