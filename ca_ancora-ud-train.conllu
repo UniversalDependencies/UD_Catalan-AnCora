@@ -29441,14 +29441,14 @@
 25	57,9/100.000	57.9/100.000	NUM	zp	NumForm=Digit|NumType=Frac	26	nummod	26:nummod	_
 26	habitants	habitant	NOUN	nccp000	Number=Plur	11	obl	11:obl	SpaceAfter=No
 27	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	26	punct	26:punct	Entity=NOCOREF:Spec.number)|SpaceAfter=No
-28	,	,	PUNCT	fc	PunctType=Comm	29	punct	29:punct	_
-29	especialment	especialment	ADV	rg	_	11	advmod	11:advmod	_
-30	a	a	ADP	sps00	ExtPos=ADP	29	case	29:case	MWE=a_causa_de|MWEPOS=ADP
-31	causa	causa	NOUN	_	_	30	fixed	30:fixed	_
-32	de	de	ADP	_	_	30	fixed	30:fixed	_
+28	,	,	PUNCT	fc	PunctType=Comm	31	punct	31:punct	_
+29	especialment	especialment	ADV	rg	_	31	advmod	31:advmod	_
+30	a	a	ADP	sps00	_	31	case	31:case	MWE=a_causa_de|MWEPOS=ADP
+31	causa	causa	NOUN	ncfs000	Gender=Fem|Number=Sing	11	obl	11:obl	_
+32	de	de	ADP	sps00	_	35	case	35:case	_
 33	l'	el	DET	da0cs0	Definite=Def|Number=Sing|PronType=Art	35	det	35:det	SpaceAfter=No
 34	alt	alt	ADJ	aq0ms0	Gender=Masc|Number=Sing	35	amod	35:amod	_
-35	nombre	nombre	NOUN	ncms000	Gender=Masc|Number=Sing	29	nmod	29:nmod	ArgTem=argM:cau
+35	nombre	nombre	NOUN	ncms000	Gender=Masc|Number=Sing	31	nmod	31:nmod	ArgTem=argM:cau
 36	d'	de	ADP	sps00	_	37	case	37:case	SpaceAfter=No
 37	accidents	accident	NOUN	ncmp000	Gender=Masc|Number=Plur	35	nmod	35:nmod	_
 38	de	de	ADP	sps00	_	39	case	39:case	_
@@ -112689,11 +112689,11 @@
 # sent_id = CESS-CAT-A-19990103-118-s6
 # text = A causa tant de motius pressupostaris com de la poca operativitat del mes de gener pel que fa a gires internacionals, els artistes estrangers queden exclosos d'aquest festival.
 # orig_file_sentence 028#64
-1	A	a	ADP	sps00	ExtPos=ADP	5	case	5:case	MWE=A_causa|MWEPOS=ADP
-2	causa	causa	NOUN	_	_	1	fixed	1:fixed	_
+1	A	a	ADP	sps00	_	2	case	2:case	MWE=A_causa|MWEPOS=ADP
+2	causa	causa	NOUN	ncfs000	Gender=Fem|Number=Sing	27	obl	27:obl	_
 3	tant	tant	ADV	rg	_	5	cc	5:cc	_
 4	de	de	ADP	sps00	_	5	case	5:case	_
-5	motius	motiu	NOUN	ncmp000	Gender=Masc|Number=Plur	27	obl	27:obl	ArgTem=argM:cau|Entity=(NOCOREF:Gen--1-gstype:gen
+5	motius	motiu	NOUN	ncmp000	Gender=Masc|Number=Plur	2	nmod	2:nmod	ArgTem=argM:cau|Entity=(NOCOREF:Gen--1-gstype:gen
 6	pressupostaris	pressupostari	ADJ	aq0mp0	Gender=Masc|Number=Plur	5	amod	5:amod	Entity=NOCOREF:Gen)
 7	com	com	SCONJ	cs	_	11	cc	11:cc	_
 8	de	de	ADP	sps00	_	11	case	11:case	_
@@ -214688,12 +214688,12 @@
 13	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	14:det	Entity=(CESSCATAAP1999010321c11--2-CorefType:ident,gstype:gen
 14	qüestió	qüestió	NOUN	ncfs000	Gender=Fem|Number=Sing	10	nmod	10:nmod	Entity=CESSCATAAP1999010321c11)NOCOREF:Gen)
 15	fins	fins	ADV	rg	ExtPos=ADV	8	advmod	8:advmod	MWE=fins_i_tot|MWEPOS=ADV
-16	i	i	CCONJ	_	_	15	fixed	15:fixed	_
+16	i	i	CCONJ	cc	_	15	fixed	15:fixed	_
 17	tot	tot	PRON	_	Gender=Masc|Number=Sing|PronType=Tot	15	fixed	15:fixed	_
-18	a	a	ADP	sps00	ExtPos=ADP	15	case	15:case	MWE=a_costa_de|MWEPOS=ADP
-19	costa	costa	NOUN	_	_	18	fixed	18:fixed	_
-20	de	de	ADP	_	_	18	fixed	18:fixed	_
-21	caure	caure	VERB	vmn0000	VerbForm=Inf	15	acl	15:acl	ArgTem=argM:adv
+18	a	a	ADP	sps00	_	19	case	19:case	MWE=a_costa_de|MWEPOS=ADP
+19	costa	costa	NOUN	ncfs000	Gender=Fem|Number=Sing	15	obl	15:obl	_
+20	de	de	ADP	sps00	_	21	mark	21:mark	_
+21	caure	caure	VERB	vmn0000	VerbForm=Inf	19	acl	19:acl	ArgTem=argM:adv
 22	en	en	ADP	sps00	_	24	case	24:case	_
 23	una	un	DET	di0fs0	Gender=Fem|Number=Sing|PronType=Ind	24	det	24:det	Entity=(CESSCATAAP1999010321c17--2-gstype:gen
 24	contradicció	contradicció	NOUN	ncfs000	Gender=Fem|Number=Sing	21	obl	21:obl	ArgTem=argM:loc
@@ -244267,9 +244267,9 @@
 14	l'	ell	PRON	pp3csa00	Case=Acc|Gender=Fem,Masc|Number=Sing|Person=3|PronType=Prs	16	obj	16:obj	ArgTem=arg1:pat|Entity=(CESSCATAAP1999060218_cc5--1-CorefType:ident,gstype:gen)|SpaceAfter=No
 15	estaven	estar	AUX	vmii3p0	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	16	aux	16:aux	_
 16	desallotjant	desallotjar	VERB	vmg0000	VerbForm=Ger	12	ccomp	12:ccomp	ArgTem=arg1:pat
-17	a	a	ADP	rg	ExtPos=ADV	16	advmod	16:advmod	ArgTem=argM:adv|MWE=a_corre_cuita|MWEPOS=ADV
-18	corre	corre	NOUN	_	_	17	fixed	17:fixed	_
-19	cuita	cuita	NOUN	_	_	17	fixed	17:fixed	_
+17	a	a	ADP	sps00	ExtPos=ADV	16	advmod	16:advmod	ArgTem=argM:adv|MWE=a_corre_cuita|MWEPOS=ADV
+18	corre	córrer	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	fixed	17:fixed	_
+19	cuita	cuitar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	fixed	17:fixed	_
 20	i	i	CCONJ	cc	_	24	cc	24:cc	_
 21	que	que	SCONJ	cs	_	24	mark	24:mark	_
 22	s'	ell	PRON	p0000000	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	24	obj	24:obj	SpaceAfter=No
@@ -350043,15 +350043,15 @@
 10	de	de	ADP	sps00	_	11	case	11:case	_
 11	Sant	Sant	PROPN	np0000p	_	9	nmod	9:nmod	Entity=(NOCOREF:Spec.person-person-1-gstype:spec|MWE=Sant_Esteve|MWEPOS=PROPN
 12	Esteve	Esteve	PROPN	_	_	11	flat	11:flat	Entity=NOCOREF:Spec.person)NOCOREF:Spec.date)
-13	a	a	ADP	spcmp	ExtPos=ADP	20	case	20:case	MWE=a_causa|MWEPOS=ADP
-14	causa	causa	NOUN	_	_	13	fixed	13:fixed	SpaceAfter=No
+13	a	a	ADP	spcmp	_	14	case	14:case	MWE=a_causa|MWEPOS=ADP
+14	causa	causa	NOUN	ncfs000	Gender=Fem|Number=Sing	7	obl	7:obl	SpaceAfter=No
 15	,	,	PUNCT	fc	PunctType=Comm	16	punct	16:punct	_
 16	aparentment	aparentment	ADV	rg	_	20	advmod	20:advmod	SpaceAfter=No
 17	,	,	PUNCT	fc	PunctType=Comm	16	punct	16:punct	_
 18-19	dels	_	_	_	_	_	_	_	_
 18	de	de	ADP	spcmp	_	20	case	20:case	_
-19	els	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	20	det	20:det	_
-20	efectes	efecte	NOUN	ncmp000	Gender=Masc|Number=Plur	7	obl	7:obl	ArgTem=argM:cau|Entity=(NOCOREF:Gen--1-gstype:gen,HomoDD
+19	els	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	20	det	20:det	_
+20	efectes	efecte	NOUN	ncmp000	Gender=Masc|Number=Plur	14	nmod	14:nmod	ArgTem=argM:cau|Entity=(NOCOREF:Gen--1-gstype:gen,HomoDD
 21	de	de	ADP	sps00	_	23	case	23:case	_
 22	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	23	det	23:det	Entity=(CESSCATAAP2000122822322c5-other-2-gstype:spec
 23	Viagra	Viagra	PROPN	np0000a	_	20	nmod	20:nmod	Entity=CESSCATAAP2000122822322c5)NOCOREF:Gen)|SpaceAfter=No
