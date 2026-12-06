@@ -45,10 +45,10 @@
     <feat name="Degree" value="Cmp" upos="ADJ,ADV">2556</feat><!-- més, menys, millor, major, millors, pitjor, menor, majors, menors, pitjors -->
     <feat name="ExtPos" value="ADP" upos="ADP,ADV,NOUN,PRON,SCONJ,VERB">2350</feat><!-- com, des, a, pel, respecte, cap, gràcies, arran, juntament, d' -->
     <feat name="ExtPos" value="ADV" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,PRON">1460</feat><!-- a, en, per, de, fins, no, tot, així, un, sí -->
-    <feat name="ExtPos" value="CCONJ" upos="ADP,ADV,CCONJ,NOUN,SCONJ">340</feat><!-- així, sinó, a, no, és, o, mentre, juntament, ja, alhora -->
+    <feat name="ExtPos" value="CCONJ" upos="ADP,ADV,CCONJ,NOUN,SCONJ">339</feat><!-- així, sinó, a, no, és, o, mentre, juntament, ja, alhora -->
     <feat name="ExtPos" value="SCONJ" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,PRON,SCONJ">1037</feat><!-- ja, tot, encara, per, com, malgrat, si, tal, un, a -->
     <feat name="Foreign" value="Yes" upos="ADJ,ADP,ADV,AUX,CCONJ,DET,NOUN,PRON,SCONJ,VERB">31</feat><!-- a, de, Ceguera, Como, I, Por, Quién, amor, amore, cadáver -->
-    <feat name="Gender" value="Fem" upos="ADJ,DET,NOUN,NUM,PRON,PROPN,VERB">86381</feat><!-- la, les, una, aquesta, seva, pessetes, persones, seves, dues, aquestes -->
+    <feat name="Gender" value="Fem" upos="ADJ,DET,NOUN,NUM,PRON,PROPN,VERB">86382</feat><!-- la, les, una, aquesta, seva, pessetes, persones, seves, dues, aquestes -->
     <feat name="Gender" value="Fem,Masc" upos="PRON">176</feat><!-- l' -->
     <feat name="Gender" value="Masc" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">108034</feat><!-- el, els, un, aquest, seu, anys, tot, estat, milions, dos -->
     <feat name="Gender" value="Neut" upos="PRON">333</feat><!-- ho, -ho -->
@@ -57,7 +57,7 @@
     <feat name="Mood" value="Ind" upos="AUX,VERB">34885</feat><!-- va, ha, és, van, han, són, està, té, fa, havia -->
     <feat name="Mood" value="Sub" upos="AUX,VERB">2623</feat><!-- hagi, sigui, pugui, puguin, hagués, hagin, tingui, siguin, fos, estigui -->
     <feat name="Number" value="Plur" upos="ADJ,AUX,DET,NOUN,NUM,PRON,VERB">69898</feat><!-- els, les, van, han, anys, milions, pessetes, dos, són, altres -->
-    <feat name="Number" value="Sing" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">192039</feat><!-- el, la, l', un, va, ha, una, és, aquest, aquesta -->
+    <feat name="Number" value="Sing" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">192040</feat><!-- el, la, l', un, va, ha, una, és, aquest, aquesta -->
     <feat name="Number[psor]" value="Plur" upos="DET,PRON">183</feat><!-- nostra, nostre, nostres -->
     <feat name="Number[psor]" value="Sing" upos="DET,PRON">43</feat><!-- meu, meus, meva, teu, teus, teva -->
     <feat name="NumForm" value="Digit" upos="ADJ,NUM,SYM">7870</feat><!-- %, 10, 1999, 2000, 1998, 15, 30, 20, 5, 2 -->
@@ -108,7 +108,7 @@
   </feats>
   <!-- Statistics of universal dependency relations. -->
   <deps unique="42">
-    <dep name="acl">2196</dep>
+    <dep name="acl">2197</dep>
     <dep name="acl:relcl">7966</dep>
     <dep name="advcl">6907</dep>
     <dep name="advmod">14928</dep>
@@ -117,7 +117,7 @@
     <dep name="appos">7704</dep>
     <dep name="aux">16001</dep>
     <dep name="aux:pass">738</dep>
-    <dep name="case">79690</dep>
+    <dep name="case">79692</dep>
     <dep name="cc">14835</dep>
     <dep name="ccomp">4189</dep>
     <dep name="compound">2611</dep>
@@ -126,17 +126,17 @@
     <dep name="csubj">926</dep>
     <dep name="csubj:pass">2</dep>
     <dep name="dep">89</dep>
-    <dep name="det">85860</dep>
+    <dep name="det">85861</dep>
     <dep name="discourse">1</dep>
     <dep name="dislocated">24</dep>
     <dep name="expl">175</dep>
     <dep name="expl:impers">499</dep>
     <dep name="expl:pass">518</dep>
     <dep name="expl:pv">2</dep>
-    <dep name="fixed">7117</dep>
+    <dep name="fixed">7110</dep>
     <dep name="flat">18012</dep>
-    <dep name="mark">15212</dep>
-    <dep name="nmod">42427</dep>
+    <dep name="mark">15213</dep>
+    <dep name="nmod">42430</dep>
     <dep name="nsubj">27044</dep>
     <dep name="nsubj:outer">11</dep>
     <dep name="nsubj:pass">598</dep>
@@ -145,9 +145,9 @@
     <dep name="obl">22091</dep>
     <dep name="obl:agent">1167</dep>
     <dep name="obl:arg">9123</dep>
-    <dep name="parataxis">580</dep>
+    <dep name="parataxis">578</dep>
     <dep name="punct">57270</dep>
-    <dep name="root">16678</dep>
+    <dep name="root">16679</dep>
     <dep name="vocative">1</dep>
     <dep name="xcomp">4565</dep>
   </deps>
