@@ -354531,7 +354531,7 @@
 1	El	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	2:det	Entity=(CESSCATAAP2001011723479c6-person-2-CorefType:ident,gstype:spec
 2	músic	músic	NOUN	ncms000	Gender=Masc|Number=Sing	4	nsubj	4:nsubj	ArgTem=arg0:agt
 3	rossellonès	rossellonès	ADJ	aq0ms0	Gender=Masc|Number=Sing	2	amod	2:amod	Entity=CESSCATAAP2001011723479c6)
-4	toca	tocar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	37	parataxis	37:parataxis	SpaceAfter=No
+4	toca	tocar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	8	punct	8:punct	_
 6-7	al	_	_	_	_	_	_	_	_
 6	a	a	ADP	spcms	_	8	case	8:case	_
@@ -354564,14 +354564,14 @@
 33	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	34	det	34:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 34	bateria	bateria	NOUN	nccs000	Number=Sing	11	conj	11:conj	_
 35	juganera	juganer	ADJ	aq0fs0	Gender=Fem|Number=Sing	34	amod	34:amod	Entity=NOCOREF:Gen)|SpaceAfter=No
-36	,	,	PUNCT	fc	PunctType=Comm	11	punct	11:punct	_
+36	,	,	PUNCT	fc	PunctType=Comm	38	punct	38:punct	_
 37	a	a	ADP	sps00	_	0	root	0:root	MWE=a_banda_de|MWEPOS=ADP
-38	banda	banda	NOUN	_	_	37	fixed	37:fixed	_
-39	de	de	ADP	_	_	37	fixed	37:fixed	_
-40	produir	produir	VERB	vmn0000	VerbForm=Inf	37	parataxis	37:parataxis	_
+38	banda	banda	NOUN	_	_	4	obl	4:obl	_
+39	de	de	ADP	sps00	_	40	mark	40:mark	_
+40	produir	produir	VERB	vmn0000	VerbForm=Inf	38	acl	38:acl	_
 41	els	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	42	det	42:det	Entity=(NOCOREF:Gen--2-gstype:gen
 42	arranjaments	arranjament	NOUN	ncmp000	Gender=Masc|Number=Plur	40	obj	40:obj	ArgTem=arg1:pat|Entity=NOCOREF:Gen)|SpaceAfter=No
-43	.	.	PUNCT	fp	PunctType=Peri	37	punct	37:punct	_
+43	.	.	PUNCT	fp	PunctType=Peri	4	punct	4:punct	_
 
 # sent_id = CESS-CAT-AAP-20010117-23479-s7
 # text = D'aquesta manera, manifesta que "ha estat molt fàcil treballar amb Sisa", perquè "tenim el mateix registre" i "una història caòtica similar".
@@ -488121,9 +488121,9 @@
 12	d'	de	ADP	sps00	_	13	case	13:case	SpaceAfter=No
 13	actuació	actuació	NOUN	ncfs000	Gender=Fem|Number=Sing	11	nmod	11:nmod	SpaceAfter=No
 14	,	,	PUNCT	fc	PunctType=Comm	18	punct	18:punct	_
-15	d'	de	ADP	rg	ExtPos=CCONJ	18	cc	18:cc	MWE=d'_una_banda|MWEPOS=ADV|SpaceAfter=No
-16	una	un	DET	_	Gender=Fem|Number=Sing|PronType=Art	15	fixed	15:fixed	_
-17	banda	banda	NOUN	_	_	15	fixed	15:fixed	_
+15	d'	de	ADP	sps00	_	17	case	17:case	MWE=d'_una_banda|MWEPOS=ADV|SpaceAfter=No
+16	una	un	DET	di0fs0	Gender=Fem|Number=Sing|PronType=Art	17	det	17:det	_
+17	banda	banda	NOUN	ncfs000	Gender=Fem|Number=Sing	18	nmod	18:nmod	_
 18	un	un	PRON	pi0ms000	Gender=Masc|Number=Sing|PronType=Ind	13	appos	13:appos	Entity=(NOCOREF:Gen--1-gstype:gen
 19	de	de	ADP	sps00	_	20	case	20:case	_
 20	debat	debat	NOUN	ncms000	Gender=Masc|Number=Sing	18	nmod	18:nmod	_
