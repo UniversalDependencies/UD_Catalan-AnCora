@@ -48578,9 +48578,9 @@
 31	va	anar	AUX	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	32	aux	32:aux	_
 32	explicar	explicar	VERB	vmn0000	VerbForm=Inf	25	acl:relcl	25:acl:relcl	_
 33	que	que	SCONJ	cs	_	39	mark	39:mark	_
-34	abans	abans	NOUN	rg	ExtPos=ADV	39	advmod	39:advmod	ArgTem=argM:adv|MWE=abans_que_res|MWEPOS=ADV
-35	que	que	SCONJ	_	_	34	fixed	34:fixed	_
-36	res	res	NOUN	_	_	34	fixed	34:fixed	_
+34	abans	abans	ADV	rg	ExtPos=ADV	39	advmod	39:advmod	ArgTem=argM:adv|MWE=abans_que_res|MWEPOS=ADV
+35	que	que	SCONJ	cs	_	34	fixed	34:fixed	_
+36	res	res	PRON	pi0cs000	Number=Sing|PronType=Ind	34	fixed	34:fixed	_
 37	"	"	PUNCT	fe	PunctType=Quot	39	punct	39:punct	SpaceAfter=No
 38	es	ell	PRON	p0000000	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	39	expl:pass	39:expl:pass	_
 39	tracta	tractar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	32	ccomp	32:ccomp	ArgTem=arg1:pat

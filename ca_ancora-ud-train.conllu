@@ -436421,10 +436421,10 @@
 # orig_file_sentence 057#39
 1	Però	però	ADV	rg	_	2	advmod	2:advmod	_
 2	Piti	Piti	PROPN	np0000p	_	0	root	0:root	Entity=(CESSCATAAP20020201120c16-organization-1-CorefType:ident,gstype:spec)|SpaceAfter=No
-3	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
-4	com	com	SCONJ	cs	ExtPos=SCONJ	2	mark	2:mark	MWE=com_si_res|MWEPOS=ADV
-5	si	si	SCONJ	_	_	4	fixed	4:fixed	_
-6	res	res	NOUN	_	_	4	fixed	4:fixed	SpaceAfter=No
+3	,	,	PUNCT	fc	PunctType=Comm	6	punct	6:punct	_
+4	com	com	SCONJ	cs	_	6	mark	6:mark	MWE=com_si_res|MWEPOS=ADV
+5	si	si	SCONJ	cs	_	6	mark	6:mark	_
+6	res	res	PRON	pi0cs000	Number=Sing|PronType=Ind	2	advcl	2:advcl	SpaceAfter=No
 7	.	.	PUNCT	fp	PunctType=Peri	2	punct	2:punct	_
 
 # sent_id = CESS-CAT-AAP-20020201-120-s26
