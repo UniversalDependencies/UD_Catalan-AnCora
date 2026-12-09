@@ -10,26 +10,26 @@
     <dev><sentences>1709</sentences><tokens>56379</tokens><words>58073</words><fused>1690</fused></dev>
     <test><sentences>1846</sentences><tokens>57897</tokens><words>59613</words><fused>1715</fused></test>
   </size>
-  <lemmas unique="23201" /><!-- el, de, ,, a, ., que, i, un, ell, haver, en, per, anar, ser, " -->
+  <lemmas unique="23200" /><!-- el, de, ,, a, ., que, i, un, ell, haver, en, per, anar, ser, " -->
   <forms unique="32369" /><!-- de, ,, el, la, a, ., que, i, l', els, d', per, en, les, un -->
   <fusions unique="789" /><!-- del, al, dels, als, pel, pels, fer-ho, haver-se, convertir-se, fer-se, dirigir-se, desplaçar-se, donar-li, fer-li, posar-se -->
   <!-- Statistics of universal POS tags. The comments show the most frequent lemmas. -->
   <tags unique="15">
     <tag name="ADJ">30103</tag><!-- nou, primer, gran, català, passat, polític, general, espanyol, últim, públic -->
     <tag name="ADP">88001</tag><!-- de, a, per, en, amb, entre, sobre, segons, des, durant -->
-    <tag name="ADV">15791</tag><!-- no, més, també, ja, després, ahir, molt, avui, només, ara -->
+    <tag name="ADV">15792</tag><!-- no, més, també, ja, després, ahir, molt, avui, només, ara -->
     <tag name="AUX">22055</tag><!-- haver, anar, ser, poder, estar, saber -->
     <tag name="CCONJ">15049</tag><!-- i, o, però, ni, sinó, mentre, y, que, bé, et -->
     <tag name="DET">87277</tag><!-- el, un, aquest, seu, la, tot, altre, mateix, algun, divers -->
     <tag name="INTJ">22</tag><!-- no, vaja, he, compte, déu, ep, hola, home, marbella, mira -->
-    <tag name="NOUN">97583</tag><!-- any, milió, pesseta, dia, obra, persona, president, mes, grup, empresa -->
+    <tag name="NOUN">97578</tag><!-- any, milió, pesseta, dia, obra, persona, president, mes, grup, empresa -->
     <tag name="NUM">10931</tag><!-- dos, tres, un, quatre, cent, 10, 1999, cinc, 2000, sis -->
-    <tag name="PRON">23347</tag><!-- ell, que, hi, un, jo, tot, qual, on, què, en -->
+    <tag name="PRON">23349</tag><!-- ell, que, hi, un, jo, tot, qual, on, què, en -->
     <tag name="PROPN">46601</tag><!-- Catalunya, barcelona, generalitat, Govern, sant, ajuntament, Girona, Josep, CiU, PP -->
     <tag name="PUNCT">57270</tag><!-- ,, ., ", ', (, ), -, :, ;, ? -->
     <tag name="SCONJ">10551</tag><!-- que, com, perquè, si, quan, segons, mentre, on, perqu, què -->
     <tag name="SYM">814</tag><!-- %, &, - -->
-    <tag name="VERB">41879</tag><!-- fer, tenir, haver, dir, donar, presentar, arribar, passar, voler, demanar -->
+    <tag name="VERB">41881</tag><!-- fer, tenir, haver, dir, donar, presentar, arribar, passar, voler, demanar -->
   </tags>
   <!-- Statistics of features and values. The comments show the most frequent word forms. -->
   <feats unique="72">
@@ -43,21 +43,21 @@
     <feat name="Definite" value="Def" upos="DET">63487</feat><!-- el, la, l', els, les -->
     <feat name="Definite" value="Ind" upos="DET">16</feat><!-- en, l', al, col·laboració, la, sa, ses, suficient -->
     <feat name="Degree" value="Cmp" upos="ADJ,ADV">2556</feat><!-- més, menys, millor, major, millors, pitjor, menor, majors, menors, pitjors -->
-    <feat name="ExtPos" value="ADP" upos="ADP,ADV,NOUN,PRON,SCONJ,VERB">2350</feat><!-- com, des, a, pel, respecte, cap, gràcies, arran, juntament, d' -->
-    <feat name="ExtPos" value="ADV" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,PRON">1460</feat><!-- a, en, per, de, fins, no, tot, així, un, sí -->
+    <feat name="ExtPos" value="ADP" upos="ADP,ADV,NOUN,PRON,SCONJ,VERB">2304</feat><!-- com, des, a, pel, respecte, cap, gràcies, arran, juntament, d' -->
+    <feat name="ExtPos" value="ADV" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,PRON">1443</feat><!-- a, en, per, de, fins, no, tot, així, un, sí -->
     <feat name="ExtPos" value="CCONJ" upos="ADP,ADV,CCONJ,NOUN,SCONJ">339</feat><!-- així, sinó, a, no, és, o, mentre, juntament, ja, alhora -->
-    <feat name="ExtPos" value="SCONJ" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,PRON,SCONJ">1037</feat><!-- ja, tot, encara, per, com, malgrat, si, tal, un, a -->
+    <feat name="ExtPos" value="SCONJ" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,PRON,SCONJ">1036</feat><!-- ja, tot, encara, per, com, malgrat, si, tal, un, a -->
     <feat name="Foreign" value="Yes" upos="ADJ,ADP,ADV,AUX,CCONJ,DET,NOUN,PRON,SCONJ,VERB">31</feat><!-- a, de, Ceguera, Como, I, Por, Quién, amor, amore, cadáver -->
-    <feat name="Gender" value="Fem" upos="ADJ,DET,NOUN,NUM,PRON,PROPN,VERB">86382</feat><!-- la, les, una, aquesta, seva, pessetes, persones, seves, dues, aquestes -->
+    <feat name="Gender" value="Fem" upos="ADJ,DET,NOUN,NUM,PRON,PROPN,VERB">86387</feat><!-- la, les, una, aquesta, seva, pessetes, persones, seves, dues, aquestes -->
     <feat name="Gender" value="Fem,Masc" upos="PRON">176</feat><!-- l' -->
     <feat name="Gender" value="Masc" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">108034</feat><!-- el, els, un, aquest, seu, anys, tot, estat, milions, dos -->
     <feat name="Gender" value="Neut" upos="PRON">333</feat><!-- ho, -ho -->
     <feat name="Mood" value="Cnd" upos="AUX,VERB">690</feat><!-- hauria, podria, seria, podrien, haurien, faria, caldria, agradaria, estaria, permetria -->
     <feat name="Mood" value="Imp" upos="AUX,VERB">75</feat><!-- deixi, sigui, seguim, siguin, superi, aclareixi, estigui, estrena, gestioni, miri -->
-    <feat name="Mood" value="Ind" upos="AUX,VERB">34885</feat><!-- va, ha, és, van, han, són, està, té, fa, havia -->
+    <feat name="Mood" value="Ind" upos="AUX,VERB">34887</feat><!-- va, ha, és, van, han, són, està, té, fa, havia -->
     <feat name="Mood" value="Sub" upos="AUX,VERB">2623</feat><!-- hagi, sigui, pugui, puguin, hagués, hagin, tingui, siguin, fos, estigui -->
     <feat name="Number" value="Plur" upos="ADJ,AUX,DET,NOUN,NUM,PRON,VERB">69898</feat><!-- els, les, van, han, anys, milions, pessetes, dos, són, altres -->
-    <feat name="Number" value="Sing" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">192040</feat><!-- el, la, l', un, va, ha, una, és, aquest, aquesta -->
+    <feat name="Number" value="Sing" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">192049</feat><!-- el, la, l', un, va, ha, una, és, aquest, aquesta -->
     <feat name="Number[psor]" value="Plur" upos="DET,PRON">183</feat><!-- nostra, nostre, nostres -->
     <feat name="Number[psor]" value="Sing" upos="DET,PRON">43</feat><!-- meu, meus, meva, teu, teus, teva -->
     <feat name="NumForm" value="Digit" upos="ADJ,NUM,SYM">7870</feat><!-- %, 10, 1999, 2000, 1998, 15, 30, 20, 5, 2 -->
@@ -68,7 +68,7 @@
     <feat name="NumType" value="Ord" upos="ADJ">1615</feat><!-- primer, primera, últims, segona, últim, segon, primers, tercer, última, darrers -->
     <feat name="Person" value="1" upos="AUX,DET,PRON,VERB">2160</feat><!-- ens, hem, nosaltres, em, jo, he, nostra, tenim, nostre, estem -->
     <feat name="Person" value="2" upos="AUX,DET,PRON,VERB">147</feat><!-- vostè, et, t', 't, has, vostès, tu, us, fas, pots -->
-    <feat name="Person" value="3" upos="AUX,DET,PRON,VERB">50558</feat><!-- va, ha, es, s', és, van, han, hi, seva, seu -->
+    <feat name="Person" value="3" upos="AUX,DET,PRON,VERB">50560</feat><!-- va, ha, es, s', és, van, han, hi, seva, seu -->
     <feat name="Polarity" value="Neg" upos="ADV,INTJ">2992</feat><!-- no, pas, ni, només -->
     <feat name="Polite" value="Form" upos="PRON">29</feat><!-- vostè, vostès -->
     <feat name="Polite" value="Infm" upos="PRON">45</feat><!-- et, t', 't, tu, te, ti -->
@@ -77,7 +77,7 @@
     <feat name="PrepCase" value="Pre" upos="PRON">51</feat><!-- mi, si, ti -->
     <feat name="PronType" value="Art" upos="DET">68311</feat><!-- el, la, l', els, les, un, una, meva, los, las -->
     <feat name="PronType" value="Dem" upos="DET,PRON">4150</feat><!-- aquest, aquesta, aquests, això, aquestes, el, aquell, aquells, tal, allò -->
-    <feat name="PronType" value="Ind" upos="DET,PRON">13754</feat><!-- un, una, altres, tots, uns, tot, mateix, cap, altra, cada -->
+    <feat name="PronType" value="Ind" upos="DET,PRON">13756</feat><!-- un, una, altres, tots, uns, tot, mateix, cap, altra, cada -->
     <feat name="PronType" value="Int" upos="ADV,DET,PRON">348</feat><!-- què, com, quina, qui, quin, quines, on, quins, quan, quant -->
     <feat name="PronType" value="Neg" upos="DET">1</feat><!-- ningún -->
     <feat name="PronType" value="Prs" upos="DET,PRON">14594</feat><!-- es, s', hi, seva, seu, se, li, seus, ho, seves -->
@@ -100,24 +100,24 @@
     <feat name="Tense" value="Fut" upos="AUX,VERB">3724</feat><!-- serà, haurà, farà, podrà, seran, tindrà, podran, celebrarà, presentarà, faran -->
     <feat name="Tense" value="Imp" upos="AUX,VERB">3138</feat><!-- havia, era, havien, estava, tenia, eren, podia, feia, hagués, fos -->
     <feat name="Tense" value="Past" upos="AUX,VERB">7530</feat><!-- estat, fet, explicat, dit, presentat, tingut, assegurat, destacat, passat, demanat -->
-    <feat name="Tense" value="Pres" upos="AUX,VERB">30598</feat><!-- va, ha, és, van, han, són, està, té, fa, pot -->
-    <feat name="VerbForm" value="Fin" upos="AUX,VERB">38273</feat><!-- va, ha, és, van, han, són, està, té, fa, havia -->
+    <feat name="Tense" value="Pres" upos="AUX,VERB">30600</feat><!-- va, ha, és, van, han, són, està, té, fa, pot -->
+    <feat name="VerbForm" value="Fin" upos="AUX,VERB">38275</feat><!-- va, ha, és, van, han, són, està, té, fa, havia -->
     <feat name="VerbForm" value="Ger" upos="AUX,VERB">1194</feat><!-- fent, sent, treballant, dient, tenint, aprofitant, donant, passant, seguint, coincidint -->
     <feat name="VerbForm" value="Inf" upos="AUX,VERB">16978</feat><!-- ser, fer, haver, dir, tenir, donar, arribar, aconseguir, veure, passar -->
     <feat name="VerbForm" value="Part" upos="ADJ,AUX,VERB">13073</feat><!-- estat, passat, fet, explicat, dit, presentat, tingut, destacat, assegurat, previst -->
   </feats>
   <!-- Statistics of universal dependency relations. -->
   <deps unique="42">
-    <dep name="acl">2197</dep>
+    <dep name="acl">2200</dep>
     <dep name="acl:relcl">7966</dep>
-    <dep name="advcl">6907</dep>
-    <dep name="advmod">14928</dep>
+    <dep name="advcl">6908</dep>
+    <dep name="advmod">14911</dep>
     <dep name="advmod:emph">1</dep>
     <dep name="amod">25026</dep>
     <dep name="appos">7704</dep>
     <dep name="aux">16001</dep>
     <dep name="aux:pass">738</dep>
-    <dep name="case">79692</dep>
+    <dep name="case">79732</dep>
     <dep name="cc">14835</dep>
     <dep name="ccomp">4189</dep>
     <dep name="compound">2611</dep>
@@ -126,28 +126,28 @@
     <dep name="csubj">926</dep>
     <dep name="csubj:pass">2</dep>
     <dep name="dep">89</dep>
-    <dep name="det">85861</dep>
+    <dep name="det">85915</dep>
     <dep name="discourse">1</dep>
     <dep name="dislocated">24</dep>
     <dep name="expl">175</dep>
     <dep name="expl:impers">499</dep>
     <dep name="expl:pass">518</dep>
     <dep name="expl:pv">2</dep>
-    <dep name="fixed">7110</dep>
+    <dep name="fixed">6965</dep>
     <dep name="flat">18012</dep>
-    <dep name="mark">15213</dep>
-    <dep name="nmod">42430</dep>
+    <dep name="mark">15218</dep>
+    <dep name="nmod">42459</dep>
     <dep name="nsubj">27044</dep>
     <dep name="nsubj:outer">11</dep>
     <dep name="nsubj:pass">598</dep>
     <dep name="nummod">6281</dep>
     <dep name="obj">27039</dep>
-    <dep name="obl">22091</dep>
+    <dep name="obl">22122</dep>
     <dep name="obl:agent">1167</dep>
     <dep name="obl:arg">9123</dep>
     <dep name="parataxis">578</dep>
     <dep name="punct">57270</dep>
-    <dep name="root">16679</dep>
+    <dep name="root">16678</dep>
     <dep name="vocative">1</dep>
     <dep name="xcomp">4565</dep>
   </deps>

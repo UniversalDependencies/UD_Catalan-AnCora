@@ -5942,9 +5942,9 @@
 10	situar	situar	VERB	vmn0000	VerbForm=Inf	9	xcomp	9:xcomp	ArgTem=arg1:pat
 11	se	ell	PRON	p0300000	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	10	obj	10:obj	_
 12-13	al	_	_	_	_	_	_	_	MWE=al_capdavant|MWEPOS=ADV
-12	a	a	ADP	rg	ExtPos=ADP	10	case	10:case	ArgTem=arg2:ext|MWE=al_capdavant|MWEPOS=ADV
-13	el	el	DET	_	Gender=Masc|Number=Sing|PronType=Dem	12	fixed	12:fixed	_
-14	capdavant	capdavant	NOUN	_	_	12	fixed	12:fixed	_
+12	a	a	ADP	rg	_	14	case	14:case	ArgTem=arg2:ext|MWE=al_capdavant|MWEPOS=ADV
+13	el	el	DET	_	Gender=Masc|Number=Sing|PronType=Dem	14	det	14:det	_
+14	capdavant	capdavant	NOUN	_	_	10	obl	10:obl	_
 15-16	del	_	_	_	_	_	_	_	_
 15	de	de	ADP	spcms	_	17	case	17:case	_
 16	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	17:det	_
@@ -14898,9 +14898,9 @@
 # text = Al voltant d'aquesta passarel·la està previst crear un espai lliure amb vistes cap a la Seu i cap al riu Cardener.
 # orig_file_sentence 003#97
 1-2	Al	_	_	_	_	_	_	_	MWE=Al_voltant|MWEPOS=ADV
-1	A	a	ADP	rg	ExtPos=ADP	8	case	8:case	ArgTem=argM:loc|MWE=Al_voltant|MWEPOS=ADV
-2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	1	fixed	1:fixed	_
-3	voltant	voltant	NOUN	_	_	1	fixed	1:fixed	_
+1	A	a	ADP	rg	_	3	case	3:case	ArgTem=argM:loc|MWE=Al_voltant|MWEPOS=ADV
+2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	3:det	_
+3	voltant	voltant	NOUN	_	_	8	obl	8:obl	_
 4	d'	de	ADP	sps00	_	6	case	6:case	SpaceAfter=No
 5	aquesta	aquest	DET	dd0fs0	Gender=Fem|Number=Sing|PronType=Dem	6	det	6:det	Entity=(CESSCATA2001012624222c14--2-CorefType:ident,gstype:gen
 6	passarel·la	passarel·la	NOUN	ncfs000	Gender=Fem|Number=Sing	8	obl	8:obl	Entity=CESSCATA2001012624222c14)
@@ -29601,9 +29601,9 @@
 52	se	ell	PRON	p0300000	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	53	obj	53:obj	_
 53	situava	situar	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	38	conj	38:conj	_
 54-55	al	_	_	_	_	_	_	_	MWE=al_capdavant|MWEPOS=ADV
-54	a	a	ADP	rg	ExtPos=ADP	53	case	53:case	ArgTem=arg2:ext|MWE=al_capdavant|MWEPOS=ADV
-55	el	el	DET	_	Gender=Masc|Number=Sing|PronType=Dem	54	fixed	54:fixed	_
-56	capdavant	capdavant	NOUN	_	_	54	fixed	54:fixed	_
+54	a	a	ADP	rg	_	56	case	56:case	ArgTem=arg2:ext|MWE=al_capdavant|MWEPOS=ADV
+55	el	el	DET	_	Gender=Masc|Number=Sing|PronType=Dem	56	det	56:det	_
+56	capdavant	capdavant	NOUN	_	_	53	obl	53:obl	_
 57	en	en	ADP	sps00	_	59	case	59:case	_
 58	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	59	det	59:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 59	marcador	marcador	NOUN	ncms000	Gender=Masc|Number=Sing	53	obl	53:obl	Entity=NOCOREF:Gen)
@@ -31296,9 +31296,9 @@
 21	mica	mica	NOUN	_	_	19	fixed	19:fixed	SpaceAfter=No
 22	;	;	PUNCT	fx	PunctType=Semi	29	punct	29:punct	_
 23-24	al	_	_	_	_	_	_	_	MWE=al_capdavall|MWEPOS=ADV
-23	a	a	ADP	rg	ExtPos=ADP	29	case	29:case	MWE=al_capdavall|MWEPOS=ADV
-24	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	23	fixed	23:fixed	_
-25	capdavall	capdavall	NOUN	_	_	23	fixed	23:fixed	SpaceAfter=No
+23	a	a	ADP	rg	_	25	case	25:case	MWE=al_capdavall|MWEPOS=ADV
+24	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	25	det	25:det	_
+25	capdavall	capdavall	NOUN	_	_	29	obl	29:obl	SpaceAfter=No
 26	,	,	PUNCT	fc	PunctType=Comm	25	punct	25:punct	_
 27	tot	tot	PRON	pi0ms000	Gender=Masc|Number=Sing|PronType=Ind	29	nsubj	29:nsubj	ArgTem=arg1:tem|Entity=(CESSCATAAP19991001142c15--1-gstype:gen)
 28	és	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	29	cop	29:cop	_
@@ -32578,9 +32578,9 @@
 # text = Al contrari: vol trobar una solució al problema tan aviat com sigui possible, conscient que aquest problema afecta negativament el vestidor.
 # orig_file_sentence 007#67
 1-2	Al	_	_	_	_	_	_	_	MWE=Al_contrari|MWEPOS=ADV
-1	A	a	ADP	rg	ExtPos=ADP	5	case	5:case	MWE=Al_contrari|MWEPOS=ADV
-2	el	el	DET	_	Gender=Masc|Number=Sing|PronType=Dem	1	fixed	1:fixed	_
-3	contrari	contrari	NOUN	_	_	1	fixed	1:fixed	SpaceAfter=No
+1	A	a	ADP	rg	_	3	case	3:case	MWE=Al_contrari|MWEPOS=ADV
+2	el	el	DET	_	Gender=Masc|Number=Sing|PronType=Dem	3	det	3:det	_
+3	contrari	contrari	NOUN	_	_	5	obl	5:obl	SpaceAfter=No
 4	:	:	PUNCT	fd	PunctType=Colo	3	punct	3:punct	_
 4.1	_	_	PRON	p	_	_	_	5:nsubj	ArgTem=arg0:agt|Entity=(CESSCATAAP20000102106c3-person-1-CorefType:ident,gstype:spec)
 5	vol	voler	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
@@ -32771,13 +32771,13 @@
 # text = Al marge del retrobament entre Van Gaal i Rivaldo, l'entrenament d'aquesta tarda propiciarà una imatge sorprenent.
 # orig_file_sentence 007#74
 1-2	Al	_	_	_	_	_	_	_	MWE=Al_marge_del|MWEPOS=ADP
-1	A	a	ADP	spcms	ExtPos=ADP	6	case	6:case	MWE=Al_marge_del|MWEPOS=ADP
-2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	1	fixed	1:fixed	_
-3	marge	marge	NOUN	_	_	1	fixed	1:fixed	_
+1	A	a	ADP	spcms	_	3	case	3:case	MWE=Al_marge_del|MWEPOS=ADP
+2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	3:det	_
+3	marge	marge	NOUN	_	_	18	obl	18:obl	_
 4-5	del	_	_	_	_	_	_	_	_
-4	de	de	ADP	_	_	1	fixed	1:fixed	_
+4	de	de	ADP	_	_	6	case	6:case	_
 5	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	6:det	_
-6	retrobament	retrobament	NOUN	ncms000	Gender=Masc|Number=Sing	18	obl	18:obl	ArgTem=argM:adv|Entity=(CESSCATAAP20000102106c19--1-CorefType:ident,gstype:gen
+6	retrobament	retrobament	NOUN	ncms000	Gender=Masc|Number=Sing	3	nmod	3:nmod	ArgTem=argM:adv|Entity=(CESSCATAAP20000102106c19--1-CorefType:ident,gstype:gen
 7	entre	entre	ADP	sps00	_	8	case	8:case	_
 8	Van	Van	PROPN	np0000p	_	6	nmod	6:nmod	Entity=(CESSCATAAP20000102106c3-person-1-CorefType:ident,gstype:spec|MWE=Van_Gaal|MWEPOS=PROPN
 9	Gaal	Gaal	PROPN	_	_	8	flat	8:flat	Entity=CESSCATAAP20000102106c3)
@@ -58697,9 +58697,9 @@
 10	imminent	imminent	ADJ	aq0cs0	Number=Sing	11	amod	11:amod	_
 11	nomenament	nomenament	NOUN	ncms000	Gender=Masc|Number=Sing	5	obl	5:obl	ArgTem=argM:cau
 12-13	al	_	_	_	_	_	_	_	MWE=al_capdavant|MWEPOS=ADV
-12	a	a	ADP	rg	ExtPos=ADP	11	case	11:case	MWE=al_capdavant|MWEPOS=ADV
-13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	fixed	12:fixed	_
-14	capdavant	capdavant	NOUN	_	_	12	fixed	12:fixed	_
+12	a	a	ADP	rg	_	14	case	14:case	MWE=al_capdavant|MWEPOS=ADV
+13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	14:det	_
+14	capdavant	capdavant	NOUN	_	_	11	nmod	11:nmod	_
 15-16	dels	_	_	_	_	_	_	_	_
 15	de	de	ADP	spcmp	_	17	case	17:case	_
 16	els	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	17	det	17:det	_
