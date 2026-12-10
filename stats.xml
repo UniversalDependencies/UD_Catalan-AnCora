@@ -43,7 +43,7 @@
     <feat name="Definite" value="Def" upos="DET">63487</feat><!-- el, la, l', els, les -->
     <feat name="Definite" value="Ind" upos="DET">16</feat><!-- en, l', al, col·laboració, la, sa, ses, suficient -->
     <feat name="Degree" value="Cmp" upos="ADJ,ADV">2556</feat><!-- més, menys, millor, major, millors, pitjor, menor, majors, menors, pitjors -->
-    <feat name="ExtPos" value="ADP" upos="ADP,ADV,NOUN,PRON,SCONJ,VERB">2299</feat><!-- com, des, a, pel, respecte, cap, gràcies, arran, juntament, d' -->
+    <feat name="ExtPos" value="ADP" upos="ADP,ADV,NOUN,PRON,SCONJ,VERB">2236</feat><!-- com, des, a, pel, respecte, cap, gràcies, arran, juntament, d' -->
     <feat name="ExtPos" value="ADV" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,PRON">1443</feat><!-- a, en, per, de, fins, no, tot, així, un, sí -->
     <feat name="ExtPos" value="CCONJ" upos="ADP,ADV,CCONJ,NOUN,SCONJ">339</feat><!-- així, sinó, a, no, és, o, mentre, juntament, ja, alhora -->
     <feat name="ExtPos" value="SCONJ" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,PRON,SCONJ">1036</feat><!-- ja, tot, encara, per, com, malgrat, si, tal, un, a -->
@@ -117,7 +117,7 @@
     <dep name="appos">7704</dep>
     <dep name="aux">16001</dep>
     <dep name="aux:pass">738</dep>
-    <dep name="case">79737</dep>
+    <dep name="case">79800</dep>
     <dep name="cc">14840</dep>
     <dep name="ccomp">4189</dep>
     <dep name="compound">2611</dep>
@@ -126,17 +126,17 @@
     <dep name="csubj">926</dep>
     <dep name="csubj:pass">2</dep>
     <dep name="dep">89</dep>
-    <dep name="det">85925</dep>
+    <dep name="det">85982</dep>
     <dep name="discourse">1</dep>
     <dep name="dislocated">24</dep>
     <dep name="expl">175</dep>
     <dep name="expl:impers">499</dep>
     <dep name="expl:pass">518</dep>
     <dep name="expl:pv">2</dep>
-    <dep name="fixed">6935</dep>
+    <dep name="fixed">6752</dep>
     <dep name="flat">18012</dep>
     <dep name="mark">15218</dep>
-    <dep name="nmod">42459</dep>
+    <dep name="nmod">42522</dep>
     <dep name="nsubj">27044</dep>
     <dep name="nsubj:outer">11</dep>
     <dep name="nsubj:pass">598</dep>
