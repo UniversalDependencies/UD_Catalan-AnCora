@@ -479862,7 +479862,7 @@
 41	serveis	servei	NOUN	ncmp000	Gender=Masc|Number=Plur	39	conj	39:conj	ArgTem=argM:adv|Entity=NOCOREF:Gen)
 42	i	i	CCONJ	cc	_	45	cc	45:cc	MWE=i_/_o|MWEPOS=CCONJ
 43	/	/	PUNCT	fh	PunctType=Slsh	44	punct	44:punct	_
-44	o	o	CCONJ	cc	_	45	conj	45:conj	_
+44	o	o	CCONJ	cc	_	42	conj	42:conj	_
 45	organitzacions	organització	NOUN	ncfp000	Gender=Fem|Number=Plur	39	conj	39:conj	Entity=(CESSCATAAP2002112668514c17--1-gstype:gen
 46	que	que	PRON	pr0cn000	PronType=Rel	51	nsubj	51:nsubj	ArgTem=arg0:agt|Entity=(CESSCATAAP2002112668514c17--1-CorefType:ident,gstype:gen)
 47	d'	de	ADP	sps00	_	49	case	49:case	SpaceAfter=No
