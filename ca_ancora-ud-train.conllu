@@ -274350,7 +274350,7 @@
 9	ha	haver	AUX	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	aux	10:aux	_
 10	guanyat	guanyar	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	57	ccomp	57:ccomp	ArgTem=arg1:pat
 11	pes	pes	NOUN	ncms000	Gender=Masc|Number=Sing	10	obj	10:obj	ArgTem=arg1:pat
-12	respecte	respecte	NOUN	sps00	_	10	advmod	10:advmod	MWE=respecte_a|MWEPOS=ADP
+12	respecte	respecte	NOUN	sps00	_	10	obl	10:obl	MWE=respecte_a|MWEPOS=ADP
 13	a	a	ADP	_	_	15	case	15:case	_
 14	l'	el	DET	da0cs0	Definite=Def|Number=Sing|PronType=Art	15	det	15:det	Entity=(CESSCATAAP200002112509c20--2-gstype:gen|SpaceAfter=No
 15	espanyola	espanyol	ADJ	aq0fs0	Gender=Fem|Number=Sing	12	nmod	12:nmod	Entity=CESSCATAAP200002112509c20)
