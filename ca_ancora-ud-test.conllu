@@ -952,10 +952,10 @@
 88	o	o	CCONJ	cc	_	90	cc	90:cc	_
 89	temerari	temerari	ADJ	aq0ms0	Gender=Masc|Number=Sing	90	amod	90:amod	_
 90	menyspreu	menyspreu	NOUN	ncms000	Gender=Masc|Number=Sing	83	conj	83:conj	_
-91	respecte	respecte	NOUN	sps00	ExtPos=ADP	94	case	94:case	MWE=respecte_a|MWEPOS=ADP
-92	a	a	ADP	_	_	91	fixed	91:fixed	_
+91	respecte	respecte	NOUN	sps00	_	90	nmod	90:nmod	MWE=respecte_a|MWEPOS=ADP
+92	a	a	ADP	_	_	94	case	94:case	_
 93	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	94	det	94:det	_
-94	veritat	veritat	NOUN	ncfs000	Gender=Fem|Number=Sing	90	nmod	90:nmod	SpaceAfter=No
+94	veritat	veritat	NOUN	ncfs000	Gender=Fem|Number=Sing	91	nmod	91:nmod	SpaceAfter=No
 95	,	,	PUNCT	fc	PunctType=Comm	96	punct	96:punct	_
 96	difonent	difondre	VERB	vmg0000	VerbForm=Ger	65	xcomp	65:xcomp	ArgTem=argM:mnr
 97	informacions	informació	NOUN	ncfp000	Gender=Fem|Number=Plur	96	obj	96:obj	ArgTem=arg1:pat
@@ -4634,8 +4634,8 @@
 # sent_id = 3LB-CAT-06020300-11-s4
 # text = En total s'hi podran ubicar 90 empreses, una de les quals podria ser la cervesera Damm, en una superfície de 120 hectàrees amb 400.000 metres quadrats de magatzems i 100.000 més d'oficines.
 # orig_file_sentence 002#12
-1	En	en	ADP	rg	ExtPos=ADV	6	advmod	6:advmod	MWE=En_total|MWEPOS=ADV
-2	total	total	NOUN	_	_	1	fixed	1:fixed	_
+1	En	en	ADP	rg	_	2	case	2:case	MWE=En_total|MWEPOS=ADV
+2	total	total	NOUN	_	_	6	obl	6:obl	_
 3	s'	ell	PRON	p0000000	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	6	obj	6:obj	SpaceAfter=No
 4	hi	hi	PRON	pp3cn000	Case=Loc|Person=3|PronType=Prs	6	obl	6:obl	ArgTem=arg2:loc
 5	podran	poder	AUX	vmif3p0	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	6	aux	6:aux	_
@@ -5015,8 +5015,8 @@
 # sent_id = 3LB-CAT-06020300-13-s8
 # text = Un cop finalitzades les jornades, es redactaran unes conclusions que es faran públiques.
 # orig_file_sentence 002#21
-1	Un	un	DET	rg	ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	3	advmod	3:advmod	ArgTem=argM:tmp|MWE=Un_cop|MWEPOS=ADV
-2	cop	cop	NOUN	ncms000	Gender=Masc|Number=Sing	1	fixed	1:fixed	_
+1	Un	un	DET	rg	Gender=Masc|Number=Sing|PronType=Art	2	det	2:det	ArgTem=argM:tmp|MWE=Un_cop|MWEPOS=ADV
+2	cop	cop	NOUN	ncms000	Gender=Masc|Number=Sing	3	obl	3:obl	_
 3	finalitzades	finalitzar	VERB	vmp00pf	Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part	8	advcl	8:advcl	ArgTem=argM:tmp
 4	les	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	5	det	5:det	_
 5	jornades	jornada	NOUN	ncfp000	Gender=Fem|Number=Plur	3	nsubj	3:nsubj	ArgTem=arg1:pat|SpaceAfter=No
@@ -10132,10 +10132,10 @@
 21	la	el	DET	dp3fs0	Gender=Fem|Number=Sing|PronType=Art	23	det	23:det	MWE=la_seva|MWEPOS=DET
 22	seva	seu	DET	_	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	23	det	23:det	_
 23	qualitat	qualitat	NOUN	ncfs000	Gender=Fem|Number=Sing	19	nmod	19:nmod	_
-24	gràcies	gràcies	NOUN	sps00	ExtPos=ADP	27	case	27:case	MWE=gràcies_a|MWEPOS=ADP
-25	a	a	ADP	_	_	24	fixed	24:fixed	_
+24	gràcies	gràcies	NOUN	sps00	_	17	obl	17:obl	MWE=gràcies_a|MWEPOS=ADP
+25	a	a	ADP	_	_	27	case	27:case	_
 26	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	27	det	27:det	_
-27	implicació	implicació	NOUN	ncfs000	Gender=Fem|Number=Sing	17	obl	17:obl	ArgTem=argM:mnr
+27	implicació	implicació	NOUN	ncfs000	Gender=Fem|Number=Sing	24	nmod	24:nmod	ArgTem=argM:mnr
 28-29	del	_	_	_	_	_	_	_	_
 28	de	de	ADP	spcms	_	31	case	31:case	_
 29	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	31	det	31:det	_
@@ -17688,11 +17688,11 @@
 32	i	i	CCONJ	cc	_	33	cc	33:cc	_
 32.1	_	_	PRON	p	_	_	_	33:nsubj	ArgTem=arg0:agt|Entity=(CESSCATA20000302105c2--1-CorefType:ident,gstype:gen)
 33	desviarà	desviar	VERB	vmif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	28	conj	28:conj	_
-34	cap	cap	NOUN	spcms	ExtPos=ADP	37	case	37:case	MWE=cap_al|MWEPOS=ADP
+34	cap	cap	NOUN	spcms	_	33	obl	33:obl	MWE=cap_al|MWEPOS=ADP
 35-36	al	_	_	_	_	_	_	_	_
-35	a	a	ADP	_	_	34	fixed	34:fixed	_
+35	a	a	ADP	_	_	37	case	37:case	_
 36	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	37	det	37:det	_
-37	nord	nord	NOUN	ncms000	Gender=Masc|Number=Sing	33	obl	33:obl	ArgTem=argM:loc|Entity=(NOCOREF:Gen--1-gstype:gen,HomoDD)
+37	nord	nord	NOUN	ncms000	Gender=Masc|Number=Sing	34	nmod	34:nmod	ArgTem=argM:loc|Entity=(NOCOREF:Gen--1-gstype:gen,HomoDD)
 38	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	39	det	39:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 39	trajectòria	trajectòria	NOUN	ncfs000	Gender=Fem|Number=Sing	33	obj	33:obj	ArgTem=arg1:pat
 40-41	dels	_	_	_	_	_	_	_	_
@@ -18004,10 +18004,10 @@
 7	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	9:det	_
 8	23,6	23,6	NUM	dn0000	NumForm=Digit|NumType=Card	9	nummod	9:nummod	Entity=(NOCOREF:Spec.number-number-2-gstype:spec|SpaceAfter=No
 9	%	%	SYM	zp	_	5	nmod	5:nmod	Entity=NOCOREF:Spec.number)NOCOREF:Gen)
-10	respecte	respecte	NOUN	sps00	ExtPos=ADP	13	case	13:case	MWE=respecte_a|MWEPOS=ADP
-11	a	a	ADP	_	_	10	fixed	10:fixed	_
+10	respecte	respecte	NOUN	sps00	_	3	obl	3:obl	MWE=respecte_a|MWEPOS=ADP
+11	a	a	ADP	_	_	13	case	13:case	_
 12	l'	el	DET	da0cs0	Definite=Def|Number=Sing|PronType=Art	13	det	13:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD|SpaceAfter=No
-13	import	import	NOUN	ncms000	Gender=Masc|Number=Sing	3	obl	3:obl	_
+13	import	import	NOUN	ncms000	Gender=Masc|Number=Sing	10	nmod	10:nmod	_
 14	concedit	concedit	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	13	amod	13:amod	_
 15	l'	el	DET	da0cs0	Definite=Def|Number=Sing|PronType=Art	16	det	16:det	Entity=(CESSCATA200003084318c8-time-2-gstype:spec|SpaceAfter=No
 16	any	any	NOUN	_	_	14	obl	14:obl	ArgTem=argM:tmp|MWE=any_1998|MWEPOS=NOUN
@@ -18791,10 +18791,10 @@
 9	,	,	PUNCT	fc	PunctType=Comm	6	punct	6:punct	Entity=CESSCATA200005299624c28)CESSCATA200005299624c28)
 10	ha	haver	AUX	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	aux	11:aux	_
 11	destacat	destacar	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	0:root	_
-12	respecte	respecte	NOUN	spcms	ExtPos=ADP	15	case	15:case	MWE=respecte_d'|MWEPOS=ADP
-13	d'	de	ADP	_	_	12	fixed	12:fixed	SpaceAfter=No
+12	respecte	respecte	NOUN	spcms	_	11	obl	11:obl	MWE=respecte_d'|MWEPOS=ADP
+13	d'	de	ADP	_	_	15	case	15:case	SpaceAfter=No
 14	aquesta	aquest	DET	dd0fs0	Gender=Fem|Number=Sing|PronType=Dem	15	det	15:det	Entity=(CESSCATA200005299624c1-other-2-CorefType:ident,gstype:spec
-15	normativa	normativa	NOUN	ncfs000	Gender=Fem|Number=Sing	11	obl	11:obl	ArgTem=argM:adv|SpaceAfter=No
+15	normativa	normativa	NOUN	ncfs000	Gender=Fem|Number=Sing	12	nmod	12:nmod	ArgTem=argM:adv|SpaceAfter=No
 16	,	,	PUNCT	fc	PunctType=Comm	19	punct	19:punct	_
 17	que	que	PRON	pr0cn000	PronType=Rel	19	nsubj	19:nsubj	ArgTem=arg1:tem|Entity=(CESSCATA200005299624c1-other-1-CorefType:ident,gstype:spec)
 18	està	estar	AUX	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	19	cop	19:cop	_
@@ -18909,8 +18909,8 @@
 30	van	anar	AUX	vaip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	32	aux	32:aux	_
 31	ser	ser	AUX	vsn0000	VerbForm=Inf	32	cop	32:cop	_
 32	436	436	NUM	dn0000	NumForm=Digit|NumType=Card	21	acl:relcl	21:acl:relcl	ArgTem=arg2:atr|Entity=(NOCOREF:Spec.number-number-1-gstype:spec)
-33	en	en	ADP	rg	ExtPos=ADV	32	advmod	32:advmod	ArgTem=argM:adv|MWE=en_total|MWEPOS=ADV
-34	total	total	NOUN	_	_	33	fixed	33:fixed	Entity=CESSCATA200005299624c33)NOCOREF:Gen)|SpaceAfter=No
+33	en	en	ADP	rg	_	34	case	34:case	ArgTem=argM:adv|MWE=en_total|MWEPOS=ADV
+34	total	total	NOUN	_	_	32	obl	32:obl	Entity=CESSCATA200005299624c33)NOCOREF:Gen)|SpaceAfter=No
 35	.	.	PUNCT	fp	PunctType=Peri	3	punct	3:punct	_
 
 # sent_id = CESS-CAT-A-20000529-9624-s15
@@ -24526,9 +24526,9 @@
 33	no	no	ADV	rn	Polarity=Neg	32	advmod	32:advmod	_
 34	de	de	ADP	sps00	_	33	case	33:case	_
 35	llei	llei	NOUN	ncfs000	Gender=Fem|Number=Sing	33	nmod	33:nmod	Entity=CESSCATA2000121321562c1)
-36	un	un	DET	rg	ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	28	advmod	28:advmod	ArgTem=argM:tmp|MWE=un_cop|MWEPOS=ADV
-37	cop	cop	NOUN	ncms000	Gender=Masc|Number=Sing	36	fixed	36:fixed	_
-38	retirat	retirat	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	36	advmod	36:advmod	_
+36	un	un	DET	rg	Gender=Masc|Number=Sing|PronType=Art	37	det	37:det	ArgTem=argM:tmp|MWE=un_cop|MWEPOS=ADV
+37	cop	cop	NOUN	ncms000	Gender=Masc|Number=Sing	28	obl	28:obl	_
+38	retirat	retirat	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	37	advmod	37:advmod	_
 39	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	41	det	41:det	Entity=(CESSCATA2000121321562c7--3-CorefType:ident,gstype:gen
 40	primer	primer	ADJ	ao0ms0	Gender=Masc|Number=Sing|NumType=Ord	41	amod	41:amod	_
 41	punt	punt	NOUN	ncms000	Gender=Masc|Number=Sing	38	nsubj	38:nsubj	ArgTem=arg1:pat|Entity=CESSCATA2000121321562c7)|SpaceAfter=No
@@ -25209,10 +25209,10 @@
 22	Juan	Juan	PROPN	np0000p	_	20	nmod	20:nmod	Entity=(CESSCATA2001070173c7-person-1-gstype:spec|MWE=Juan_José_Ibarretxe|MWEPOS=PROPN
 23	José	José	PROPN	_	_	22	flat	22:flat	_
 24	Ibarretxe	Ibarretxe	PROPN	_	_	22	flat	22:flat	Entity=CESSCATA2001070173c7)
-25	respecte	respecte	NOUN	sps00	ExtPos=ADP	28	case	28:case	MWE=respecte_a|MWEPOS=ADP
-26	a	a	ADP	_	_	25	fixed	25:fixed	_
+25	respecte	respecte	NOUN	sps00	_	20	nmod	20:nmod	MWE=respecte_a|MWEPOS=ADP
+26	a	a	ADP	_	_	28	case	28:case	_
 27	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	28	det	28:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
-28	formació	formació	NOUN	ncfs000	Gender=Fem|Number=Sing	20	nmod	20:nmod	_
+28	formació	formació	NOUN	ncfs000	Gender=Fem|Number=Sing	25	nmod	25:nmod	_
 29-30	del	_	_	_	_	_	_	_	_
 29	de	de	ADP	spcms	_	32	case	32:case	_
 30	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	32	det	32:det	_
@@ -26488,8 +26488,8 @@
 34	els	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	35	det	35:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 35	recursos	recurs	NOUN	ncmp000	Gender=Masc|Number=Plur	32	conj	32:conj	_
 36	naturals	natural	ADJ	aq0cp0	Number=Plur	35	amod	35:amod	Entity=NOCOREF:Gen)NOCOREF:Gen)
-37	un	un	DET	rg	ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	39	advmod	39:advmod	ArgTem=argM:tmp|MWE=un_cop|MWEPOS=ADV
-38	cop	cop	NOUN	ncms000	Gender=Masc|Number=Sing	37	fixed	37:fixed	_
+37	un	un	DET	rg	Gender=Masc|Number=Sing|PronType=Art	38	det	38:det	ArgTem=argM:tmp|MWE=un_cop|MWEPOS=ADV
+38	cop	cop	NOUN	ncms000	Gender=Masc|Number=Sing	39	obl	39:obl	_
 39	esgotats	esgotar	VERB	vmp00pm	Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part	24	advcl	24:advcl	ArgTem=argM:tmp
 40	els	el	DET	da0mp0	Gender=Masc|Number=Plur|PronType=Dem	39	nsubj	39:nsubj	Entity=(NOCOREF:Gen--1-gstype:gen
 41	de	de	ADP	sps00	_	40	case	40:case	_
@@ -26702,8 +26702,8 @@
 # sent_id = CESS-CAT-A-20011005-40005-s9
 # text = Un cop inaugurat, demà comença realment el festival, que manté viva la tradició del gènere fantàstic que sempre l'ha distingit.
 # orig_file_sentence 007#5
-1	Un	un	DET	rg	ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	3	advmod	3:advmod	ArgTem=argM:tmp|MWE=Un_cop|MWEPOS=ADV
-2	cop	cop	NOUN	ncms000	Gender=Masc|Number=Sing	1	fixed	1:fixed	_
+1	Un	un	DET	rg	Gender=Masc|Number=Sing|PronType=Art	2	det	2:det	ArgTem=argM:tmp|MWE=Un_cop|MWEPOS=ADV
+2	cop	cop	NOUN	ncms000	Gender=Masc|Number=Sing	3	obl	3:obl	_
 3	inaugurat	inaugurat	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	6	advmod	6:advmod	ArgTem=argM:tmp|SpaceAfter=No
 4	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
 5	demà	demà	ADV	rg	_	6	advmod	6:advmod	ArgTem=argM:tmp
@@ -27938,10 +27938,10 @@
 15-16	derivant-la	_	_	_	_	_	_	_	_
 15	derivant	derivar	VERB	vmg0000	VerbForm=Ger	7	advcl	7:advcl	ArgTem=argM:adv
 16	la	ell	PRON	pp3fsa00	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	15	obj	15:obj	ArgTem=arg1:pat|Entity=(CESSCATA2001111342553c24--1-CorefType:ident,gstype:gen)
-17	cap	cap	NOUN	sps00	ExtPos=ADP	20	case	20:case	MWE=cap_a|MWEPOS=ADP
-18	a	a	ADP	_	_	17	fixed	17:fixed	_
+17	cap	cap	NOUN	sps00	_	15	obl	15:obl	MWE=cap_a|MWEPOS=ADP
+18	a	a	ADP	_	_	20	case	20:case	_
 19	l'	el	DET	da0cs0	Definite=Def|Number=Sing|PronType=Art	20	det	20:det	Entity=(CESSCATA2001111342553c25--2-gstype:gen,HomoDD|SpaceAfter=No
-20	entitat	entitat	NOUN	ncfs000	Gender=Fem|Number=Sing	15	obl	15:obl	ArgTem=argM:adv
+20	entitat	entitat	NOUN	ncfs000	Gender=Fem|Number=Sing	17	nmod	17:nmod	ArgTem=argM:adv
 21	bancària	bancari	ADJ	aq0fs0	Gender=Fem|Number=Sing	20	amod	20:amod	SpaceAfter=No
 22	,	,	PUNCT	fc	PunctType=Comm	25	punct	25:punct	_
 23	que	que	PRON	pr0cn000	PronType=Rel	25	nsubj	25:nsubj	ArgTem=arg0:agt|Entity=(CESSCATA2001111342553c25--1-CorefType:ident,gstype:gen)
@@ -27957,10 +27957,10 @@
 32	atorgar	atorgar	VERB	vmn0000	VerbForm=Inf	27	acl:relcl	27:acl:relcl	Entity=CESSCATA2001111342553c26)|SpaceAfter=No
 33	,	,	PUNCT	fc	PunctType=Comm	25	punct	25:punct	Entity=CESSCATA2001111342553c25)
 34	i	i	CCONJ	cc	_	38	cc	38:cc	_
-35	cap	cap	NOUN	sps00	ExtPos=ADP	38	case	38:case	MWE=cap_a|MWEPOS=ADP
-36	a	a	ADP	_	_	35	fixed	35:fixed	_
+35	cap	cap	NOUN	sps00	_	20	conj	20:conj	MWE=cap_a|MWEPOS=ADP
+36	a	a	ADP	_	_	38	case	38:case	_
 37	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	38	det	38:det	Entity=(CESSCATA2001111342553c21-organization-2-CorefType:ident,gstype:spec
-38	constructora	constructora	NOUN	ncfs000	Gender=Fem|Number=Sing	20	conj	20:conj	SpaceAfter=No
+38	constructora	constructora	NOUN	ncfs000	Gender=Fem|Number=Sing	35	nmod	35:nmod	SpaceAfter=No
 39	,	,	PUNCT	fc	PunctType=Comm	43	punct	43:punct	_
 40	que	que	PRON	pr0cn000	PronType=Rel	43	nsubj	43:nsubj	ArgTem=arg1:tem|Entity=(CESSCATA2001111342553c21-organization-1-CorefType:ident,gstype:spec)
 41	es	ell	PRON	p0300000	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	43	obj	43:obj	_
@@ -30727,11 +30727,11 @@
 # sent_id = CESS-CAT-A-20030507-86093-s30
 # text = Respecte al turisme de natura més pròpiament dit, 'calen millores pel que fa a l'entorn, cosa que passa per intentar dotar la comarca d'un Parc Natural de la Val d'Aran'.
 # orig_file_sentence 008#47
-1	Respecte	respecte	NOUN	spcms	ExtPos=ADP	4	case	4:case	Entity=(CESSCATA2003050786093c37--12|MWE=Respecte_al|MWEPOS=ADP
+1	Respecte	respecte	NOUN	spcms	_	12	obl	12:obl	Entity=(CESSCATA2003050786093c37--12|MWE=Respecte_al|MWEPOS=ADP
 2-3	al	_	_	_	_	_	_	_	_
-2	a	a	ADP	_	_	1	fixed	1:fixed	_
+2	a	a	ADP	_	_	4	case	4:case	_
 3	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	4:det	_
-4	turisme	turisme	NOUN	ncms000	Gender=Masc|Number=Sing	12	obl	12:obl	Entity=(NOCOREF:Gen--1-gstype:gen,HomoDD
+4	turisme	turisme	NOUN	ncms000	Gender=Masc|Number=Sing	1	nmod	1:nmod	Entity=(NOCOREF:Gen--1-gstype:gen,HomoDD
 5	de	de	ADP	sps00	_	6	case	6:case	_
 6	natura	natura	NOUN	ncfs000	Gender=Fem|Number=Sing	4	nmod	4:nmod	_
 7	més	més	ADV	rg	Degree=Cmp	8	advmod	8:advmod	_
@@ -32697,11 +32697,11 @@
 1	Deia	dir	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	0:root	_
 2	Gregor	Gregor	PROPN	np0000p	_	1	nsubj	1:nsubj	ArgTem=arg0:agt|Entity=(CESSCATAAP1998120219c16-person-1-CorefType:ident,gstype:spec|MWE=Gregor_Gysi|MWEPOS=PROPN
 3	Gysi	Gysi	PROPN	_	_	2	flat	2:flat	Entity=CESSCATAAP1998120219c16)
-4	respecte	respecte	NOUN	spcmp	ExtPos=ADP	7	case	7:case	MWE=respecte_als|MWEPOS=ADP
+4	respecte	respecte	NOUN	spcmp	_	1	obl	1:obl	MWE=respecte_als|MWEPOS=ADP
 5-6	als	_	_	_	_	_	_	_	_
-5	a	a	ADP	_	_	4	fixed	4:fixed	_
+5	a	a	ADP	_	_	7	case	7:case	_
 6	els	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	7	det	7:det	_
-7	dubtes	dubte	NOUN	ncmp000	Gender=Masc|Number=Plur	1	obl	1:obl	Entity=(NOCOREF:Gen--1-gstype:gen,HomoDD
+7	dubtes	dubte	NOUN	ncmp000	Gender=Masc|Number=Plur	4	nmod	4:nmod	Entity=(NOCOREF:Gen--1-gstype:gen,HomoDD
 8-9	dels	_	_	_	_	_	_	_	_
 8	de	de	ADP	spcmp	_	10	case	10:case	_
 9	els	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	10	det	10:det	_
@@ -34556,8 +34556,8 @@
 # sent_id = CESS-CAT-AAP-19990103-63-s7
 # text = Una vegada incrustades aquí, es posarà en marxa un petit aparell perforador que arribarà a una profunditat màxima de dos metres.
 # orig_file_sentence 017#21
-1	Una	un	DET	rg	ExtPos=ADV|Gender=Fem|Number=Sing|PronType=Art	3	advmod	3:advmod	ArgTem=argM:tmp|MWE=Una_vegada|MWEPOS=ADV
-2	vegada	vegada	NOUN	_	_	1	fixed	1:fixed	_
+1	Una	un	DET	rg	Gender=Fem|Number=Sing|PronType=Art	2	det	2:det	ArgTem=argM:tmp|MWE=Una_vegada|MWEPOS=ADV
+2	vegada	vegada	NOUN	_	_	3	obl	3:obl	_
 3	incrustades	incrustat	ADJ	aq0fpp	Gender=Fem|Number=Plur|VerbForm=Part	7	advmod	7:advmod	ArgTem=argM:tmp
 4	aquí	aquí	ADV	rg	_	3	advmod	3:advmod	ArgTem=arg2:loc|SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
@@ -34644,9 +34644,9 @@
 # sent_id = CESS-CAT-AAP-19990103-63-s11
 # text = Gràcies a ell els investigadors podran fer-se una idea de la manera com es transmeten els sons a l'atmosfera de Mart.
 # orig_file_sentence 017#25
-1	Gràcies	gràcies	NOUN	sps00	ExtPos=ADP	3	case	3:case	MWE=Gràcies_a|MWEPOS=ADP
-2	a	a	ADP	_	_	1	fixed	1:fixed	_
-3	ell	ell	PRON	pp3ms000	Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	obl	7:obl	ArgTem=argM:adv|Entity=(CESSCATAAP1999010363c10--1-CorefType:ident,gstype:gen)
+1	Gràcies	gràcies	NOUN	sps00	_	7	obl	7:obl	MWE=Gràcies_a|MWEPOS=ADP
+2	a	a	ADP	_	_	3	case	3:case	_
+3	ell	ell	PRON	pp3ms000	Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	nmod	1:nmod	ArgTem=argM:adv|Entity=(CESSCATAAP1999010363c10--1-CorefType:ident,gstype:gen)
 4	els	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	5:det	Entity=(NOCOREF:Gen--2-gstype:gen
 5	investigadors	investigador	NOUN	ncmp000	Gender=Masc|Number=Plur	7	nsubj	7:nsubj	ArgTem=arg0:agt|Entity=NOCOREF:Gen)
 6	podran	poder	AUX	vmif3p0	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	7	aux	7:aux	_
@@ -34957,12 +34957,12 @@
 19	que	que	SCONJ	cs	_	29	mark	29:mark	SpaceAfter=No
 20	,	,	PUNCT	fc	PunctType=Comm	21	punct	21:punct	_
 21	almenys	almenys	ADV	rg	_	29	advmod	29:advmod	ArgTem=argM:tmp
-22	una	un	DET	rg	ExtPos=ADV|Gender=Fem|Number=Sing|PronType=Art	21	advmod	21:advmod	MWE=una_vegada|MWEPOS=ADV
-23	vegada	vegada	NOUN	_	_	22	fixed	22:fixed	_
+22	una	un	DET	rg	Gender=Fem|Number=Sing|PronType=Art	23	det	23:det	MWE=una_vegada|MWEPOS=ADV
+23	vegada	vegada	NOUN	_	_	21	obl	21:obl	_
 24-25	al	_	_	_	_	_	_	_	_
 24	a	a	ADP	spcms	_	26	case	26:case	_
 25	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	det	26:det	_
-26	dia	dia	NOUN	ncms000	Gender=Masc|Number=Sing	22	obl	22:obl	SpaceAfter=No
+26	dia	dia	NOUN	ncms000	Gender=Masc|Number=Sing	23	nmod	23:nmod	SpaceAfter=No
 27	,	,	PUNCT	fc	PunctType=Comm	21	punct	21:punct	_
 28	algú	algú	PRON	pi0cs000	Number=Sing|PronType=Ind	29	nsubj	29:nsubj	ArgTem=arg1:tem|Entity=(NOCOREF:Gen--1-gstype:gen)
 29	surt	sortir	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	ccomp	18:ccomp	ArgTem=arg1:pat
@@ -36990,9 +36990,9 @@
 41	la	el	DET	dp3fs0	Gender=Fem|Number=Sing|PronType=Art	43	det	43:det	Entity=(NOCOREF:Gen--3-gstype:gen(CESSCATAAP1999060197c6-organization-1-CorefType:ident,gstype:spec|MWE=la_seva|MWEPOS=DET
 42	seva	seu	DET	_	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	43	det	43:det	Entity=CESSCATAAP1999060197c6)
 43	extensió	extensió	NOUN	ncfs000	Gender=Fem|Number=Sing	29	conj	29:conj	_
-44	cap	cap	NOUN	sps00	ExtPos=ADP	46	case	46:case	MWE=cap_a|MWEPOS=ADP
-45	a	a	ADP	_	_	44	fixed	44:fixed	_
-46	Iberoamèrica	Iberoamèrica	PROPN	np0000l	_	43	nmod	43:nmod	Entity=(CESSCATAAP1999060197c11-place-1-gstype:spec|SpaceAfter=No
+44	cap	cap	NOUN	sps00	_	43	nmod	43:nmod	MWE=cap_a|MWEPOS=ADP
+45	a	a	ADP	_	_	46	case	46:case	_
+46	Iberoamèrica	Iberoamèrica	PROPN	np0000l	_	44	nmod	44:nmod	Entity=(CESSCATAAP1999060197c11-place-1-gstype:spec|SpaceAfter=No
 47	,	,	PUNCT	fc	PunctType=Comm	50	punct	50:punct	_
 48	on	on	PRON	pr000000	PronType=Rel	50	obl	50:obl	ArgTem=argM:loc|Entity=(CESSCATAAP1999060197c11-place-1-CorefType:ident,gstype:spec)
 49	ja	ja	ADV	rg	_	50	advmod	50:advmod	ArgTem=argM:tmp
@@ -40706,10 +40706,10 @@
 26	un	un	PRON	di0ms0	Gender=Masc|Number=Sing|PronType=Ind	28	nmod	28:nmod	Entity=(NOCOREF:Spec.number-number-3-gstype:spec
 27	34	34	NUM	dn0000	NumForm=Digit|NumType=Card	28	nummod	28:nummod	ArgTem=argM:adv|SpaceAfter=No
 28	%	%	SYM	zp	_	21	obl	21:obl	_
-29	respecte	respecte	NOUN	sps00	ExtPos=ADP	32	case	32:case	MWE=respecte_a|MWEPOS=ADP
-30	a	a	ADP	_	_	29	fixed	29:fixed	_
+29	respecte	respecte	NOUN	sps00	_	28	nmod	28:nmod	MWE=respecte_a|MWEPOS=ADP
+30	a	a	ADP	_	_	32	case	32:case	_
 31	l'	el	DET	da0cs0	Definite=Def|Number=Sing|PronType=Art	32	det	32:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD|SpaceAfter=No
-32	any	any	NOUN	ncms000	Gender=Masc|Number=Sing	28	nmod	28:nmod	_
+32	any	any	NOUN	ncms000	Gender=Masc|Number=Sing	29	nmod	29:nmod	_
 33	anterior	anterior	ADJ	aq0cs0	Number=Sing	32	amod	32:amod	Entity=NOCOREF:Gen)NOCOREF:Spec.number)
 34	en	en	ADP	sps00	_	38	case	38:case	_
 35	el	el	DET	dp3ms0	Gender=Masc|Number=Sing|PronType=Art	38	det	38:det	Entity=(NOCOREF:Gen--4-gstype:gen(CESSCATAAP200002293672c5--1-CorefType:ident|MWE=el_seu|MWEPOS=DET
@@ -40872,11 +40872,11 @@
 9	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	11:det	_
 10	25,2	25,2	NUM	dn0000	NumForm=Digit|NumType=Card	11	nummod	11:nummod	Entity=(NOCOREF:Spec.number-number-2-gstype:spec|SpaceAfter=No
 11	%	%	SYM	zp	_	5	nmod	5:nmod	Entity=NOCOREF:Spec.number)NOCOREF:Gen)
-12	respecte	respecte	NOUN	spcms	ExtPos=ADP	15	case	15:case	MWE=respecte_al|MWEPOS=ADP
+12	respecte	respecte	NOUN	spcms	_	3	obl	3:obl	MWE=respecte_al|MWEPOS=ADP
 13-14	al	_	_	_	_	_	_	_	_
-13	a	a	ADP	_	_	12	fixed	12:fixed	_
+13	a	a	ADP	_	_	15	case	15:case	_
 14	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	15:det	_
-15	1998	1998	NUM	dn0000	NumForm=Digit|NumType=Card	3	obl	3:obl	ArgTem=argM:tmp|Entity=(NOCOREF:Spec.date-time-1-gstype:spec)|SpaceAfter=No
+15	1998	1998	NUM	dn0000	NumForm=Digit|NumType=Card	12	nmod	12:nmod	ArgTem=argM:tmp|Entity=(NOCOREF:Spec.date-time-1-gstype:spec)|SpaceAfter=No
 16	.	.	PUNCT	fp	PunctType=Peri	3	punct	3:punct	_
 
 # sent_id = CESS-CAT-AAP-20000301-94_e-s3
@@ -41060,11 +41060,11 @@
 11	dos	dos	NUM	dn0mp0	Gender=Masc|Number=Plur|NumForm=Word|NumType=Card	13	nummod	13:nummod	_
 12	pròxims	pròxim	ADJ	aq0mp0	Gender=Masc|Number=Plur	13	amod	13:amod	_
 13	anys	any	NOUN	ncmp000	Gender=Masc|Number=Plur	8	obl	8:obl	ArgTem=argM:tmp|Entity=NOCOREF:Gen)
-14	gràcies	gràcies	NOUN	sps00	ExtPos=ADP	18	case	18:case	MWE=gràcies_a|MWEPOS=ADP
-15	a	a	ADP	_	_	14	fixed	14:fixed	_
+14	gràcies	gràcies	NOUN	sps00	_	8	obl	8:obl	MWE=gràcies_a|MWEPOS=ADP
+15	a	a	ADP	_	_	18	case	18:case	_
 16	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	18:det	Entity=(NOCOREF:Gen--3-gstype:gen,HomoDD
 17	persistent	persistent	ADJ	aq0cs0	Number=Sing	18	amod	18:amod	_
-18	pujada	pujada	NOUN	ncfs000	Gender=Fem|Number=Sing	8	obl	8:obl	ArgTem=argM:cau
+18	pujada	pujada	NOUN	ncfs000	Gender=Fem|Number=Sing	14	nmod	14:nmod	ArgTem=argM:cau
 19-20	del	_	_	_	_	_	_	_	_
 19	de	de	ADP	spcms	_	21	case	21:case	_
 20	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	21:det	_
@@ -42008,10 +42008,10 @@
 # sent_id = CESS-CAT-AAP-20000620-11186-s9
 # text = Respecte a la inscripció d'alumnes, Pepín Beltran, ha explicat que mentre la passada edició es van inscriure 180 alumnes durant la preinscipció, "ara ja s'hi han apuntat 350 persones en el període de preinscripció que va finalitzar la passada setmana".
 # orig_file_sentence 009#30
-1	Respecte	respecte	NOUN	sps00	ExtPos=ADP	4	case	4:case	MWE=Respecte_a|MWEPOS=ADP
-2	a	a	ADP	_	_	1	fixed	1:fixed	_
+1	Respecte	respecte	NOUN	sps00	_	12	obl	12:obl	MWE=Respecte_a|MWEPOS=ADP
+2	a	a	ADP	_	_	4	case	4:case	_
 3	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	4:det	_
-4	inscripció	inscripció	NOUN	ncfs000	Gender=Fem|Number=Sing	12	obl	12:obl	_
+4	inscripció	inscripció	NOUN	ncfs000	Gender=Fem|Number=Sing	1	nmod	1:nmod	_
 5	d'	de	ADP	sps00	_	6	case	6:case	SpaceAfter=No
 6	alumnes	alumne	NOUN	ncmp000	Gender=Masc|Number=Plur	4	nmod	4:nmod	Entity=(NOCOREF:Gen--1-gstype:gen)|SpaceAfter=No
 7	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
@@ -44613,12 +44613,12 @@
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	Entity=(CESSCATAAP20001001141c2-other-2-CorefType:ident,gstype:spec
 5	programa	programa	NOUN	ncms000	Gender=Masc|Number=Sing	6	nsubj	6:nsubj	ArgTem=arg0:agt|Entity=CESSCATAAP20001001141c2)
 6	oferirà	oferir	VERB	vmif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	0:root	_
-7	una	un	DET	rg	ExtPos=ADV|Gender=Fem|Number=Sing|PronType=Art	6	advmod	6:advmod	ArgTem=argM:tmp|MWE=una_vegada|MWEPOS=ADV
-8	vegada	vegada	NOUN	_	_	7	fixed	7:fixed	_
+7	una	un	DET	rg	Gender=Fem|Number=Sing|PronType=Art	8	det	8:det	ArgTem=argM:tmp|MWE=una_vegada|MWEPOS=ADV
+8	vegada	vegada	NOUN	_	_	6	obl	6:obl	_
 9-10	al	_	_	_	_	_	_	_	_
 9	a	a	ADP	spcms	_	11	case	11:case	_
 10	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	11:det	_
-11	mes	mes	NOUN	ncms000	Gender=Masc|Number=Sing	7	obl	7:obl	_
+11	mes	mes	NOUN	ncms000	Gender=Masc|Number=Sing	8	nmod	8:nmod	_
 12	petits	petit	ADJ	aq0mp0	Gender=Masc|Number=Plur	13	amod	13:amod	Entity=(NOCOREF:Gen--2-gstype:gen
 13	muntatges	muntatge	NOUN	ncmp000	Gender=Masc|Number=Plur	6	obj	6:obj	ArgTem=arg1:pat
 14	realitzats	realitzat	ADJ	aq0mpp	Gender=Masc|Number=Plur|VerbForm=Part	13	amod	13:amod	_
@@ -44790,10 +44790,10 @@
 13	trets	tret	NOUN	ncmp000	Gender=Masc|Number=Plur	7	conj	7:conj	SpaceAfter=No
 14	,	,	PUNCT	fc	PunctType=Comm	15	punct	15:punct	_
 15	apuntant	apuntar	VERB	vmg0000	VerbForm=Ger	13	acl	13:acl	_
-16	cap	cap	NOUN	sps00	ExtPos=ADP	19	case	19:case	MWE=cap_a|MWEPOS=ADP
-17	a	a	ADP	_	_	16	fixed	16:fixed	_
+16	cap	cap	NOUN	sps00	_	15	obl	15:obl	MWE=cap_a|MWEPOS=ADP
+17	a	a	ADP	_	_	19	case	19:case	_
 18	l'	el	DET	da0cs0	Definite=Def|Number=Sing|PronType=Art	19	det	19:det	Entity=(CESSCATAAP2000100121c12--2-gstype:gen,HomoDD|SpaceAfter=No
-19	economia	economia	NOUN	ncfs000	Gender=Fem|Number=Sing	15	obl	15:obl	ArgTem=argM:loc|Entity=CESSCATAAP2000100121c12)CESSCATAAP2000100121c11)|SpaceAfter=No
+19	economia	economia	NOUN	ncfs000	Gender=Fem|Number=Sing	16	nmod	16:nmod	ArgTem=argM:loc|Entity=CESSCATAAP2000100121c12)CESSCATAAP2000100121c11)|SpaceAfter=No
 20	.	.	PUNCT	fp	PunctType=Peri	7	punct	7:punct	Entity=CESSCATAAP2000100121c1)
 
 # sent_id = CESS-CAT-AAP-20001001-21-s2
@@ -45096,10 +45096,10 @@
 4	Rodríguez	Rodríguez	PROPN	np0000p	_	2	nmod	2:nmod	Entity=(CESSCATAAP2000100121c3-person-1-CorefType:ident,gstype:spec|MWE=Rodríguez_Zapatero|MWEPOS=PROPN
 5	Zapatero	Zapatero	PROPN	_	_	4	flat	4:flat	Entity=CESSCATAAP2000100121c3)CESSCATAAP2000100121c11)
 6	apunten	apuntar	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	34	parataxis	34:parataxis	_
-7	cap	cap	NOUN	sps00	ExtPos=ADP	10	case	10:case	MWE=cap_a|MWEPOS=ADP
-8	a	a	ADP	_	_	7	fixed	7:fixed	_
+7	cap	cap	NOUN	sps00	_	6	obl:arg	6:obl:arg	MWE=cap_a|MWEPOS=ADP
+8	a	a	ADP	_	_	10	case	10:case	_
 9	l'	el	DET	da0cs0	Definite=Def|Number=Sing|PronType=Art	10	det	10:det	Entity=(CESSCATAAP2000100121c12--2-gstype:gen,HomoDD|SpaceAfter=No
-10	economia	economia	NOUN	ncfs000	Gender=Fem|Number=Sing	6	obl:arg	6:obl:arg	ArgTem=arg1:tem|SpaceAfter=No
+10	economia	economia	NOUN	ncfs000	Gender=Fem|Number=Sing	7	nmod	7:nmod	ArgTem=arg1:tem|SpaceAfter=No
 11	,	,	PUNCT	fc	PunctType=Comm	13	punct	13:punct	Entity=(CESSCATAAP2000100121c12--3-CorefType:pred.definit,gstype:gen
 12	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	13:det	_
 13	flanc	flanc	NOUN	ncms000	Gender=Masc|Number=Sing	10	appos	10:appos	_
@@ -47593,11 +47593,11 @@
 24	seva	seu	DET	_	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	25	det	25:det	Entity=CESSCATAAP2000102417897c10)
 25	salut	salut	NOUN	ncfs000	Gender=Fem|Number=Sing	30	obl:arg	30:obl:arg	ArgTem=arg2:tem|SpaceAfter=No
 26	,	,	PUNCT	fc	PunctType=Comm	25	punct	25:punct	_
-27	cas	cas	NOUN	cs	ExtPos=SCONJ	30	mark	30:mark	MWE=cas_que|MWEPOS=SCONJ
-28	que	que	SCONJ	_	_	27	fixed	27:fixed	_
+27	cas	cas	NOUN	cs	_	21	xcomp	21:xcomp	MWE=cas_que|MWEPOS=SCONJ
+28	que	que	SCONJ	_	_	30	case	30:case	_
 28.1	_	_	PRON	p	_	_	_	30:nsubj	ArgTem=arg0:agt|Entity=(CESSCATAAP2000102417897c10--1-CorefType:ident,gstype:gen)
 29	no	no	ADV	rn	Polarity=Neg	30	advmod	30:advmod	_
-30	manifestin	manifestar	VERB	vmsp3p0	Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	21	xcomp	21:xcomp	_
+30	manifestin	manifestar	VERB	vmsp3p0	Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	27	acl	27:acl	_
 31	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	32	det	32:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 32	voluntat	voluntat	NOUN	ncfs000	Gender=Fem|Number=Sing	30	obj	30:obj	ArgTem=arg1:pat
 33	contrària	contrari	ADJ	aq0fs0	Gender=Fem|Number=Sing	32	amod	32:amod	Entity=NOCOREF:Gen)|SpaceAfter=No
@@ -48943,12 +48943,12 @@
 24	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	det	26:det	_
 25	5	5	NUM	dn0000	NumForm=Digit|NumType=Card	26	nummod	26:nummod	Entity=(NOCOREF:Spec.number-number-2-gstype:spec|SpaceAfter=No
 26	%	%	SYM	zp	_	22	nmod	22:nmod	Entity=NOCOREF:Spec.number)
-27	respecte	respecte	NOUN	sps00	ExtPos=ADP	31	case	31:case	MWE=respecte_al|MWEPOS=ADP
+27	respecte	respecte	NOUN	sps00	_	22	nmod	22:nmod	MWE=respecte_al|MWEPOS=ADP
 28-29	al	_	_	_	_	_	_	_	_
-28	a	a	ADP	_	_	27	fixed	27:fixed	_
+28	a	a	ADP	_	_	31	case	31:case	_
 29	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	31	det	31:det	_
 30	mateix	mateix	DET	di0ms0	Gender=Masc|Number=Sing|PronType=Ind	31	det	31:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
-31	mes	mes	NOUN	ncms000	Gender=Masc|Number=Sing	22	nmod	22:nmod	_
+31	mes	mes	NOUN	ncms000	Gender=Masc|Number=Sing	27	nmod	27:nmod	_
 32-33	del	_	_	_	_	_	_	_	_
 32	de	de	ADP	spcms	_	34	case	34:case	_
 33	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	34	det	34:det	_
@@ -49822,11 +49822,11 @@
 18	Bella	Bella	PROPN	np0000p	_	20	nsubj	20:nsubj	ArgTem=arg0:agt|MWE=Bella_Dorita|MWEPOS=PROPN
 19	Dorita	Dorita	PROPN	_	_	18	flat	18:flat	Entity=CESSCATAAP2001020113c1)
 20	mira	mirar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
-21	cap	cap	NOUN	sps00	ExtPos=ADP	25	case	25:case	MWE=cap_a|MWEPOS=ADP
-22	a	a	ADP	_	_	21	fixed	21:fixed	_
+21	cap	cap	NOUN	sps00	_	20	obl	20:obl	MWE=cap_a|MWEPOS=ADP
+22	a	a	ADP	_	_	25	case	25:case	_
 23	una	un	DET	di0fs0	Gender=Fem|Number=Sing|PronType=Ind	25	det	25:det	Entity=(NOCOREF:Gen--3-gstype:gen
 24	altra	altre	DET	di0fs0	Gender=Fem|Number=Sing|PronType=Ind	25	det	25:det	_
-25	banda	banda	NOUN	ncfs000	Gender=Fem|Number=Sing	20	obl	20:obl	ArgTem=argM:loc|Entity=NOCOREF:Gen)
+25	banda	banda	NOUN	ncfs000	Gender=Fem|Number=Sing	21	nmod	21:nmod	ArgTem=argM:loc|Entity=NOCOREF:Gen)
 26	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	31	punct	31:punct	SpaceAfter=No
 27	per	per	ADP	sps00	_	29	case	29:case	_
 28	a	a	ADP	sps00	_	29	case	29:case	_
@@ -50221,11 +50221,11 @@
 24	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	det	26:det	_
 25	9,1	9,1	NUM	dn0000	NumForm=Digit|NumType=Card	26	nummod	26:nummod	Entity=(CESSCATAAP2001030168c3-number-2-gstype:spec|SpaceAfter=No
 26	%	%	SYM	zp	_	19	nmod	19:nmod	_
-27	respecte	respecte	NOUN	sps00	ExtPos=ADP	30	case	30:case	MWE=respecte_al|MWEPOS=ADP
+27	respecte	respecte	NOUN	sps00	_	26	nmod	26:nmod	MWE=respecte_al|MWEPOS=ADP
 28-29	al	_	_	_	_	_	_	_	_
-28	a	a	ADP	_	_	27	fixed	27:fixed	_
+28	a	a	ADP	_	_	30	case	30:case	_
 29	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	30	det	30:det	_
-30	1999	1999	NUM	dn0000	NumForm=Digit|NumType=Card	26	nmod	26:nmod	Entity=(CESSCATAAP2001030168c12-time-1-gstype:spec)|SpaceAfter=No
+30	1999	1999	NUM	dn0000	NumForm=Digit|NumType=Card	27	nmod	27:nmod	Entity=(CESSCATAAP2001030168c12-time-1-gstype:spec)|SpaceAfter=No
 31	,	,	PUNCT	fc	PunctType=Comm	32	punct	32:punct	Entity=(CESSCATAAP2001030168c3-number-2-CorefType:pred.indefinit,gstype:spec
 32	percentatge	percentatge	NOUN	ncms000	Gender=Masc|Number=Sing	26	appos	26:appos	_
 33	que	que	PRON	pr0cn000	PronType=Rel	35	nsubj	35:nsubj	ArgTem=arg1:tem|Entity=(CESSCATAAP2001030168c3-number-1-CorefType:ident,gstype:spec)
@@ -52046,10 +52046,10 @@
 13	a	a	ADP	sps00	_	14	mark	14:mark	_
 14	demanar	demanar	VERB	vmn0000	VerbForm=Inf	9	conj	9:conj	_
 15	explicacions	explicació	NOUN	ncfp000	Gender=Fem|Number=Plur	14	obj	14:obj	ArgTem=arg1:pat|Entity=(NOCOREF:Gen--1-gstype:gen)
-16	respecte	respecte	NOUN	sps00	ExtPos=ADP	19	case	19:case	MWE=respecte_a|MWEPOS=ADP
-17	a	a	ADP	_	_	16	fixed	16:fixed	_
+16	respecte	respecte	NOUN	sps00	_	14	obl	14:obl	MWE=respecte_a|MWEPOS=ADP
+17	a	a	ADP	_	_	19	case	19:case	_
 18	les	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	19	det	19:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
-19	activitats	activitat	NOUN	ncfp000	Gender=Fem|Number=Plur	14	obl	14:obl	_
+19	activitats	activitat	NOUN	ncfp000	Gender=Fem|Number=Plur	16	nmod	16:nmod	_
 20	d'	de	ADP	sps00	_	21	case	21:case	SpaceAfter=No
 21	oci	oci	NOUN	ncms000	Gender=Masc|Number=Sing	19	nmod	19:nmod	_
 22-23	dels	_	_	_	_	_	_	_	_
@@ -56419,11 +56419,11 @@
 8	de	de	ADP	spcmp	_	10	case	10:case	_
 9	els	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	10	det	10:det	_
 10	rectors	rector	NOUN	ncmp000	Gender=Masc|Number=Plur	6	nmod	6:nmod	Entity=(CESSCATAAP2001110742161c5--1-gstype:gen,HomoDD)
-11	cap	cap	NOUN	sps00	ExtPos=ADP	15	case	15:case	MWE=cap_a|MWEPOS=ADP
-12	a	a	ADP	_	_	11	fixed	11:fixed	_
+11	cap	cap	NOUN	sps00	_	6	nmod	6:nmod	MWE=cap_a|MWEPOS=ADP
+12	a	a	ADP	_	_	15	case	15:case	_
 13	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	15:det	Entity=(CESSCATAAP2001110742161c2--3-CorefType:ident,gstype:gen
 14	nova	nou	ADJ	aq0fs0	Gender=Fem|Number=Sing	15	amod	15:amod	_
-15	llei	llei	NOUN	ncfs000	Gender=Fem|Number=Sing	6	nmod	6:nmod	Entity=CESSCATAAP2001110742161c2)CESSCATAAP2001110742161c4)|SpaceAfter=No
+15	llei	llei	NOUN	ncfs000	Gender=Fem|Number=Sing	11	nmod	11:nmod	Entity=CESSCATAAP2001110742161c2)CESSCATAAP2001110742161c4)|SpaceAfter=No
 16	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
 17	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	18:det	Entity=(CESSCATAAP2001110742161c1-person-2-CorefType:ident,gstype:spec
 18	conseller	conseller	NOUN	ncms000	Gender=Masc|Number=Sing	19	nsubj	19:nsubj	ArgTem=arg0:agt|Entity=CESSCATAAP2001110742161c1)
@@ -56939,11 +56939,11 @@
 10	durant	durant	ADP	sps00	_	12	case	12:case	_
 11	69	69	NUM	dn0000	NumForm=Digit|NumType=Card	12	nummod	12:nummod	_
 12	minuts	minut	NOUN	ncmp000	Gender=Masc|Number=Plur	9	obl	9:obl	ArgTem=argM:tmp
-13	gràcies	gràcies	NOUN	sps00	ExtPos=ADP	17	case	17:case	MWE=gràcies_a|MWEPOS=ADP
-14	a	a	ADP	_	_	13	fixed	13:fixed	_
+13	gràcies	gràcies	NOUN	sps00	_	9	obl	9:obl	MWE=gràcies_a|MWEPOS=ADP
+14	a	a	ADP	_	_	17	case	17:case	_
 15	un	un	DET	di0ms0	Gender=Masc|Number=Sing|PronType=Ind	17	det	17:det	Entity=(CESSCATAAP20011202140c12--3-gstype:gen
 16	preciós	preciós	ADJ	aq0ms0	Gender=Masc|Number=Sing	17	amod	17:amod	_
-17	gol	gol	NOUN	ncms000	Gender=Masc|Number=Sing	9	obl	9:obl	ArgTem=argM:adv
+17	gol	gol	NOUN	ncms000	Gender=Masc|Number=Sing	13	nmod	13:nmod	ArgTem=argM:adv
 18	de	de	ADP	sps00	_	19	case	19:case	_
 19	Luque	Luque	PROPN	np0000p	_	17	nmod	17:nmod	Entity=(CESSCATAAP20011202140c13-person-1-gstype:spec)CESSCATAAP20011202140c12)|SpaceAfter=No
 20	,	,	PUNCT	fc	PunctType=Comm	9	punct	9:punct	Entity=CESSCATAAP20011202140c1)
@@ -59108,11 +59108,11 @@
 86	haver	haver	VERB	vmn0000	VerbForm=Inf	72	advcl	72:advcl	ArgTem=argM:cau
 87	animadversió	animadversió	NOUN	ncfs000	Gender=Fem|Number=Sing	86	obj	86:obj	ArgTem=arg1:tem|Entity=(NOCOREF:Gen--1-gstype:gen
 88	prèvia	previ	ADJ	aq0fs0	Gender=Fem|Number=Sing	87	amod	87:amod	_
-89	cap	cap	NOUN	spcmp	ExtPos=ADP	92	case	92:case	MWE=cap_als|MWEPOS=ADP
+89	cap	cap	NOUN	spcmp	_	87	nmod	87:nmod	MWE=cap_als|MWEPOS=ADP
 90-91	als	_	_	_	_	_	_	_	_
-90	a	a	ADP	_	_	89	fixed	89:fixed	_
+90	a	a	ADP	_	_	92	case	92:case	_
 91	els	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	92	det	92:det	_
-92	professors	professor	NOUN	ncmp000	Gender=Masc|Number=Plur	87	nmod	87:nmod	Entity=(CESSCATAAP2002012847394c34-other-1-CorefType:ident,gstype:spec)NOCOREF:Gen)|SpaceAfter=No
+92	professors	professor	NOUN	ncmp000	Gender=Masc|Number=Plur	89	nmod	89:nmod	Entity=(CESSCATAAP2002012847394c34-other-1-CorefType:ident,gstype:spec)NOCOREF:Gen)|SpaceAfter=No
 93	'	'	PUNCT	fz	PunctType=Quot	86	punct	86:punct	SpaceAfter=No
 94	.	.	PUNCT	fp	PunctType=Peri	1	punct	1:punct	_
 
@@ -65270,8 +65270,8 @@
 # sent_id = CESS-CAT-AAP-20020601-24_e-s9
 # text = En total hi duien uns 500 grams de cocaïna, tot i que el tipus de droga està pendent de confirmació oficial fins que s'acabin les anàlisis.
 # orig_file_sentence 013#78
-1	En	en	ADP	rg	ExtPos=ADV	4	advmod	4:advmod	MWE=En_total|MWEPOS=ADV
-2	total	total	NOUN	_	_	1	fixed	1:fixed	_
+1	En	en	ADP	rg	_	2	case	2:case	MWE=En_total|MWEPOS=ADV
+2	total	total	NOUN	_	_	4	obl	4:obl	_
 2.1	_	_	PRON	p	_	_	_	4:nsubj	ArgTem=arg0:agt|Entity=(CESSCATAAP2002060124_ec8--1-CorefType:ident,gstype:gen)
 3	hi	hi	PRON	pp3cn000	Case=Loc|Person=3|PronType=Prs	4	obl	4:obl	ArgTem=arg2:loc|Entity=(CESSCATAAP2002060124_ec11--1-CorefType:ident,gstype:gen)
 4	duien	dur	VERB	vmii3p0	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	0	root	0:root	_

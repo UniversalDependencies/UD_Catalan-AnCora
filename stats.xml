@@ -43,10 +43,10 @@
     <feat name="Definite" value="Def" upos="DET">63487</feat><!-- el, la, l', els, les -->
     <feat name="Definite" value="Ind" upos="DET">16</feat><!-- en, l', al, col·laboració, la, sa, ses, suficient -->
     <feat name="Degree" value="Cmp" upos="ADJ,ADV">2556</feat><!-- més, menys, millor, major, millors, pitjor, menor, majors, menors, pitjors -->
-    <feat name="ExtPos" value="ADP" upos="ADP,ADV,NOUN,PRON,SCONJ,VERB">2236</feat><!-- com, des, a, pel, respecte, cap, gràcies, arran, juntament, d' -->
-    <feat name="ExtPos" value="ADV" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,PRON">1443</feat><!-- a, en, per, de, fins, no, tot, així, un, sí -->
+    <feat name="ExtPos" value="ADP" upos="ADP,ADV,NOUN,PRON,SCONJ,VERB">1955</feat><!-- com, des, a, pel, arran, juntament, d', fins, tot, quant -->
+    <feat name="ExtPos" value="ADV" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,PRON">1313</feat><!-- a, per, en, de, fins, no, tot, així, sí, ni -->
     <feat name="ExtPos" value="CCONJ" upos="ADP,ADV,CCONJ,NOUN,SCONJ">339</feat><!-- així, sinó, a, no, és, o, mentre, juntament, ja, alhora -->
-    <feat name="ExtPos" value="SCONJ" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,PRON,SCONJ">1036</feat><!-- ja, tot, encara, per, com, malgrat, si, tal, un, a -->
+    <feat name="ExtPos" value="SCONJ" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,PRON,SCONJ">1010</feat><!-- ja, tot, encara, per, com, malgrat, si, tal, a, sempre -->
     <feat name="Foreign" value="Yes" upos="ADJ,ADP,ADV,AUX,CCONJ,DET,NOUN,PRON,SCONJ,VERB">31</feat><!-- a, de, Ceguera, Como, I, Por, Quién, amor, amore, cadáver -->
     <feat name="Gender" value="Fem" upos="ADJ,DET,NOUN,NUM,PRON,PROPN,VERB">86387</feat><!-- la, les, una, aquesta, seva, pessetes, persones, seves, dues, aquestes -->
     <feat name="Gender" value="Fem,Masc" upos="PRON">176</feat><!-- l' -->
@@ -108,41 +108,41 @@
   </feats>
   <!-- Statistics of universal dependency relations. -->
   <deps unique="42">
-    <dep name="acl">2200</dep>
+    <dep name="acl">2203</dep>
     <dep name="acl:relcl">7966</dep>
-    <dep name="advcl">6908</dep>
-    <dep name="advmod">14911</dep>
+    <dep name="advcl">6906</dep>
+    <dep name="advmod">14781</dep>
     <dep name="advmod:emph">1</dep>
-    <dep name="amod">25026</dep>
+    <dep name="amod">25039</dep>
     <dep name="appos">7704</dep>
     <dep name="aux">16001</dep>
     <dep name="aux:pass">738</dep>
-    <dep name="case">79800</dep>
+    <dep name="case">79864</dep>
     <dep name="cc">14840</dep>
     <dep name="ccomp">4189</dep>
     <dep name="compound">2611</dep>
-    <dep name="conj">16478</dep>
+    <dep name="conj">16477</dep>
     <dep name="cop">4697</dep>
     <dep name="csubj">926</dep>
     <dep name="csubj:pass">2</dep>
     <dep name="dep">89</dep>
-    <dep name="det">85982</dep>
+    <dep name="det">86092</dep>
     <dep name="discourse">1</dep>
     <dep name="dislocated">24</dep>
     <dep name="expl">175</dep>
     <dep name="expl:impers">499</dep>
     <dep name="expl:pass">518</dep>
     <dep name="expl:pv">2</dep>
-    <dep name="fixed">6752</dep>
+    <dep name="fixed">6276</dep>
     <dep name="flat">18012</dep>
-    <dep name="mark">15218</dep>
-    <dep name="nmod">42522</dep>
+    <dep name="mark">15192</dep>
+    <dep name="nmod">42809</dep>
     <dep name="nsubj">27044</dep>
     <dep name="nsubj:outer">11</dep>
     <dep name="nsubj:pass">598</dep>
     <dep name="nummod">6281</dep>
-    <dep name="obj">27039</dep>
-    <dep name="obl">22127</dep>
+    <dep name="obj">27038</dep>
+    <dep name="obl">22286</dep>
     <dep name="obl:agent">1167</dep>
     <dep name="obl:arg">9123</dep>
     <dep name="parataxis">578</dep>
